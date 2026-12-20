@@ -1,0 +1,33 @@
+# All-Pairs Shortest Routing with Bounded Excursions in Binary Graph Energies
+
+Saman Farhat
+
+**Papers · M-08**
+
+**Primary subject**  
+Algorithms and Optimization / Reconfiguration
+
+**Secondary subject**  
+Combinatorics / Graph Theory
+
+[Manuscript PDF](All-Pairs%20Shortest%20Routing%20with%20Bounded%20Excursions%20in%20Binary%20Graph%20Energies.pdf)
+
+## Abstract
+
+A binary configuration on a graph pays one unit for each bit that differs from a preferred word and a common nonnegative rational weight for each edge whose ends disagree. Can every pair of configurations at or below a cutoff be joined by flipping each differing bit once, with a bound on consecutive visits above the cutoff? Recognition is coNP-complete even for connected graphs with preferred word zero, unit edge weight and run bound one. On the family used to prove hardness, one algorithm finds a shortest route to zero from every configuration at or below the cutoff, in polynomial time and without crossing the cutoff. For a run bound given in binary, a failure certificate can be checked with at most n minimum cuts on an n-vertex graph. When the run bound holds for all pairs, these cuts also construct a qualifying route in polynomial time. A height bound limits the maximum excess above the cutoff. Separate run and height guarantees for all pairs imply a joint guarantee, although the two bounds can require different routes for one pair. For n ≥ 1, with edge weight n + 1 and cutoff n, a height allowance (n + 1)k is feasible for all pairs exactly when the graph has cutwidth at most k, for every integer k ≥ 0. This gives an NP-complete height problem. General height-only and joint recognition are NP-hard and coNP-hard and belong to Πp2 .
+
+## Lean Formalization
+
+**Partially formalized**. The paper and its Lean companion are versioned independently.
+
+[Lean coverage](Lean/README.md)
+
+## Citation
+
+Saman Farhat. “All-Pairs Shortest Routing with Bounded Excursions in Binary Graph Energies.” Manuscript, version 1.0.
+
+[Citation metadata](CITATION.cff)
+
+## License
+
+[CC BY 4.0 and ancillary terms](LICENSE.md)

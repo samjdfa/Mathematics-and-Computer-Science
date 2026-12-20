@@ -1,0 +1,109 @@
+{
+  "status": "passed",
+  "meaning": "finite numerical and exact matrix diagnostics, not a proof or formal verification",
+  "versions": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "exact_finite_commutator_identities": 32,
+  "spectral_vs_direct_exponential_max_error": 1.9984014443252818e-15,
+  "two_site_geometric_check_relative_error": 4.440892098500626e-16,
+  "contraction": {
+    "pairs_checked": 115180,
+    "exhaustive_path_lengths": [
+      1,
+      64
+    ],
+    "selected_large_path_lengths": [
+      95,
+      96,
+      127,
+      128,
+      129,
+      255,
+      256,
+      257,
+      511,
+      512
+    ],
+    "min_relative_drop": {
+      "short": {
+        "value": 6.791125961580491e-08,
+        "N_target_start": [
+          255,
+          255,
+          240
+        ]
+      },
+      "long": {
+        "value": 0.003965100787919784,
+        "N_target_start": [
+          512,
+          512,
+          115
+        ]
+      }
+    }
+  },
+  "table": {
+    "maximum_absolute_linear_system_residual": 3.6088749766349792e-09,
+    "maximum_transition_row_sum_error": 2.842170943040401e-14,
+    "rows": [
+      {
+        "N": 16,
+        "target": 1,
+        "start": 16,
+        "feedback_a_mean_time": 30720.065105317703,
+        "feedback_mean_measurements": 1966084.166740333,
+        "fixed_a_mean_time": 484.49324636544856,
+        "fixed_mean_measurements": 484.49324636544856
+      },
+      {
+        "N": 32,
+        "target": 1,
+        "start": 32,
+        "feedback_a_mean_time": 27190.22290736848,
+        "feedback_mean_measurements": 1723276.601933426,
+        "fixed_a_mean_time": 1992.8058585010938,
+        "fixed_mean_measurements": 1992.8058585010938
+      },
+      {
+        "N": 64,
+        "target": 1,
+        "start": 64,
+        "feedback_a_mean_time": 27691.77260854872,
+        "feedback_mean_measurements": 1723311.4193040605,
+        "fixed_a_mean_time": 8081.431082772936,
+        "fixed_mean_measurements": 8081.431082772936
+      },
+      {
+        "N": 128,
+        "target": 1,
+        "start": 128,
+        "feedback_a_mean_time": 28694.657562059718,
+        "feedback_mean_measurements": 1723354.7483258848,
+        "fixed_a_mean_time": 32546.68153131872,
+        "fixed_mean_measurements": 32546.68153131872
+      },
+      {
+        "N": 256,
+        "target": 1,
+        "start": 256,
+        "feedback_a_mean_time": 30700.658819397773,
+        "feedback_mean_measurements": 1723398.162363806,
+        "fixed_a_mean_time": 130629.18242854602,
+        "fixed_mean_measurements": 130629.18242854602
+      },
+      {
+        "N": 512,
+        "target": 1,
+        "start": 512,
+        "feedback_a_mean_time": 34712.68546840929,
+        "feedback_mean_measurements": 1723441.5234835409,
+        "fixed_a_mean_time": 523402.1842260954,
+        "fixed_mean_measurements": 523402.1842260954
+      }
+    ]
+  }
+}

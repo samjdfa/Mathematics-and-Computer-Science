@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite the manuscript using preferred-citation."
+title: "First- and Third-Solution Degrees for Leaf and Pigeonhole Circuits"
+authors:
+  - family-names: "Farhat"
+    given-names: "Saman"
+    affiliation: "The Graduate Center, City University of New York; Amirkabir University of Technology"
+version: "1.0"
+url: "https://github.com/samjdfa/Mathematics-and-Computer-Science/tree/main/Computational%20Complexity/Research-Directions/Search%20Complexity/First-%20and%20Third-Solution%20Degrees%20for%20Leaf%20and%20Pigeonhole%20Circuits"
+license: CC-BY-4.0
+repository-code: "https://github.com/samjdfa/Mathematics-and-Computer-Science"
+preferred-citation:
+  type: unpublished
+  title: "First- and Third-Solution Degrees for Leaf and Pigeonhole Circuits"
+  authors:
+    - family-names: "Farhat"
+      given-names: "Saman"
+      affiliation: "The Graduate Center, City University of New York; Amirkabir University of Technology"
+  version: "1.0"
+  url: "https://github.com/samjdfa/Mathematics-and-Computer-Science/tree/main/Computational%20Complexity/Research-Directions/Search%20Complexity/First-%20and%20Third-Solution%20Degrees%20for%20Leaf%20and%20Pigeonhole%20Circuits"

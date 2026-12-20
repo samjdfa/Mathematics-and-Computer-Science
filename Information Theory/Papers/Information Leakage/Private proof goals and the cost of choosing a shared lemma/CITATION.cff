@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite the manuscript using preferred-citation."
+title: "Private proof goals and the cost of choosing a shared lemma"
+authors:
+  - family-names: "Farhat"
+    given-names: "Saman"
+    affiliation: "The Graduate Center, City University of New York; Amirkabir University of Technology"
+version: "1.0"
+url: "https://github.com/samjdfa/Mathematics-and-Computer-Science/tree/main/Information%20Theory/Papers/Information%20Leakage/Private%20proof%20goals%20and%20the%20cost%20of%20choosing%20a%20shared%20lemma"
+license: CC-BY-4.0
+repository-code: "https://github.com/samjdfa/Mathematics-and-Computer-Science"
+preferred-citation:
+  type: unpublished
+  title: "Private proof goals and the cost of choosing a shared lemma"
+  authors:
+    - family-names: "Farhat"
+      given-names: "Saman"
+      affiliation: "The Graduate Center, City University of New York; Amirkabir University of Technology"
+  version: "1.0"
+  url: "https://github.com/samjdfa/Mathematics-and-Computer-Science/tree/main/Information%20Theory/Papers/Information%20Leakage/Private%20proof%20goals%20and%20the%20cost%20of%20choosing%20a%20shared%20lemma"

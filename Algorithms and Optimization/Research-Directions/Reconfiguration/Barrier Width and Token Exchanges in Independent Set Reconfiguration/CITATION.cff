@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite the manuscript using preferred-citation."
+title: "Barrier Width and Token Exchanges in Independent Set Reconfiguration"
+authors:
+  - family-names: "Farhat"
+    given-names: "Saman"
+    affiliation: "The Graduate Center, City University of New York; Amirkabir University of Technology"
+version: "1.0"
+url: "https://github.com/samjdfa/Mathematics-and-Computer-Science/tree/main/Algorithms%20and%20Optimization/Research-Directions/Reconfiguration/Barrier%20Width%20and%20Token%20Exchanges%20in%20Independent%20Set%20Reconfiguration"
+license: CC-BY-4.0
+repository-code: "https://github.com/samjdfa/Mathematics-and-Computer-Science"
+preferred-citation:
+  type: unpublished
+  title: "Barrier Width and Token Exchanges in Independent Set Reconfiguration"
+  authors:
+    - family-names: "Farhat"
+      given-names: "Saman"
+      affiliation: "The Graduate Center, City University of New York; Amirkabir University of Technology"
+  version: "1.0"
+  url: "https://github.com/samjdfa/Mathematics-and-Computer-Science/tree/main/Algorithms%20and%20Optimization/Research-Directions/Reconfiguration/Barrier%20Width%20and%20Token%20Exchanges%20in%20Independent%20Set%20Reconfiguration"

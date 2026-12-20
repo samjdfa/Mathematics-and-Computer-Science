@@ -1,0 +1,33 @@
+# Keeping Colours Frequent with Finite Memory
+
+Saman Farhat
+
+**Papers · M-30**
+
+**Primary subject**  
+Game Theory / Infinite Games
+
+**Secondary subject**  
+Probability / Random Walks
+
+[Manuscript PDF](Keeping%20Colours%20Frequent%20with%20Finite%20Memory.pdf)
+
+## Abstract
+
+A presenter offers a distinct colours, including the current one. A selector chooses one of them and makes it current. How often can a selector with finite memory guarantee to choose each of at least a colours? We measure a colour by the limit superior of its share of the rounds. We reduce the game to two choices. The selector sets the proportions in which to use the colours in each offer. The presenter decides how to mix these distributions. Suppose the colours are divided into groups of arbitrary sizes. Every choice of one colour from each of any a groups is allowed. We prove that the best guarantee is the reciprocal of the largest eigenvalue of a matrix indexed by sets of a − 1 groups. A finite strategy attains this value exactly√when the eigenvalue is an integer. For four colours with one forbidden pair, the value is 1/(3 + 5). Finite strategies can approach it arbitrarily closely. For general offers we give a spectral upper bound and a test for equality. For pairs, equality holds exactly when the graph of allowed pairs is complete multipartite.
+
+## Lean Formalization
+
+**Formalization in progress**. The paper and its Lean companion are versioned independently.
+
+[Lean coverage](Lean/README.md)
+
+## Citation
+
+Saman Farhat. “Keeping Colours Frequent with Finite Memory.” Manuscript, version 1.0.
+
+[Citation metadata](CITATION.cff)
+
+## License
+
+[CC BY 4.0 and ancillary terms](LICENSE.md)

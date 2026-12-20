@@ -1,0 +1,9 @@
+All 256 fillings in all 24 orders passed.
+The displayed matrices give the specified difference.
+q=2 regular pairs constructed: 6
+q=3 regular pairs constructed: 20
+q=4 regular pairs constructed: 70
+q=5 regular pairs constructed: 252
+q=6 regular pairs constructed: 924
+q=7 regular pairs constructed: 3432
+Disjoint supports and grid formulas passed through q=24.

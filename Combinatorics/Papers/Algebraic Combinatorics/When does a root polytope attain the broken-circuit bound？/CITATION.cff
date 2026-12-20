@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite the manuscript using preferred-citation."
+title: "When does a root polytope attain the broken-circuit bound?"
+authors:
+  - family-names: "Farhat"
+    given-names: "Saman"
+    affiliation: "The Graduate Center, City University of New York; Amirkabir University of Technology"
+version: "1.0"
+url: "https://github.com/samjdfa/Mathematics-and-Computer-Science/tree/main/Combinatorics/Papers/Algebraic%20Combinatorics/When%20does%20a%20root%20polytope%20attain%20the%20broken-circuit%20bound%EF%BC%9F"
+license: CC-BY-4.0
+repository-code: "https://github.com/samjdfa/Mathematics-and-Computer-Science"
+preferred-citation:
+  type: unpublished
+  title: "When does a root polytope attain the broken-circuit bound?"
+  authors:
+    - family-names: "Farhat"
+      given-names: "Saman"
+      affiliation: "The Graduate Center, City University of New York; Amirkabir University of Technology"
+  version: "1.0"
+  url: "https://github.com/samjdfa/Mathematics-and-Computer-Science/tree/main/Combinatorics/Papers/Algebraic%20Combinatorics/When%20does%20a%20root%20polytope%20attain%20the%20broken-circuit%20bound%EF%BC%9F"

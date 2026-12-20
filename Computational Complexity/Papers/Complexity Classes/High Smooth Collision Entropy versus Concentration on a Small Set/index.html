@@ -1,0 +1,62 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>High Smooth Collision Entropy versus Concentration on a Small Set | Saman Farhat</title><style>:root{color-scheme:light;--paper:#faf8f2;--ink:#1d2d35;--muted:#505f61;--green:#14594f;--amber:#914a35;--line:#d9d7cc;--panel:#f0eee5;--serif:Georgia,"Times New Roman",serif;background:var(--paper);color:var(--ink);font:16px/1.57 system-ui,sans-serif}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0}
+main{width:min(1100px,calc(100% - 3rem));margin:0 auto 4rem}
+header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.7rem;border-bottom:1px solid var(--ink);padding:1.35rem 0 1rem}
+header strong{font:1.15rem var(--serif)}
+.identity{color:var(--green);font-weight:bold;margin-right:.65rem}
+nav,.links{display:flex;flex-wrap:wrap;gap:.4rem 1rem}
+nav a,.links a{font-size:.91rem}
+a{color:var(--green);text-underline-offset:.2em}
+:focus-visible{outline:3px solid #885617;outline-offset:3px}
+h1,h2,h3{font-family:var(--serif);line-height:1.12;font-weight:normal}
+h1{font-size:clamp(2.45rem,6.6vw,5rem);margin:.3em 0 .25em;letter-spacing:-.045em}
+h2{font-size:clamp(1.65rem,3.4vw,2.4rem);margin:1.2em 0 .48em}
+h3{font-size:clamp(1.23rem,2.45vw,1.65rem);margin:.12em 0 .28em}
+.hero{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,1.3fr);gap:2.7rem;align-items:center;padding:1.45rem 0}
+.hero p{max-width:660px}
+.explanation{background:var(--panel);padding:.7rem 1rem;border-left:2px solid #9c865b;margin:0 0 1.1rem}
+.explanation p{margin:.55em 0}
+.total{font:2.25rem/1 var(--serif);margin:0 0 .5rem}
+.total small{font:.88rem system-ui,sans-serif;color:var(--muted)}
+.distribution{display:flex;gap:3px;height:2.4rem;margin:.8rem 0}
+.distribution button{border:0;padding:.15rem .32rem;min-width:0;color:white;background:var(--green);font-weight:650}
+.distribution button+button{background:var(--amber)}
+.legend,.meta,.results,.prose .meta{color:var(--muted);font-size:.9rem}
+.legend{display:flex;flex-wrap:wrap;gap:.45rem 1rem}
+button,input,select{font:inherit}
+button{cursor:pointer}
+.subjects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.35rem 1rem}
+.subjects button{display:grid;grid-template-columns:minmax(0,1fr) 4.5rem 1.75rem;align-items:center;gap:.35rem 0.65rem;width:100%;border:1px solid var(--line);background:transparent;color:var(--ink);padding:.42rem .65rem;text-align:left}
+.subjects meter{width:100%;height:.79rem;accent-color:var(--green)}
+.subjects button[aria-pressed=true]{border-color:var(--green);background:#e9eee6}
+.controls{border:1px solid var(--line);padding:.85rem;margin:1.4rem 0 .4rem;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.62rem}
+.controls label{display:grid;gap:.3rem;font-size:.85rem;font-weight:650;min-width:0}
+.controls input,.controls select{padding:.47rem;border:1px solid #b9bcb3;background:#fffefb;color:var(--ink);width:100%;min-width:0}
+.controls .wide{grid-column:span 2}
+.controls button{align-self:end;background:transparent;color:var(--green);text-decoration:underline;border:0;padding:.55rem}
+.results{min-height:1.4rem}
+.record{border-top:1px solid var(--line);padding:1rem 0;display:grid;gap:.8rem;grid-template-columns:4.2rem minmax(0,1fr)}
+.rank{font-size:.81rem;color:var(--muted);font-variant-numeric:tabular-nums;padding-top:.3rem}
+.record .meta{margin:.23rem 0}
+.record details{margin:.48rem 0}
+summary{color:var(--green);cursor:pointer;font-weight:600}
+.abstract p{margin:.65rem 0}
+.abstract{max-width:78ch}
+.prose{width:min(810px,calc(100% - 3rem))}
+.prose h1{font-size:clamp(2.15rem,5vw,3.5rem)}
+.prose h2{border-top:1px solid var(--line);padding-top:.65rem;font-size:1.65rem}
+.prose img{max-width:100%}
+blockquote{border-left:2px solid var(--line);margin-left:0;padding-left:1rem}
+@media(max-width:720px){main,.prose{width:calc(100% - 1.6rem)}.hero{grid-template-columns:1fr;gap:.75rem}.subjects{grid-template-columns:1fr}.controls{grid-template-columns:repeat(2,minmax(0,1fr))}.record{grid-template-columns:3.35rem minmax(0,1fr)}}
+@media(max-width:380px){.record{display:block}.controls{grid-template-columns:1fr}.controls .wide{grid-column:auto}}
+</style></head><body><main class="prose"><header><strong><span class="identity">SF ∎</span>Saman Farhat</strong><nav aria-label="Site"><a href="../../../../index.html">Research overview</a><a href="../../../index.html">Computational Complexity</a></nav></header><h1>High Smooth Collision Entropy versus Concentration on a Small Set</h1><p>Saman Farhat</p><p class="meta">Papers · M-25</p><p><strong>Primary subject</strong> Computational Complexity / Complexity Classes</p><p><strong>Secondary subject</strong> Information Theory / Entropy</p><div class="links"><a href="High%20Smooth%20Collision%20Entropy%20versus%20Concentration%20on%20a%20Small%20Set.pdf">Manuscript PDF</a></div><h2>Abstract</h2><div class="abstract"><p>Given a Boolean circuit with N fair input bits, consider the promise that moving at most N −2 of its output probability gives at least t + 1 bits of collision entropy. What is the complexity of testing this condition against different low cases? If the low case puts mass at least 1 − η on at most 2t−1 outputs, the problem is complete for non-interactive statistical zero knowledge under deterministic many-one reductions. On the disjoint finite-length domain, this holds for fixed rational 0 &lt; η &lt; 1/2, for η = N −2 , and for η = 1/2 − c/⌈log2 N ⌉ with fixed rational c &gt; (3/2) ln 2. The hardness holds even for full-support output laws. If the low case instead has at most t − 1 bits of smooth collision entropy, the equal-radius problem is PP-hard and belongs to PPNP . The hardness persists at very close radii and at every fixed finite Rényi order above one. At orders within N −2 of Shannon entropy the equal-radius problem is again NISZK-complete for N ≥ 64. Doubling the low radius at collision order gives a BPPNP algorithm, while full-support NISZK-hardness persists.</p></div><h2 id="lean-formalization">Lean Formalization</h2>
+<p><strong>Partially formalized</strong>. The paper and its Lean companion are versioned independently.</p>
+<p><a href="Lean/index.html">Lean coverage</a></p>
+<h2 id="citation">Citation</h2>
+<p>Saman Farhat. “High Smooth Collision Entropy versus Concentration on a Small Set.” Manuscript, version 1.0.</p>
+<p><a href="CITATION.cff">Citation metadata</a></p>
+<h2 id="license">License</h2>
+<p><a href="LICENSE.md">CC BY 4.0 and ancillary terms</a></p>
+<p class="meta">Version 1.0</p></main></body></html>

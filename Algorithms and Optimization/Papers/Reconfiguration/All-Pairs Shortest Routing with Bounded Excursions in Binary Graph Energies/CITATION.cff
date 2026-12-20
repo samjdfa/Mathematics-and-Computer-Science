@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite the manuscript using preferred-citation."
+title: "All-Pairs Shortest Routing with Bounded Excursions in Binary Graph Energies"
+authors:
+  - family-names: "Farhat"
+    given-names: "Saman"
+    affiliation: "The Graduate Center, City University of New York; Amirkabir University of Technology"
+version: "1.0"
+url: "https://github.com/samjdfa/Mathematics-and-Computer-Science/tree/main/Algorithms%20and%20Optimization/Papers/Reconfiguration/All-Pairs%20Shortest%20Routing%20with%20Bounded%20Excursions%20in%20Binary%20Graph%20Energies"
+license: CC-BY-4.0
+repository-code: "https://github.com/samjdfa/Mathematics-and-Computer-Science"
+preferred-citation:
+  type: unpublished
+  title: "All-Pairs Shortest Routing with Bounded Excursions in Binary Graph Energies"
+  authors:
+    - family-names: "Farhat"
+      given-names: "Saman"
+      affiliation: "The Graduate Center, City University of New York; Amirkabir University of Technology"
+  version: "1.0"
+  url: "https://github.com/samjdfa/Mathematics-and-Computer-Science/tree/main/Algorithms%20and%20Optimization/Papers/Reconfiguration/All-Pairs%20Shortest%20Routing%20with%20Bounded%20Excursions%20in%20Binary%20Graph%20Energies"

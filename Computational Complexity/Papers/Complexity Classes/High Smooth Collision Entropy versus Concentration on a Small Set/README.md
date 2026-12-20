@@ -1,0 +1,33 @@
+# High Smooth Collision Entropy versus Concentration on a Small Set
+
+Saman Farhat
+
+**Papers · M-25**
+
+**Primary subject**  
+Computational Complexity / Complexity Classes
+
+**Secondary subject**  
+Information Theory / Entropy
+
+[Manuscript PDF](High%20Smooth%20Collision%20Entropy%20versus%20Concentration%20on%20a%20Small%20Set.pdf)
+
+## Abstract
+
+Given a Boolean circuit with N fair input bits, consider the promise that moving at most N −2 of its output probability gives at least t + 1 bits of collision entropy. What is the complexity of testing this condition against different low cases? If the low case puts mass at least 1 − η on at most 2t−1 outputs, the problem is complete for non-interactive statistical zero knowledge under deterministic many-one reductions. On the disjoint finite-length domain, this holds for fixed rational 0 < η < 1/2, for η = N −2 , and for η = 1/2 − c/⌈log2 N ⌉ with fixed rational c > (3/2) ln 2. The hardness holds even for full-support output laws. If the low case instead has at most t − 1 bits of smooth collision entropy, the equal-radius problem is PP-hard and belongs to PPNP . The hardness persists at very close radii and at every fixed finite Rényi order above one. At orders within N −2 of Shannon entropy the equal-radius problem is again NISZK-complete for N ≥ 64. Doubling the low radius at collision order gives a BPPNP algorithm, while full-support NISZK-hardness persists.
+
+## Lean Formalization
+
+**Partially formalized**. The paper and its Lean companion are versioned independently.
+
+[Lean coverage](Lean/README.md)
+
+## Citation
+
+Saman Farhat. “High Smooth Collision Entropy versus Concentration on a Small Set.” Manuscript, version 1.0.
+
+[Citation metadata](CITATION.cff)
+
+## License
+
+[CC BY 4.0 and ancillary terms](LICENSE.md)

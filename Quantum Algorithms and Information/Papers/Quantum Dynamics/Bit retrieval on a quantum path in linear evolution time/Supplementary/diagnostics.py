@@ -1,0 +1,155 @@
+#!/usr/bin/env python3
+"""Reproduce finite-size diagnostics; no numerical check substitutes for proof.
+
+Dependencies: Python 3, NumPy, SciPy, threadpoolctl.
+Run: python3 diagnostics.py
+Outputs: numerical_results.csv, numerical_table.tex, validation_results.json.
+"""
+from pathlib import Path
+import csv
+import json
+import platform
+import numpy as np
+import scipy
+from scipy.linalg import expm, solve
+from threadpoolctl import threadpool_limits
+
+ROOT = Path(__file__).resolve().parent
+ALPHA = 2.0 ** -26
+
+
+def spectral_basis(N):
+    r = np.arange(1, N + 2)
+    V = np.sqrt(2.0 / (N + 2)) * np.sin(np.pi * np.outer(r, r) / (N + 2))
+    return np.cos(np.pi * r / (N + 2)), V
+
+
+def transition_rows(N, target, fixed=None):
+    """Row j is the distribution after the wait chosen from measured site j."""
+    lam, V = spectral_basis(N)
+    d = np.abs(np.arange(N + 1) - target)
+    z = np.where(d < 16, 1 / 64, d / 4) if fixed is None else np.full(N + 1, fixed)
+    amplitude = V @ (np.exp(-1j * np.outer(lam, z)) * V.T)
+    return np.abs(amplitude.T) ** 2, z
+
+
+def mean_costs(N, target, fixed=None):
+    P, z = transition_rows(N, target, fixed)
+    keep = np.arange(N + 1) != target
+    # Use the off-diagonal mass for 1-P[j,j], avoiding cancellation in the
+    # short-time branch. The exact transition matrix is stochastic.
+    A = -P[np.ix_(keep, keep)]
+    off = P.copy()
+    np.fill_diagonal(off, 0)
+    np.fill_diagonal(A, off.sum(axis=1)[keep])
+    rhs = np.column_stack((z[keep], np.ones(N)))
+    result = solve(A, rhs)
+    residual = float(np.max(np.abs(A @ result - rhs)))
+    rowsum_error = float(np.max(np.abs(P.sum(axis=1) - 1)))
+    assert np.min(result) > 0
+    assert residual < 1e-6 and rowsum_error < 1e-11
+    return result[-1], residual, rowsum_error
+
+
+def exact_commutators():
+    for K in range(1, 17):
+        # A = 2G. Multiply the identities by four to use exact integers.
+        A = np.diag(np.ones(K, dtype=np.int64), 1) + np.diag(np.ones(K, dtype=np.int64), -1)
+        X = np.diag(np.arange(K + 1, dtype=np.int64))
+        P0 = np.zeros_like(A)
+        PK = np.zeros_like(A)
+        identity = np.eye(K + 1, dtype=np.int64)
+        P0[0, 0], PK[K, K] = 1, 1
+        double = lambda B: -(A @ (A @ B - B @ A) - (A @ B - B @ A) @ A)
+        assert np.array_equal(double(X), 2 * (P0 - PK))
+        assert np.array_equal(double((X + identity) @ (X + identity)), 8 * identity - 2 * A @ A - 4 * (K + 2) * PK)
+    return 32
+
+
+def independent_matrix_check():
+    err = 0.0
+    for N in [1, 2, 7, 16]:
+        G = np.diag(np.full(N, .5), 1) + np.diag(np.full(N, .5), -1)
+        for i in sorted(set([0, N // 2, N])):
+            P, z = transition_rows(N, i)
+            for j in range(N + 1):
+                direct = np.abs(expm(-1j * z[j] * G)[:, j]) ** 2
+                err = max(err, float(np.max(np.abs(direct - P[j]))))
+    assert err < 1e-12
+    return err
+
+
+def check_contraction():
+    checked = 0
+    worst = {"short": (float("inf"), None), "long": (float("inf"), None)}
+    large_sizes = [95, 96, 127, 128, 129, 255, 256, 257, 511, 512]
+    for N in list(range(1, 65)) + large_sizes:
+        targets = range(N + 1) if N <= 64 else sorted(set([0, 1, 7, 15, 16, N // 4, N // 2, N - 16, N - 1, N]))
+        for i in targets:
+            P, _ = transition_rows(N, i)
+            d = np.abs(np.arange(N + 1) - i)
+            potential = np.sqrt(d)
+            expected = P @ potential
+            for j in np.flatnonzero(d):
+                drop = float(1 - expected[j] / potential[j])
+                branch = "short" if d[j] < 16 else "long"
+                required = ALPHA if branch == "short" else 2.0 ** -12
+                assert drop >= required - 5e-13, (N, i, j, drop, required)
+                if drop < worst[branch][0]:
+                    worst[branch] = (drop, [int(N), int(i), int(j)])
+                checked += 1
+    return {"pairs_checked": checked, "exhaustive_path_lengths": [1, 64],
+            "selected_large_path_lengths": large_sizes,
+            "min_relative_drop": {k: {"value": v[0], "N_target_start": v[1]} for k, v in worst.items()}}
+
+
+def reproduce_table():
+    rows = []
+    maxres = maxrow = 0.0
+    for N in [16, 32, 64, 128, 256, 512]:
+        adaptive, res1, row1 = mean_costs(N, 1)
+        fixed, res2, row2 = mean_costs(N, 1, fixed=1.0)
+        rows.append(dict(N=N, target=1, start=N, feedback_a_mean_time=float(adaptive[0]),
+                         feedback_mean_measurements=float(adaptive[1]),
+                         fixed_a_mean_time=float(fixed[0]), fixed_mean_measurements=float(fixed[1])))
+        maxres = max(maxres, res1, res2)
+        maxrow = max(maxrow, row1, row2)
+    with (ROOT / "numerical_results.csv").open("w", newline="") as f:
+        writer = csv.DictWriter(f, fieldnames=list(rows[0]))
+        writer.writeheader()
+        writer.writerows(rows)
+    body = ["% Generated by diagnostics.py. Values are floating-point diagnostics.",
+            r"\begin{tabular}{@{}rrrr@{}}", r"\toprule",
+            r"$N$ & Feedback $a\E\calT$ & Feedback $\E M/10^6$ & Fixed $a\E\calT$\\\midrule"]
+    for row in rows:
+        body.append(f"{row['N']} & {row['feedback_a_mean_time']:.0f} & {row['feedback_mean_measurements']/1e6:.4f} & {row['fixed_a_mean_time']:.0f} " + r"\\")
+    body.extend([r"\bottomrule", r"\end{tabular}"])
+    (ROOT / "numerical_table.tex").write_text("\n".join(body) + "\n")
+    return {"maximum_absolute_linear_system_residual": maxres,
+            "maximum_transition_row_sum_error": maxrow, "rows": rows}
+
+
+def two_site_check():
+    values, _, _ = mean_costs(1, 0)
+    p = np.sin(1 / 128) ** 2
+    expected = np.array([1 / (64 * p), 1 / p])
+    relative_error = float(np.max(np.abs(values / expected - 1)))
+    assert relative_error < 1e-11
+    return relative_error
+
+
+def main():
+    with threadpool_limits(limits=1):
+        results = {"status": "passed", "meaning": "finite numerical and exact matrix diagnostics, not a proof or formal verification",
+                   "versions": {"python": platform.python_version(), "numpy": np.__version__,
+                                "scipy": scipy.__version__},
+                   "exact_finite_commutator_identities": exact_commutators(),
+                   "spectral_vs_direct_exponential_max_error": independent_matrix_check(),
+                   "two_site_geometric_check_relative_error": two_site_check(),
+                   "contraction": check_contraction(), "table": reproduce_table()}
+    (ROOT / "validation_results.json").write_text(json.dumps(results, indent=2) + "\n")
+    print(json.dumps(results, indent=2))
+
+
+if __name__ == "__main__":
+    main()

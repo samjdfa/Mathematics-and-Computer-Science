@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite the manuscript using preferred-citation."
+title: "Certifying Blocker Moves from Spanning-Tree Readings"
+authors:
+  - family-names: "Farhat"
+    given-names: "Saman"
+    affiliation: "The Graduate Center, City University of New York; Amirkabir University of Technology"
+version: "1.0"
+url: "https://github.com/samjdfa/Mathematics-and-Computer-Science/tree/main/Combinatorics/Research-Directions/Graph%20Theory/Certifying%20Blocker%20Moves%20from%20Spanning-Tree%20Readings"
+license: CC-BY-4.0
+repository-code: "https://github.com/samjdfa/Mathematics-and-Computer-Science"
+preferred-citation:
+  type: unpublished
+  title: "Certifying Blocker Moves from Spanning-Tree Readings"
+  authors:
+    - family-names: "Farhat"
+      given-names: "Saman"
+      affiliation: "The Graduate Center, City University of New York; Amirkabir University of Technology"
+  version: "1.0"
+  url: "https://github.com/samjdfa/Mathematics-and-Computer-Science/tree/main/Combinatorics/Research-Directions/Graph%20Theory/Certifying%20Blocker%20Moves%20from%20Spanning-Tree%20Readings"

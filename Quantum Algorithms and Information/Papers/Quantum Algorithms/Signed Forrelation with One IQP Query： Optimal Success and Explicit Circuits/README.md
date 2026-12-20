@@ -1,0 +1,33 @@
+# Signed Forrelation with One IQP Query: Optimal Success and Explicit Circuits
+
+Saman Farhat
+
+**Papers · M-07**
+
+**Primary subject**  
+Quantum Algorithms and Information / Quantum Algorithms
+
+**Secondary subject**  
+Computational Complexity / Complexity Classes
+
+[Manuscript PDF](Signed%20Forrelation%20with%20One%20IQP%20Query%EF%BC%9A%20Optimal%20Success%20and%20Explicit%20Circuits.pdf)
+
+## Abstract
+
+Signed Forrelation measures how closely a function with values +1 and −1 agrees with the normalized Walsh transform of a second such function. We ask how reliably an instantaneous quantum polynomial-time (IQP) circuit can determine its sign with one phase query to the two functions at a shared address. For every √ attainable positive magnitude t, the optimal worst-case success probability is 1/2 + t/(2 2), allowing arbitrary diagonal phases, finite clean workspace and a fixed final acceptance rule. One circuit per dimension √ attains this bound at every level. It answers positive with probability 1/2 + Φ/(2 2), where Φ is the signed Forrelation. In even dimension it uses only the selector and address qubits. In odd dimension two extra qubits suffice with real controlled sign gates. When the known phases in odd dimension use only two- and three-qubit sign gates, exact attainment on every input requires at least two extra qubits. With unrestricted workspace, the minimum number of three-qubit gates is one. For an invertible symmetric binary address pairing the optimal success rises to 1/2 + t/2 precisely when every address has zero self-pairing.
+
+## Lean Formalization
+
+**Partially formalized**. The paper and its Lean companion are versioned independently.
+
+[Lean coverage](Lean/README.md)
+
+## Citation
+
+Saman Farhat. “Signed Forrelation with One IQP Query: Optimal Success and Explicit Circuits.” Manuscript, version 1.0.
+
+[Citation metadata](CITATION.cff)
+
+## License
+
+[CC BY 4.0 and ancillary terms](LICENSE.md)

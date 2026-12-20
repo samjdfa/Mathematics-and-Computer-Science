@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite the manuscript using preferred-citation."
+title: "Bit retrieval on a quantum path in linear evolution time"
+authors:
+  - family-names: "Farhat"
+    given-names: "Saman"
+    affiliation: "The Graduate Center, City University of New York; Amirkabir University of Technology"
+version: "1.0"
+url: "https://github.com/samjdfa/Mathematics-and-Computer-Science/tree/main/Quantum%20Algorithms%20and%20Information/Papers/Quantum%20Dynamics/Bit%20retrieval%20on%20a%20quantum%20path%20in%20linear%20evolution%20time"
+license: CC-BY-4.0
+repository-code: "https://github.com/samjdfa/Mathematics-and-Computer-Science"
+preferred-citation:
+  type: unpublished
+  title: "Bit retrieval on a quantum path in linear evolution time"
+  authors:
+    - family-names: "Farhat"
+      given-names: "Saman"
+      affiliation: "The Graduate Center, City University of New York; Amirkabir University of Technology"
+  version: "1.0"
+  url: "https://github.com/samjdfa/Mathematics-and-Computer-Science/tree/main/Quantum%20Algorithms%20and%20Information/Papers/Quantum%20Dynamics/Bit%20retrieval%20on%20a%20quantum%20path%20in%20linear%20evolution%20time"

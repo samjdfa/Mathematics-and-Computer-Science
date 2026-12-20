@@ -1,0 +1,119 @@
+{
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "spectral_vs_matrix": {
+    "cases": 420,
+    "max_abs_error": 1.021405182655144e-14
+  },
+  "walk_scaling": [
+    {
+      "theta": 0.2,
+      "N": 32,
+      "survival": 0.7480105195797442,
+      "limit": 0.732784785616939
+    },
+    {
+      "theta": 0.2,
+      "N": 64,
+      "survival": 0.740635352326511,
+      "limit": 0.732784785616939
+    },
+    {
+      "theta": 0.2,
+      "N": 128,
+      "survival": 0.7367701716056014,
+      "limit": 0.732784785616939
+    },
+    {
+      "theta": 0.2,
+      "N": 256,
+      "survival": 0.7347925866929168,
+      "limit": 0.732784785616939
+    },
+    {
+      "theta": 1.0,
+      "N": 32,
+      "survival": 0.747793910998383,
+      "limit": 0.732784785616939
+    },
+    {
+      "theta": 1.0,
+      "N": 64,
+      "survival": 0.7405797150653582,
+      "limit": 0.732784785616939
+    },
+    {
+      "theta": 1.0,
+      "N": 128,
+      "survival": 0.7367560506987668,
+      "limit": 0.732784785616939
+    },
+    {
+      "theta": 1.0,
+      "N": 256,
+      "survival": 0.7347890283454365,
+      "limit": 0.732784785616939
+    }
+  ],
+  "exhaustive_binary_encoders": {
+    "N": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "s": 1,
+    "maps_modulo_label_symmetry": 32906,
+    "law_cases": 43,
+    "witnesses": [
+      {
+        "N": 2,
+        "s": 1,
+        "law": [
+          0.0,
+          0.5,
+          0.5
+        ],
+        "prepared": 0.125,
+        "informed": 0.125
+      }
+    ]
+  },
+  "two_component_example": {
+    "prepared": 0.07394214912206079,
+    "informed": 0.05501393221917976,
+    "rates": [
+      0.702807649610687,
+      0.297192350389316
+    ],
+    "independent_optimizer_error": 4.163336342344337e-17
+  },
+  "quadrature": {
+    "orders": [
+      768,
+      1536
+    ],
+    "grid_points": 151,
+    "max_abs_difference": 2.4952262478450393e-14
+  },
+  "density_mass_check": {
+    "positive_mass": 0.9089994761537011,
+    "survival_at_one": 0.9089994761536339,
+    "atom_at_zero": 0.09100052384636614
+  },
+  "walk_example": {
+    "t": 0.25,
+    "rho": 0.25,
+    "prepared": 0.05319042222009915,
+    "informed": 0.04183079290007067,
+    "gap_percentage_points": 1.135962932002848
+  },
+  "epsilon_values": {
+    "100": 0.4118197414417546,
+    "1000": 0.1338378207101961,
+    "10000": 0.04313430149284707,
+    "1000000": 0.0044267336975491985
+  },
+  "status": "All stated checks passed; computational checks are not a proof certificate."
+}

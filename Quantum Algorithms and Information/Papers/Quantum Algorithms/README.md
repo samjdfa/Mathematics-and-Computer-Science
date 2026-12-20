@@ -1,0 +1,6 @@
+# Quantum Algorithms · Papers
+
+[Research collection](../../../README.md)
+
+- **M-07** [Signed Forrelation with One IQP Query: Optimal Success and Explicit Circuits](Signed%20Forrelation%20with%20One%20IQP%20Query%EF%BC%9A%20Optimal%20Success%20and%20Explicit%20Circuits/README.md) — Quantum Algorithms and Information / Quantum Algorithms · Computational Complexity / Complexity Classes · [PDF](Signed%20Forrelation%20with%20One%20IQP%20Query%EF%BC%9A%20Optimal%20Success%20and%20Explicit%20Circuits/Signed%20Forrelation%20with%20One%20IQP%20Query%EF%BC%9A%20Optimal%20Success%20and%20Explicit%20Circuits.pdf) · [Partially formalized](Signed%20Forrelation%20with%20One%20IQP%20Query%EF%BC%9A%20Optimal%20Success%20and%20Explicit%20Circuits/Lean/README.md)
+- **M-19** [Bit retrieval on a quantum path in linear evolution time](../Quantum%20Dynamics/Bit%20retrieval%20on%20a%20quantum%20path%20in%20linear%20evolution%20time/README.md) — Quantum Algorithms and Information / Quantum Dynamics · Quantum Algorithms and Information / Quantum Algorithms · [PDF](../Quantum%20Dynamics/Bit%20retrieval%20on%20a%20quantum%20path%20in%20linear%20evolution%20time/Bit%20retrieval%20on%20a%20quantum%20path%20in%20linear%20evolution%20time.pdf) · [Formalization in progress](../Quantum%20Dynamics/Bit%20retrieval%20on%20a%20quantum%20path%20in%20linear%20evolution%20time/Lean/README.md)

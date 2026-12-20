@@ -1,0 +1,7 @@
+# Matroid Theory · Research Directions
+
+[Research collection](../../../README.md)
+
+- **RD-14** [Serial symmetric exchange in matroids of bounded girth deficit](Serial%20symmetric%20exchange%20in%20matroids%20of%20bounded%20girth%20deficit/README.md) — Combinatorics / Matroid Theory · Probability · [PDF](Serial%20symmetric%20exchange%20in%20matroids%20of%20bounded%20girth%20deficit/Serial%20symmetric%20exchange%20in%20matroids%20of%20bounded%20girth%20deficit.pdf) · [Formalization in progress](Serial%20symmetric%20exchange%20in%20matroids%20of%20bounded%20girth%20deficit/Lean/README.md)
+- **RD-17** [Symmetric basis exchange with one order prescribed](Symmetric%20basis%20exchange%20with%20one%20order%20prescribed/README.md) — Combinatorics / Matroid Theory · Computational Complexity / Search Complexity · [PDF](Symmetric%20basis%20exchange%20with%20one%20order%20prescribed/Symmetric%20basis%20exchange%20with%20one%20order%20prescribed.pdf) · [Partially formalized](Symmetric%20basis%20exchange%20with%20one%20order%20prescribed/Lean/README.md)
+- **RD-18** [Basis reversal after a rank-one perturbation](Basis%20reversal%20after%20a%20rank-one%20perturbation/README.md) — Combinatorics / Matroid Theory · Algorithms and Optimization / Reconfiguration · [PDF](Basis%20reversal%20after%20a%20rank-one%20perturbation/Basis%20reversal%20after%20a%20rank-one%20perturbation.pdf) · [Partially formalized](Basis%20reversal%20after%20a%20rank-one%20perturbation/Lean/README.md)
