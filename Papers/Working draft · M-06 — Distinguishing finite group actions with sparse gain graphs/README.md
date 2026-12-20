@@ -27,3 +27,14 @@ Saman Farhat. “Distinguishing finite group actions with sparse gain graphs.”
 ## License
 
 [CC BY 4.0 and ancillary terms](LICENSE.md)
+
+## PDF contents
+
+- [Introduction](Distinguishing%20finite%20group%20actions%20with%20sparse%20gain%20graphs.pdf#page=1)
+- [Palettes, marks and gain graphs](Distinguishing%20finite%20group%20actions%20with%20sparse%20gain%20graphs.pdf#page=2)
+- [The exact number of cycles needed](Distinguishing%20finite%20group%20actions%20with%20sparse%20gain%20graphs.pdf#page=5)
+- [The smallest palettes at each depth](Distinguishing%20finite%20group%20actions%20with%20sparse%20gain%20graphs.pdf#page=7)
+- [Classification of the minimum pairs](Distinguishing%20finite%20group%20actions%20with%20sparse%20gain%20graphs.pdf#page=11)
+- [A criterion for polynomial coloring counts](Distinguishing%20finite%20group%20actions%20with%20sparse%20gain%20graphs.pdf#page=14)
+- [Concluding remarks](Distinguishing%20finite%20group%20actions%20with%20sparse%20gain%20graphs.pdf#page=15)
+- [Relation to earlier results](Distinguishing%20finite%20group%20actions%20with%20sparse%20gain%20graphs.pdf#page=15)

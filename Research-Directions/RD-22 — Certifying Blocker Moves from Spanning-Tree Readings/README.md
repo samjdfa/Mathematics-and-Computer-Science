@@ -28,6 +28,19 @@ Saman Farhat. “Certifying Blocker Moves from Spanning-Tree Readings.” Manusc
 
 [CC BY 4.0 and ancillary terms](LICENSE.md)
 
+## PDF contents
+
+- [Introduction](Certifying%20Blocker%20Moves%20from%20Spanning-Tree%20Readings.pdf#page=1)
+- [The graph and one round](Certifying%20Blocker%20Moves%20from%20Spanning-Tree%20Readings.pdf#page=2)
+- [One move from two readings](Certifying%20Blocker%20Moves%20from%20Spanning-Tree%20Readings.pdf#page=3)
+- [Certifying a common move](Certifying%20Blocker%20Moves%20from%20Spanning-Tree%20Readings.pdf#page=4)
+- [Computing compatible edge occurrences](Certifying%20Blocker%20Moves%20from%20Spanning-Tree%20Readings.pdf#page=6)
+- [Reports over time](Certifying%20Blocker%20Moves%20from%20Spanning-Tree%20Readings.pdf#page=8)
+- [Finite-horizon guarding](Certifying%20Blocker%20Moves%20from%20Spanning-Tree%20Readings.pdf#page=11)
+- [Relation to existing work](Certifying%20Blocker%20Moves%20from%20Spanning-Tree%20Readings.pdf#page=12)
+- [Conclusion](Certifying%20Blocker%20Moves%20from%20Spanning-Tree%20Readings.pdf#page=13)
+- [Notation](Certifying%20Blocker%20Moves%20from%20Spanning-Tree%20Readings.pdf#page=14)
+
 ## Earlier manuscript attribution
 
 The earlier version listed Amirhoshang Hoseinpour Dehkordi as coauthor. Saman Farhat is the sole author of this version by agreement.

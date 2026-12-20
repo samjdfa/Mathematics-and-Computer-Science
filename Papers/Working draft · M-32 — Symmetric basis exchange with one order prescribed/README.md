@@ -27,3 +27,14 @@ Saman Farhat. “Symmetric basis exchange with one order prescribed.” Manuscri
 ## License
 
 [CC BY 4.0 and ancillary terms](LICENSE.md)
+
+## PDF contents
+
+- [The order of the trades](Symmetric%20basis%20exchange%20with%20one%20order%20prescribed.pdf#page=1)
+- [A bound on overlapping gaps](Symmetric%20basis%20exchange%20with%20one%20order%20prescribed.pdf#page=3)
+- [A six-row obstruction and its repairs](Symmetric%20basis%20exchange%20with%20one%20order%20prescribed.pdf#page=4)
+- [Encoding a formula in one order](Symmetric%20basis%20exchange%20with%20one%20order%20prescribed.pdf#page=6)
+- [Connectivity of the binary family](Symmetric%20basis%20exchange%20with%20one%20order%20prescribed.pdf#page=8)
+- [Reversing an arbitrary partition](Symmetric%20basis%20exchange%20with%20one%20order%20prescribed.pdf#page=9)
+- [Finite calculations](Symmetric%20basis%20exchange%20with%20one%20order%20prescribed.pdf#page=13)
+- [References](Symmetric%20basis%20exchange%20with%20one%20order%20prescribed.pdf#page=13)

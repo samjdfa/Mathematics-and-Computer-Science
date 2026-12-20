@@ -27,3 +27,14 @@ Saman Farhat. “The Cost of Learning When Experiments Can Cause Irreversible Da
 ## License
 
 [CC BY 4.0 and ancillary terms](LICENSE.md)
+
+## PDF contents
+
+- [Introduction](The%20Cost%20of%20Learning%20When%20Experiments%20Can%20Cause%20Irreversible%20Damage.pdf#page=1)
+- [Model and the same-budget oracle](The%20Cost%20of%20Learning%20When%20Experiments%20Can%20Cause%20Irreversible%20Damage.pdf#page=2)
+- [The exact cost of learning](The%20Cost%20of%20Learning%20When%20Experiments%20Can%20Cause%20Irreversible%20Damage.pdf#page=4)
+- [Monitoring after the type test](The%20Cost%20of%20Learning%20When%20Experiments%20Can%20Cause%20Irreversible%20Damage.pdf#page=7)
+- [What the asymptotic policy earns at finite horizons](The%20Cost%20of%20Learning%20When%20Experiments%20Can%20Cause%20Irreversible%20Damage.pdf#page=7)
+- [Relation to prior work](The%20Cost%20of%20Learning%20When%20Experiments%20Can%20Cause%20Irreversible%20Damage.pdf#page=8)
+- [Conclusion](The%20Cost%20of%20Learning%20When%20Experiments%20Can%20Cause%20Irreversible%20Damage.pdf#page=8)
+- [Notation](The%20Cost%20of%20Learning%20When%20Experiments%20Can%20Cause%20Irreversible%20Damage.pdf#page=9)

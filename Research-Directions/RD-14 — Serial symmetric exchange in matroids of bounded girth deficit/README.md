@@ -27,3 +27,14 @@ Saman Farhat. “Serial symmetric exchange in matroids of bounded girth deficit.
 ## License
 
 [CC BY 4.0 and ancillary terms](LICENSE.md)
+
+## PDF contents
+
+- [1 Definitions and the exchange problem](Serial%20symmetric%20exchange%20in%20matroids%20of%20bounded%20girth%20deficit.pdf#page=1)
+- [2 Main results](Serial%20symmetric%20exchange%20in%20matroids%20of%20bounded%20girth%20deficit.pdf#page=3)
+- [3 Passing a failure to higher rank](Serial%20symmetric%20exchange%20in%20matroids%20of%20bounded%20girth%20deficit.pdf#page=4)
+- [4 Setting aside the elements in small cocircuits](Serial%20symmetric%20exchange%20in%20matroids%20of%20bounded%20girth%20deficit.pdf#page=4)
+- [5 Choosing two subsets without replacement](Serial%20symmetric%20exchange%20in%20matroids%20of%20bounded%20girth%20deficit.pdf#page=7)
+- [6 Reaching the two ends of the order](Serial%20symmetric%20exchange%20in%20matroids%20of%20bounded%20girth%20deficit.pdf#page=9)
+- [7 Completing the middle exchanges](Serial%20symmetric%20exchange%20in%20matroids%20of%20bounded%20girth%20deficit.pdf#page=10)
+- [8 Prescribing the last elements](Serial%20symmetric%20exchange%20in%20matroids%20of%20bounded%20girth%20deficit.pdf#page=12)

@@ -27,3 +27,14 @@ Saman Farhat. “Recognizing Singleton-Optimal Locally Repairable Codes.” Manu
 ## License
 
 [CC BY 4.0 and ancillary terms](LICENSE.md)
+
+## PDF contents
+
+- [The recognition problem](Recognizing%20Singleton-Optimal%20Locally%20Repairable%20Codes.pdf#page=1)
+- [Repair checks and a criterion at distance two](Recognizing%20Singleton-Optimal%20Locally%20Repairable%20Codes.pdf#page=2)
+- [Recovering the basis from column multiplicities](Recognizing%20Singleton-Optimal%20Locally%20Repairable%20Codes.pdf#page=3)
+- [Decomposing the binary repair search](Recognizing%20Singleton-Optimal%20Locally%20Repairable%20Codes.pdf#page=5)
+- [Recognition at larger target distance](Recognizing%20Singleton-Optimal%20Locally%20Repairable%20Codes.pdf#page=8)
+- [Weighted short bases at arbitrary slack](Recognizing%20Singleton-Optimal%20Locally%20Repairable%20Codes.pdf#page=11)
+- [Consequences and open questions](Recognizing%20Singleton-Optimal%20Locally%20Repairable%20Codes.pdf#page=13)
+- [Binary affine slices and the length constraint](Recognizing%20Singleton-Optimal%20Locally%20Repairable%20Codes.pdf#page=14)

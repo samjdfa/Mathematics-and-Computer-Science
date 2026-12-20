@@ -27,3 +27,13 @@ Saman Farhat. â€œRecovering cyclic triple covers from locally repairable codes.â
 ## License
 
 [CC BY 4.0 and ancillary terms](LICENSE.md)
+
+## PDF contents
+
+- [The inverse problem](Recovering%20cyclic%20triple%20covers%20from%20locally%20repairable%20codes.pdf#page=1)
+- [Recovering the fibres and their common base](Recovering%20cyclic%20triple%20covers%20from%20locally%20repairable%20codes.pdf#page=3)
+- [From two weights to a branch equation](Recovering%20cyclic%20triple%20covers%20from%20locally%20repairable%20codes.pdf#page=6)
+- [Recovering the elliptic twist and the origin](Recovering%20cyclic%20triple%20covers%20from%20locally%20repairable%20codes.pdf#page=8)
+- [All monomial equivalences](Recovering%20cyclic%20triple%20covers%20from%20locally%20repairable%20codes.pdf#page=9)
+- [How much of the curve does the code retain?](Recovering%20cyclic%20triple%20covers%20from%20locally%20repairable%20codes.pdf#page=11)
+- [Binary inputs, running time and finite checks](Recovering%20cyclic%20triple%20covers%20from%20locally%20repairable%20codes.pdf#page=14)

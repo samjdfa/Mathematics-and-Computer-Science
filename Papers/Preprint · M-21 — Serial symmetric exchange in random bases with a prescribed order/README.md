@@ -27,3 +27,12 @@ Saman Farhat. “Serial symmetric exchange in random bases with a prescribed ord
 ## License
 
 [CC BY 4.0 and ancillary terms](LICENSE.md)
+
+## PDF contents
+
+- [The problem and the result](Serial%20symmetric%20exchange%20in%20random%20bases%20with%20a%20prescribed%20order.pdf#page=1)
+- [Testing an exchange after part of the order is known](Serial%20symmetric%20exchange%20in%20random%20bases%20with%20a%20prescribed%20order.pdf#page=2)
+- [What ordinary greedy exchange gives](Serial%20symmetric%20exchange%20in%20random%20bases%20with%20a%20prescribed%20order.pdf#page=4)
+- [Choosing columns for the last trades](Serial%20symmetric%20exchange%20in%20random%20bases%20with%20a%20prescribed%20order.pdf#page=5)
+- [Completing the exchange](Serial%20symmetric%20exchange%20in%20random%20bases%20with%20a%20prescribed%20order.pdf#page=7)
+- [References](Serial%20symmetric%20exchange%20in%20random%20bases%20with%20a%20prescribed%20order.pdf#page=9)

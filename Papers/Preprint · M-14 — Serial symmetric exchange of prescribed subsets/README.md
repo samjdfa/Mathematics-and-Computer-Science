@@ -27,3 +27,14 @@ Saman Farhat. “Serial symmetric exchange of prescribed subsets.” Manuscript,
 ## License
 
 [CC BY 4.0 and ancillary terms](LICENSE.md)
+
+## PDF contents
+
+- [The prescribed exchange problem](Serial%20symmetric%20exchange%20of%20prescribed%20subsets.pdf#page=1)
+- [Four elements that cannot move in four exchanges](Serial%20symmetric%20exchange%20of%20prescribed%20subsets.pdf#page=2)
+- [Finding a first partner that can stay](Serial%20symmetric%20exchange%20of%20prescribed%20subsets.pdf#page=4)
+- [Every prescribed triple can be exchanged](Serial%20symmetric%20exchange%20of%20prescribed%20subsets.pdf#page=6)
+- [What the field permits](Serial%20symmetric%20exchange%20of%20prescribed%20subsets.pdf#page=8)
+- [An example in every positive characteristic](Serial%20symmetric%20exchange%20of%20prescribed%20subsets.pdf#page=9)
+- [A computer-assisted classification for binary four-sets](Serial%20symmetric%20exchange%20of%20prescribed%20subsets.pdf#page=10)
+- [References](Serial%20symmetric%20exchange%20of%20prescribed%20subsets.pdf#page=13)

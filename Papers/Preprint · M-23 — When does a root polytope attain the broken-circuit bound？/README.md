@@ -27,3 +27,17 @@ Saman Farhat. “When does a root polytope attain the broken-circuit bound?.” 
 ## License
 
 [CC BY 4.0 and ancillary terms](LICENSE.md)
+
+## PDF contents
+
+- [1 Introduction](When%20does%20a%20root%20polytope%20attain%20the%20broken-circuit%20bound%EF%BC%9F.pdf#page=1)
+- [2 A comparison for triangulations](When%20does%20a%20root%20polytope%20attain%20the%20broken-circuit%20bound%EF%BC%9F.pdf#page=3)
+- [3 Equality and the Radon points](When%20does%20a%20root%20polytope%20attain%20the%20broken-circuit%20bound%EF%BC%9F.pdf#page=6)
+- [4 The two bounds for root polytopes](When%20does%20a%20root%20polytope%20attain%20the%20broken-circuit%20bound%EF%BC%9F.pdf#page=8)
+- [5 Which matroids admit equality?](When%20does%20a%20root%20polytope%20attain%20the%20broken-circuit%20bound%EF%BC%9F.pdf#page=9)
+- [6 Graphs and examples](When%20does%20a%20root%20polytope%20attain%20the%20broken-circuit%20bound%EF%BC%9F.pdf#page=11)
+- [7 Can one orientation maximize every coefficient?](When%20does%20a%20root%20polytope%20attain%20the%20broken-circuit%20bound%EF%BC%9F.pdf#page=12)
+- [8 Two-edge paths between two poles](When%20does%20a%20root%20polytope%20attain%20the%20broken-circuit%20bound%EF%BC%9F.pdf#page=15)
+- [9 Two maximal polynomials for the acyclic family](When%20does%20a%20root%20polytope%20attain%20the%20broken-circuit%20bound%EF%BC%9F.pdf#page=17)
+- [10 How far can the volume be from the bound?](When%20does%20a%20root%20polytope%20attain%20the%20broken-circuit%20bound%EF%BC%9F.pdf#page=18)
+- [A Calculating both polynomials for the two squares](When%20does%20a%20root%20polytope%20attain%20the%20broken-circuit%20bound%EF%BC%9F.pdf#page=19)

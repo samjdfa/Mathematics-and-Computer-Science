@@ -28,6 +28,18 @@ Saman Farhat. “Balanced levels on gain grids and chains of marked squares.” 
 
 [CC BY 4.0 and ancillary terms](LICENSE.md)
 
+## PDF contents
+
+- [1. Introduction](Balanced%20levels%20on%20gain%20grids%20and%20chains%20of%20marked%20squares.pdf#page=1)
+- [2. Gains and ordered levels](Balanced%20levels%20on%20gain%20grids%20and%20chains%20of%20marked%20squares.pdf#page=2)
+- [3. The interval-chain bound](Balanced%20levels%20on%20gain%20grids%20and%20chains%20of%20marked%20squares.pdf#page=4)
+- [4. Rectangular grids](Balanced%20levels%20on%20gain%20grids%20and%20chains%20of%20marked%20squares.pdf#page=5)
+- [5. Random support patterns](Balanced%20levels%20on%20gain%20grids%20and%20chains%20of%20marked%20squares.pdf#page=8)
+- [6. Conclusion and remaining questions](Balanced%20levels%20on%20gain%20grids%20and%20chains%20of%20marked%20squares.pdf#page=9)
+- [Appendix A. Computational checks](Balanced%20levels%20on%20gain%20grids%20and%20chains%20of%20marked%20squares.pdf#page=10)
+- [Appendix B. Index of notation](Balanced%20levels%20on%20gain%20grids%20and%20chains%20of%20marked%20squares.pdf#page=10)
+- [References](Balanced%20levels%20on%20gain%20grids%20and%20chains%20of%20marked%20squares.pdf#page=10)
+
 ## Earlier manuscript attribution
 
 The earlier version listed Hamed Pakatchi as coauthor. Saman Farhat is the sole author of this version by agreement.

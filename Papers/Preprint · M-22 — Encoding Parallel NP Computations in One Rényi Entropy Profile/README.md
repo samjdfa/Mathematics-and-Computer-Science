@@ -27,3 +27,16 @@ Saman Farhat. “Encoding Parallel NP Computations in One Rényi Entropy Profile
 ## License
 
 [CC BY 4.0 and ancillary terms](LICENSE.md)
+
+## PDF contents
+
+- [One sampler, several entropy tests](Encoding%20Parallel%20NP%20Computations%20in%20One%20R%C3%A9nyi%20Entropy%20Profile.pdf#page=1)
+- [Encoding a batch of satisfiability queries](Encoding%20Parallel%20NP%20Computations%20in%20One%20R%C3%A9nyi%20Entropy%20Profile.pdf#page=3)
+- [Reading a profile from its circuit](Encoding%20Parallel%20NP%20Computations%20in%20One%20R%C3%A9nyi%20Entropy%20Profile.pdf#page=5)
+- [When collisions can be seen by sampling](Encoding%20Parallel%20NP%20Computations%20in%20One%20R%C3%A9nyi%20Entropy%20Profile.pdf#page=7)
+- [Which tests are already hard at fixed length?](Encoding%20Parallel%20NP%20Computations%20in%20One%20R%C3%A9nyi%20Entropy%20Profile.pdf#page=9)
+- [Which lists of counts can one sampler realize?](Encoding%20Parallel%20NP%20Computations%20in%20One%20R%C3%A9nyi%20Entropy%20Profile.pdf#page=11)
+- [The membership-query obstruction at arbitrary depth](Encoding%20Parallel%20NP%20Computations%20in%20One%20R%C3%A9nyi%20Entropy%20Profile.pdf#page=15)
+- [Complexity by regime and open comparisons](Encoding%20Parallel%20NP%20Computations%20in%20One%20R%C3%A9nyi%20Entropy%20Profile.pdf#page=17)
+- [Two counts in one sampler](Encoding%20Parallel%20NP%20Computations%20in%20One%20R%C3%A9nyi%20Entropy%20Profile.pdf#page=17)
+- [Three nested counts in four orders](Encoding%20Parallel%20NP%20Computations%20in%20One%20R%C3%A9nyi%20Entropy%20Profile.pdf#page=19)

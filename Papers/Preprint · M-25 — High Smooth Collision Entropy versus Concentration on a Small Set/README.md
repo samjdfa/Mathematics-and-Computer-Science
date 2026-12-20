@@ -27,3 +27,18 @@ Saman Farhat. “High Smooth Collision Entropy versus Concentration on a Small S
 ## License
 
 [CC BY 4.0 and ancillary terms](LICENSE.md)
+
+## PDF contents
+
+- [Introduction](High%20Smooth%20Collision%20Entropy%20versus%20Concentration%20on%20a%20Small%20Set.pdf#page=1)
+- [Sampler model and promises](High%20Smooth%20Collision%20Entropy%20versus%20Concentration%20on%20a%20Small%20Set.pdf#page=2)
+- [The concentration promise](High%20Smooth%20Collision%20Entropy%20versus%20Concentration%20on%20a%20Small%20Set.pdf#page=4)
+- [Full-support hardness from independent samples](High%20Smooth%20Collision%20Entropy%20versus%20Concentration%20on%20a%20Small%20Set.pdf#page=9)
+- [Counting hardness at equal and close radii](High%20Smooth%20Collision%20Entropy%20versus%20Concentration%20on%20a%20Small%20Set.pdf#page=11)
+- [Deciding smooth collision entropy on general circuits](High%20Smooth%20Collision%20Entropy%20versus%20Concentration%20on%20a%20Small%20Set.pdf#page=14)
+- [Orders near Shannon entropy](High%20Smooth%20Collision%20Entropy%20versus%20Concentration%20on%20a%20Small%20Set.pdf#page=17)
+- [Open classifications](High%20Smooth%20Collision%20Entropy%20versus%20Concentration%20on%20a%20Small%20Set.pdf#page=19)
+- [Clipping probabilities and computing the exact collision sum](High%20Smooth%20Collision%20Entropy%20versus%20Concentration%20on%20a%20Small%20Set.pdf#page=19)
+- [An explicit reduction to Statistical Difference from Uniform](High%20Smooth%20Collision%20Entropy%20versus%20Concentration%20on%20a%20Small%20Set.pdf#page=21)
+- [Counting details for the oracle algorithms](High%20Smooth%20Collision%20Entropy%20versus%20Concentration%20on%20a%20Small%20Set.pdf#page=22)
+- [Examples beyond the near-Shannon bound](High%20Smooth%20Collision%20Entropy%20versus%20Concentration%20on%20a%20Small%20Set.pdf#page=23)

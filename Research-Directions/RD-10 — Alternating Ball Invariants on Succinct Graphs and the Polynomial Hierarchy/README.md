@@ -27,3 +27,21 @@ Saman Farhat. “Alternating Ball Invariants on Succinct Graphs and the Polynomi
 ## License
 
 [CC BY 4.0 and ancillary terms](LICENSE.md)
+
+## PDF contents
+
+- [Introduction](Alternating%20Ball%20Invariants%20on%20Succinct%20Graphs%20and%20the%20Polynomial%20Hierarchy.pdf#page=2)
+- [Preliminaries and representation models](Alternating%20Ball%20Invariants%20on%20Succinct%20Graphs%20and%20the%20Polynomial%20Hierarchy.pdf#page=4)
+- [The alternating ball hierarchy Ak](Alternating%20Ball%20Invariants%20on%20Succinct%20Graphs%20and%20the%20Polynomial%20Hierarchy.pdf#page=6)
+- [Upper bounds from short path certificates](Alternating%20Ball%20Invariants%20on%20Succinct%20Graphs%20and%20the%20Polynomial%20Hierarchy.pdf#page=9)
+- [Uniform completeness at every fixed level](Alternating%20Ball%20Invariants%20on%20Succinct%20Graphs%20and%20the%20Polynomial%20Hierarchy.pdf#page=10)
+- [Sufficient conditions for transferring the reduction](Alternating%20Ball%20Invariants%20on%20Succinct%20Graphs%20and%20the%20Polynomial%20Hierarchy.pdf#page=15)
+- [Hub covering for maximum matchings](Alternating%20Ball%20Invariants%20on%20Succinct%20Graphs%20and%20the%20Polynomial%20Hierarchy.pdf#page=17)
+- [Obstructions to a matching reduction](Alternating%20Ball%20Invariants%20on%20Succinct%20Graphs%20and%20the%20Polynomial%20Hierarchy.pdf#page=19)
+- [Gluing matching graphs at several contacts](Alternating%20Ball%20Invariants%20on%20Succinct%20Graphs%20and%20the%20Polynomial%20Hierarchy.pdf#page=26)
+- [A quadratic cost for reaching a centre](Alternating%20Ball%20Invariants%20on%20Succinct%20Graphs%20and%20the%20Polynomial%20Hierarchy.pdf#page=29)
+- [Open questions](Alternating%20Ball%20Invariants%20on%20Succinct%20Graphs%20and%20the%20Polynomial%20Hierarchy.pdf#page=33)
+- [Conclusion](Alternating%20Ball%20Invariants%20on%20Succinct%20Graphs%20and%20the%20Polynomial%20Hierarchy.pdf#page=34)
+- [Finite matching and energy computations](Alternating%20Ball%20Invariants%20on%20Succinct%20Graphs%20and%20the%20Polynomial%20Hierarchy.pdf#page=34)
+- [Reproducibility: computer-assisted claims](Alternating%20Ball%20Invariants%20on%20Succinct%20Graphs%20and%20the%20Polynomial%20Hierarchy.pdf#page=35)
+- [Index of notation](Alternating%20Ball%20Invariants%20on%20Succinct%20Graphs%20and%20the%20Polynomial%20Hierarchy.pdf#page=36)

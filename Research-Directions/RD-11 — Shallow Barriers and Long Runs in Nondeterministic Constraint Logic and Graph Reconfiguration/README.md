@@ -27,3 +27,18 @@ Saman Farhat. “Shallow Barriers and Long Runs in Nondeterministic Constraint L
 ## License
 
 [CC BY 4.0 and ancillary terms](LICENSE.md)
+
+## PDF contents
+
+- [Introduction](Shallow%20Barriers%20and%20Long%20Runs%20in%20Nondeterministic%20Constraint%20Logic%20and%20Graph%20Reconfiguration.pdf#page=1)
+- [Paths, thresholds and defect counts](Shallow%20Barriers%20and%20Long%20Runs%20in%20Nondeterministic%20Constraint%20Logic%20and%20Graph%20Reconfiguration.pdf#page=3)
+- [When a decoder preserves a run](Shallow%20Barriers%20and%20Long%20Runs%20in%20Nondeterministic%20Constraint%20Logic%20and%20Graph%20Reconfiguration.pdf#page=6)
+- [From Boolean formulas to orientations](Shallow%20Barriers%20and%20Long%20Runs%20in%20Nondeterministic%20Constraint%20Logic%20and%20Graph%20Reconfiguration.pdf#page=7)
+- [From orientations to independent sets](Shallow%20Barriers%20and%20Long%20Runs%20in%20Nondeterministic%20Constraint%20Logic%20and%20Graph%20Reconfiguration.pdf#page=16)
+- [Long runs on an equality ring](Shallow%20Barriers%20and%20Long%20Runs%20in%20Nondeterministic%20Constraint%20Logic%20and%20Graph%20Reconfiguration.pdf#page=21)
+- [The complexity of avoiding long runs](Shallow%20Barriers%20and%20Long%20Runs%20in%20Nondeterministic%20Constraint%20Logic%20and%20Graph%20Reconfiguration.pdf#page=25)
+- [What fails when a token or a decoding condition is removed](Shallow%20Barriers%20and%20Long%20Runs%20in%20Nondeterministic%20Constraint%20Logic%20and%20Graph%20Reconfiguration.pdf#page=31)
+- [Related work](Shallow%20Barriers%20and%20Long%20Runs%20in%20Nondeterministic%20Constraint%20Logic%20and%20Graph%20Reconfiguration.pdf#page=32)
+- [Conclusions and open questions](Shallow%20Barriers%20and%20Long%20Runs%20in%20Nondeterministic%20Constraint%20Logic%20and%20Graph%20Reconfiguration.pdf#page=33)
+- [Computational checks](Shallow%20Barriers%20and%20Long%20Runs%20in%20Nondeterministic%20Constraint%20Logic%20and%20Graph%20Reconfiguration.pdf#page=34)
+- [Index of notation](Shallow%20Barriers%20and%20Long%20Runs%20in%20Nondeterministic%20Constraint%20Logic%20and%20Graph%20Reconfiguration.pdf#page=34)

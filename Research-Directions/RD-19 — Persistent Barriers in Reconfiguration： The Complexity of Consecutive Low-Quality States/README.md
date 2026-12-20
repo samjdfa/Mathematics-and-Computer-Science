@@ -27,3 +27,17 @@ Saman Farhat. “Persistent Barriers in Reconfiguration: The Complexity of Conse
 ## License
 
 [CC BY 4.0 and ancillary terms](LICENSE.md)
+
+## PDF contents
+
+- [Introduction](Persistent%20Barriers%20in%20Reconfiguration%EF%BC%9A%20The%20Complexity%20of%20Consecutive%20Low-Quality%20States.pdf#page=1)
+- [Run width and the decision problem](Persistent%20Barriers%20in%20Reconfiguration%EF%BC%9A%20The%20Complexity%20of%20Consecutive%20Low-Quality%20States.pdf#page=4)
+- [When a decoder preserves a bad interval](Persistent%20Barriers%20in%20Reconfiguration%EF%BC%9A%20The%20Complexity%20of%20Consecutive%20Low-Quality%20States.pdf#page=10)
+- [Persistent barriers in binary q-CSP](Persistent%20Barriers%20in%20Reconfiguration%EF%BC%9A%20The%20Complexity%20of%20Consecutive%20Low-Quality%20States.pdf#page=11)
+- [Persistent barriers in E3-SAT](Persistent%20Barriers%20in%20Reconfiguration%EF%BC%9A%20The%20Complexity%20of%20Consecutive%20Low-Quality%20States.pdf#page=16)
+- [Bounded-occurrence E3-SAT](Persistent%20Barriers%20in%20Reconfiguration%EF%BC%9A%20The%20Complexity%20of%20Consecutive%20Low-Quality%20States.pdf#page=21)
+- [A limit of plurality decoding](Persistent%20Barriers%20in%20Reconfiguration%EF%BC%9A%20The%20Complexity%20of%20Consecutive%20Low-Quality%20States.pdf#page=29)
+- [Run width in 2-CNF and Horn formulas](Persistent%20Barriers%20in%20Reconfiguration%EF%BC%9A%20The%20Complexity%20of%20Consecutive%20Low-Quality%20States.pdf#page=31)
+- [Conclusion and open questions](Persistent%20Barriers%20in%20Reconfiguration%EF%BC%9A%20The%20Complexity%20of%20Consecutive%20Low-Quality%20States.pdf#page=33)
+- [Completeness walks for the clause chain](Persistent%20Barriers%20in%20Reconfiguration%EF%BC%9A%20The%20Complexity%20of%20Consecutive%20Low-Quality%20States.pdf#page=34)
+- [Index of notation](Persistent%20Barriers%20in%20Reconfiguration%EF%BC%9A%20The%20Complexity%20of%20Consecutive%20Low-Quality%20States.pdf#page=35)

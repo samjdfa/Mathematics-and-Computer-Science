@@ -27,3 +27,15 @@ Saman Farhat. “Diligent Reducibility on Cantor Space.” Manuscript, version 1
 ## License
 
 [CC BY 4.0 and ancillary terms](LICENSE.md)
+
+## PDF contents
+
+- [One program for every prefix](Diligent%20Reducibility%20on%20Cantor%20Space.pdf#page=1)
+- [What the first one reveals](Diligent%20Reducibility%20on%20Cantor%20Space.pdf#page=3)
+- [Matching finite tables](Diligent%20Reducibility%20on%20Cantor%20Space.pdf#page=4)
+- [Enumerable sets and intermediate degrees](Diligent%20Reducibility%20on%20Cantor%20Space.pdf#page=6)
+- [How far into a block must we look?](Diligent%20Reducibility%20on%20Cantor%20Space.pdf#page=8)
+- [No greatest lower bound](Diligent%20Reducibility%20on%20Cantor%20Space.pdf#page=11)
+- [Further questions](Diligent%20Reducibility%20on%20Cantor%20Space.pdf#page=15)
+- [Comparing tables supplied after entry](Diligent%20Reducibility%20on%20Cantor%20Space.pdf#page=15)
+- [A membership bit and a path](Diligent%20Reducibility%20on%20Cantor%20Space.pdf#page=16)

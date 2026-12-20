@@ -27,3 +27,22 @@ Saman Farhat. “Peak Loss and Temporary Capacity Along Sparse Regression Paths.
 ## License
 
 [CC BY 4.0 and ancillary terms](LICENSE.md)
+
+## PDF contents
+
+- [Introduction](Peak%20Loss%20and%20Temporary%20Capacity%20Along%20Sparse%20Regression%20Paths.pdf#page=1)
+- [From coefficient updates to a graph of supports](Peak%20Loss%20and%20Temporary%20Capacity%20Along%20Sparse%20Regression%20Paths.pdf#page=3)
+- [An exact search when coordinates share directions](Peak%20Loss%20and%20Temporary%20Capacity%20Along%20Sparse%20Regression%20Paths.pdf#page=5)
+- [A relative peak guarantee for arbitrary factor rows](Peak%20Loss%20and%20Temporary%20Capacity%20Along%20Sparse%20Regression%20Paths.pdf#page=7)
+- [How many slots keep a replacement below a loss ceiling?](Peak%20Loss%20and%20Temporary%20Capacity%20Along%20Sparse%20Regression%20Paths.pdf#page=9)
+- [When alignment determines the entire path](Peak%20Loss%20and%20Temporary%20Capacity%20Along%20Sparse%20Regression%20Paths.pdf#page=10)
+- [One-coefficient updates and the vacancy value](Peak%20Loss%20and%20Temporary%20Capacity%20Along%20Sparse%20Regression%20Paths.pdf#page=14)
+- [Mass concentration, capacity, and perturbations](Peak%20Loss%20and%20Temporary%20Capacity%20Along%20Sparse%20Regression%20Paths.pdf#page=16)
+- [A restricted learning-and-installation consequence](Peak%20Loss%20and%20Temporary%20Capacity%20Along%20Sparse%20Regression%20Paths.pdf#page=20)
+- [Limits of alignment](Peak%20Loss%20and%20Temporary%20Capacity%20Along%20Sparse%20Regression%20Paths.pdf#page=22)
+- [Relation to earlier path and endpoint guarantees](Peak%20Loss%20and%20Temporary%20Capacity%20Along%20Sparse%20Regression%20Paths.pdf#page=24)
+- [Conclusion](Peak%20Loss%20and%20Temporary%20Capacity%20Along%20Sparse%20Regression%20Paths.pdf#page=26)
+- [Precision and bounded sampling](Peak%20Loss%20and%20Temporary%20Capacity%20Along%20Sparse%20Regression%20Paths.pdf#page=26)
+- [Exact finite certificates](Peak%20Loss%20and%20Temporary%20Capacity%20Along%20Sparse%20Regression%20Paths.pdf#page=27)
+- [Reproducing the finite calculations](Peak%20Loss%20and%20Temporary%20Capacity%20Along%20Sparse%20Regression%20Paths.pdf#page=30)
+- [Index of notation](Peak%20Loss%20and%20Temporary%20Capacity%20Along%20Sparse%20Regression%20Paths.pdf#page=30)

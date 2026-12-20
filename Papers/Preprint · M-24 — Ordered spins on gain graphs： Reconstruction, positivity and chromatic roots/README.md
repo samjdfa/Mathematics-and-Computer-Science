@@ -27,3 +27,21 @@ Saman Farhat. “Ordered spins on gain graphs: Reconstruction, positivity and ch
 ## License
 
 [CC BY 4.0 and ancillary terms](LICENSE.md)
+
+## PDF contents
+
+- [1 Introduction](Ordered%20spins%20on%20gain%20graphs%EF%BC%9A%20Reconstruction%2C%20positivity%20and%20chromatic%20roots.pdf#page=1)
+- [2 An ordered spin model](Ordered%20spins%20on%20gain%20graphs%EF%BC%9A%20Reconstruction%2C%20positivity%20and%20chromatic%20roots.pdf#page=3)
+- [3 Two orders and the information they retain](Ordered%20spins%20on%20gain%20graphs%EF%BC%9A%20Reconstruction%2C%20positivity%20and%20chromatic%20roots.pdf#page=5)
+- [4 Why a single shortcut can matter](Ordered%20spins%20on%20gain%20graphs%EF%BC%9A%20Reconstruction%2C%20positivity%20and%20chromatic%20roots.pdf#page=8)
+- [5 Reconstructing from one integer](Ordered%20spins%20on%20gain%20graphs%EF%BC%9A%20Reconstruction%2C%20positivity%20and%20chromatic%20roots.pdf#page=11)
+- [6 Which targets can detect reversal?](Ordered%20spins%20on%20gain%20graphs%EF%BC%9A%20Reconstruction%2C%20positivity%20and%20chromatic%20roots.pdf#page=17)
+- [7 Avoidance and the common shift](Ordered%20spins%20on%20gain%20graphs%EF%BC%9A%20Reconstruction%2C%20positivity%20and%20chromatic%20roots.pdf#page=18)
+- [8 Constructing negative values](Ordered%20spins%20on%20gain%20graphs%EF%BC%9A%20Reconstruction%2C%20positivity%20and%20chromatic%20roots.pdf#page=23)
+- [9 How close to zero can a root be?](Ordered%20spins%20on%20gain%20graphs%EF%BC%9A%20Reconstruction%2C%20positivity%20and%20chromatic%20roots.pdf#page=28)
+- [10 Proportional color counts in gain-graph coloring](Ordered%20spins%20on%20gain%20graphs%EF%BC%9A%20Reconstruction%2C%20positivity%20and%20chromatic%20roots.pdf#page=34)
+- [11 Reconstruction up to a fixed order](Ordered%20spins%20on%20gain%20graphs%EF%BC%9A%20Reconstruction%2C%20positivity%20and%20chromatic%20roots.pdf#page=37)
+- [12 Further questions](Ordered%20spins%20on%20gain%20graphs%EF%BC%9A%20Reconstruction%2C%20positivity%20and%20chromatic%20roots.pdf#page=41)
+- [A Reconstruction from exponent support](Ordered%20spins%20on%20gain%20graphs%EF%BC%9A%20Reconstruction%2C%20positivity%20and%20chromatic%20roots.pdf#page=41)
+- [B Optimal interval tests for the two examples](Ordered%20spins%20on%20gain%20graphs%EF%BC%9A%20Reconstruction%2C%20positivity%20and%20chromatic%20roots.pdf#page=43)
+- [C A criterion for paths and cycles](Ordered%20spins%20on%20gain%20graphs%EF%BC%9A%20Reconstruction%2C%20positivity%20and%20chromatic%20roots.pdf#page=45)

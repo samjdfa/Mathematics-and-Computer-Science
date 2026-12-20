@@ -27,3 +27,12 @@ Saman Farhat. “Signed Forrelation with One IQP Query: Optimal Success and Expl
 ## License
 
 [CC BY 4.0 and ancillary terms](LICENSE.md)
+
+## PDF contents
+
+- [The sign decision](Signed%20Forrelation%20with%20One%20IQP%20Query%EF%BC%9A%20Optimal%20Success%20and%20Explicit%20Circuits.pdf#page=1)
+- [Constructing the sign test](Signed%20Forrelation%20with%20One%20IQP%20Query%EF%BC%9A%20Optimal%20Success%20and%20Explicit%20Circuits.pdf#page=3)
+- [An upper bound on each promise level](Signed%20Forrelation%20with%20One%20IQP%20Query%EF%BC%9A%20Optimal%20Success%20and%20Explicit%20Circuits.pdf#page=6)
+- [How many real sign gates and extra qubits are necessary?](Signed%20Forrelation%20with%20One%20IQP%20Query%EF%BC%9A%20Optimal%20Success%20and%20Explicit%20Circuits.pdf#page=8)
+- [Which address pairings allow perfect interference?](Signed%20Forrelation%20with%20One%20IQP%20Query%EF%BC%9A%20Optimal%20Success%20and%20Explicit%20Circuits.pdf#page=11)
+- [Conclusion](Signed%20Forrelation%20with%20One%20IQP%20Query%EF%BC%9A%20Optimal%20Success%20and%20Explicit%20Circuits.pdf#page=12)

@@ -27,3 +27,12 @@ Saman Farhat. “Covering Spanning Trees by Pairs of Incident Edges.” Manuscri
 ## License
 
 [CC BY 4.0 and ancillary terms](LICENSE.md)
+
+## PDF contents
+
+- [Which pairs can we discard?](Covering%20Spanning%20Trees%20by%20Pairs%20of%20Incident%20Edges.pdf#page=1)
+- [How to certify failure](Covering%20Spanning%20Trees%20by%20Pairs%20of%20Incident%20Edges.pdf#page=3)
+- [Encoding truth assignments by a forest](Covering%20Spanning%20Trees%20by%20Pairs%20of%20Incident%20Edges.pdf#page=6)
+- [Turning requirements into star rows](Covering%20Spanning%20Trees%20by%20Pairs%20of%20Incident%20Edges.pdf#page=8)
+- [The host graph and the initial tree](Covering%20Spanning%20Trees%20by%20Pairs%20of%20Incident%20Edges.pdf#page=9)
+- [From clauses to a budget on rows](Covering%20Spanning%20Trees%20by%20Pairs%20of%20Incident%20Edges.pdf#page=11)

@@ -27,3 +27,21 @@ Saman Farhat. “Energy Barriers and Interior Runs of Shortest Flip Paths on Bin
 ## License
 
 [CC BY 4.0 and ancillary terms](LICENSE.md)
+
+## PDF contents
+
+- [Introduction](Energy%20Barriers%20and%20Interior%20Runs%20of%20Shortest%20Flip%20Paths%20on%20Binary%20Chains.pdf#page=1)
+- [1 A sharp energy bound at a common wall price](Energy%20Barriers%20and%20Interior%20Runs%20of%20Shortest%20Flip%20Paths%20on%20Binary%20Chains.pdf#page=2)
+- [2 How much allowance does a row of unequal prices need?](Energy%20Barriers%20and%20Interior%20Runs%20of%20Shortest%20Flip%20Paths%20on%20Binary%20Chains.pdf#page=5)
+- [3 An eight-site route that must start in the middle](Energy%20Barriers%20and%20Interior%20Runs%20of%20Shortest%20Flip%20Paths%20on%20Binary%20Chains.pdf#page=7)
+- [4 Prescribing the price of each extra run](Energy%20Barriers%20and%20Interior%20Runs%20of%20Shortest%20Flip%20Paths%20on%20Binary%20Chains.pdf#page=9)
+- [5 What limits the number of interior runs?](Energy%20Barriers%20and%20Interior%20Runs%20of%20Shortest%20Flip%20Paths%20on%20Binary%20Chains.pdf#page=13)
+- [A Detours, execution and circular chains](Energy%20Barriers%20and%20Interior%20Runs%20of%20Shortest%20Flip%20Paths%20on%20Binary%20Chains.pdf#page=15)
+- [B The exact allowance for an ordered row of prices](Energy%20Barriers%20and%20Interior%20Runs%20of%20Shortest%20Flip%20Paths%20on%20Binary%20Chains.pdf#page=18)
+- [C How many price levels pay for a run?](Energy%20Barriers%20and%20Interior%20Runs%20of%20Shortest%20Flip%20Paths%20on%20Binary%20Chains.pdf#page=25)
+- [D Reordering a path while preserving an energy limit](Energy%20Barriers%20and%20Interior%20Runs%20of%20Shortest%20Flip%20Paths%20on%20Binary%20Chains.pdf#page=28)
+- [E Prices drawn from intervals](Energy%20Barriers%20and%20Interior%20Runs%20of%20Shortest%20Flip%20Paths%20on%20Binary%20Chains.pdf#page=31)
+- [F Changing the number of flips between checkpoints](Energy%20Barriers%20and%20Interior%20Runs%20of%20Shortest%20Flip%20Paths%20on%20Binary%20Chains.pdf#page=33)
+- [G Other wall prices and other site costs](Energy%20Barriers%20and%20Interior%20Runs%20of%20Shortest%20Flip%20Paths%20on%20Binary%20Chains.pdf#page=36)
+- [H Other constructions and finite certificates](Energy%20Barriers%20and%20Interior%20Runs%20of%20Shortest%20Flip%20Paths%20on%20Binary%20Chains.pdf#page=39)
+- [I Proofs for restricted price sets](Energy%20Barriers%20and%20Interior%20Runs%20of%20Shortest%20Flip%20Paths%20on%20Binary%20Chains.pdf#page=44)

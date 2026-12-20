@@ -38,6 +38,18 @@ Saman Farhat. “Bit retrieval on a quantum path in linear evolution time.” Ma
 
 [CC BY 4.0 and ancillary terms](LICENSE.md)
 
+## PDF contents
+
+- [Introduction](Bit%20retrieval%20on%20a%20quantum%20path%20in%20linear%20evolution%20time.pdf#page=1)
+- [The path and the access model](Bit%20retrieval%20on%20a%20quantum%20path%20in%20linear%20evolution%20time.pdf#page=2)
+- [The policy and its guarantees](Bit%20retrieval%20on%20a%20quantum%20path%20in%20linear%20evolution%20time.pdf#page=3)
+- [Time and measurement bounds](Bit%20retrieval%20on%20a%20quantum%20path%20in%20linear%20evolution%20time.pdf#page=5)
+- [Proof of the uniform contraction](Bit%20retrieval%20on%20a%20quantum%20path%20in%20linear%20evolution%20time.pdf#page=7)
+- [A lower bound with retained information](Bit%20retrieval%20on%20a%20quantum%20path%20in%20linear%20evolution%20time.pdf#page=12)
+- [Finite-size evolution and measurement costs](Bit%20retrieval%20on%20a%20quantum%20path%20in%20linear%20evolution%20time.pdf#page=15)
+- [Conclusion](Bit%20retrieval%20on%20a%20quantum%20path%20in%20linear%20evolution%20time.pdf#page=16)
+- [A bound for small timing errors](Bit%20retrieval%20on%20a%20quantum%20path%20in%20linear%20evolution%20time.pdf#page=17)
+
 ## Earlier manuscript attribution
 
 The earlier version listed Farzad Didehvar as coauthor. Saman Farhat is the sole author of this version by agreement.

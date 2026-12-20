@@ -27,3 +27,15 @@ Saman Farhat. “Order derivatives of powered Rényi entropy on finite alphabets
 ## License
 
 [CC BY 4.0 and ancillary terms](LICENSE.md)
+
+## PDF contents
+
+- [Entropy at a fixed order](Order%20derivatives%20of%20powered%20R%C3%A9nyi%20entropy%20on%20finite%20alphabets.pdf#page=1)
+- [Bias and the binary order derivative](Order%20derivatives%20of%20powered%20R%C3%A9nyi%20entropy%20on%20finite%20alphabets.pdf#page=3)
+- [The two laws that bound the slopes](Order%20derivatives%20of%20powered%20R%C3%A9nyi%20entropy%20on%20finite%20alphabets.pdf#page=6)
+- [The threshold near a point mass](Order%20derivatives%20of%20powered%20R%C3%A9nyi%20entropy%20on%20finite%20alphabets.pdf#page=7)
+- [Opposite slopes through order one half](Order%20derivatives%20of%20powered%20R%C3%A9nyi%20entropy%20on%20finite%20alphabets.pdf#page=9)
+- [From one half to the ternary threshold](Order%20derivatives%20of%20powered%20R%C3%A9nyi%20entropy%20on%20finite%20alphabets.pdf#page=11)
+- [The slopes near maximum entropy](Order%20derivatives%20of%20powered%20R%C3%A9nyi%20entropy%20on%20finite%20alphabets.pdf#page=12)
+- [What the critical orders determine](Order%20derivatives%20of%20powered%20R%C3%A9nyi%20entropy%20on%20finite%20alphabets.pdf#page=14)
+- [The interval certificate](Order%20derivatives%20of%20powered%20R%C3%A9nyi%20entropy%20on%20finite%20alphabets.pdf#page=14)

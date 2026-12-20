@@ -27,3 +27,16 @@ Saman Farhat. “Silver Colorings with Permutation Gains: Realization and Unique
 ## License
 
 [CC BY 4.0 and ancillary terms](LICENSE.md)
+
+## PDF contents
+
+- [Introduction](Silver%20Colorings%20with%20Permutation%20Gains%EF%BC%9A%20Realization%20and%20Unique%20Extension.pdf#page=1)
+- [Gain-silver colorings and diagonals](Silver%20Colorings%20with%20Permutation%20Gains%EF%BC%9A%20Realization%20and%20Unique%20Extension.pdf#page=3)
+- [Realizing a prescribed state](Silver%20Colorings%20with%20Permutation%20Gains%EF%BC%9A%20Realization%20and%20Unique%20Extension.pdf#page=5)
+- [Transitive actions and exact counts](Silver%20Colorings%20with%20Permutation%20Gains%EF%BC%9A%20Realization%20and%20Unique%20Extension.pdf#page=7)
+- [Unique extension for fixed gains](Silver%20Colorings%20with%20Permutation%20Gains%EF%BC%9A%20Realization%20and%20Unique%20Extension.pdf#page=10)
+- [Cover and efficient-domination interpretation](Silver%20Colorings%20with%20Permutation%20Gains%EF%BC%9A%20Realization%20and%20Unique%20Extension.pdf#page=12)
+- [Gain 2-switches and regular-bipartite support generation](Silver%20Colorings%20with%20Permutation%20Gains%EF%BC%9A%20Realization%20and%20Unique%20Extension.pdf#page=14)
+- [Separation examples and finite checks](Silver%20Colorings%20with%20Permutation%20Gains%EF%BC%9A%20Realization%20and%20Unique%20Extension.pdf#page=17)
+- [Consequences and open questions](Silver%20Colorings%20with%20Permutation%20Gains%EF%BC%9A%20Realization%20and%20Unique%20Extension.pdf#page=18)
+- [Index of notation](Silver%20Colorings%20with%20Permutation%20Gains%EF%BC%9A%20Realization%20and%20Unique%20Extension.pdf#page=19)

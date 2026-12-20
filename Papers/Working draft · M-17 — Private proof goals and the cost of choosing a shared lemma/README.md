@@ -27,3 +27,16 @@ Saman Farhat. “Private proof goals and the cost of choosing a shared lemma.”
 ## License
 
 [CC BY 4.0 and ancillary terms](LICENSE.md)
+
+## PDF contents
+
+- [Choosing which shared lemma to request](Private%20proof%20goals%20and%20the%20cost%20of%20choosing%20a%20shared%20lemma.pdf#page=1)
+- [A consultation as a choice of edge](Private%20proof%20goals%20and%20the%20cost%20of%20choosing%20a%20shared%20lemma.pdf#page=2)
+- [Finding a partner from nearby and distant rows](Private%20proof%20goals%20and%20the%20cost%20of%20choosing%20a%20shared%20lemma.pdf#page=3)
+- [Why some lift requires many reads](Private%20proof%20goals%20and%20the%20cost%20of%20choosing%20a%20shared%20lemma.pdf#page=4)
+- [An achievable cost at intermediate thresholds](Private%20proof%20goals%20and%20the%20cost%20of%20choosing%20a%20shared%20lemma.pdf#page=6)
+- [Approximating the best score at bounded degree](Private%20proof%20goals%20and%20the%20cost%20of%20choosing%20a%20shared%20lemma.pdf#page=7)
+- [Closing a vanishing privacy gap on paths](Private%20proof%20goals%20and%20the%20cost%20of%20choosing%20a%20shared%20lemma.pdf#page=9)
+- [Related problems and limits](Private%20proof%20goals%20and%20the%20cost%20of%20choosing%20a%20shared%20lemma.pdf#page=10)
+- [The switched paths and the lower bounds](Private%20proof%20goals%20and%20the%20cost%20of%20choosing%20a%20shared%20lemma.pdf#page=11)
+- [When a lemma has several proofs](Private%20proof%20goals%20and%20the%20cost%20of%20choosing%20a%20shared%20lemma.pdf#page=13)

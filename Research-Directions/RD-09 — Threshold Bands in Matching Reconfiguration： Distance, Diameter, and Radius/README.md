@@ -27,3 +27,17 @@ Saman Farhat. “Threshold Bands in Matching Reconfiguration: Distance, Diameter
 ## License
 
 [CC BY 4.0 and ancillary terms](LICENSE.md)
+
+## PDF contents
+
+- [Introduction](Threshold%20Bands%20in%20Matching%20Reconfiguration%EF%BC%9A%20Distance%2C%20Diameter%2C%20and%20Radius.pdf#page=1)
+- [Preliminaries](Threshold%20Bands%20in%20Matching%20Reconfiguration%EF%BC%9A%20Distance%2C%20Diameter%2C%20and%20Radius.pdf#page=3)
+- [The composition algebra of matching flip graphs](Threshold%20Bands%20in%20Matching%20Reconfiguration%EF%BC%9A%20Distance%2C%20Diameter%2C%20and%20Radius.pdf#page=7)
+- [The rigid-threshold lifting theorem](Threshold%20Bands%20in%20Matching%20Reconfiguration%EF%BC%9A%20Distance%2C%20Diameter%2C%20and%20Radius.pdf#page=11)
+- [Flip distance: the NP level](Threshold%20Bands%20in%20Matching%20Reconfiguration%EF%BC%9A%20Distance%2C%20Diameter%2C%20and%20Radius.pdf#page=14)
+- [Diameter: the second level](Threshold%20Bands%20in%20Matching%20Reconfiguration%EF%BC%9A%20Distance%2C%20Diameter%2C%20and%20Radius.pdf#page=16)
+- [Radius: the third level](Threshold%20Bands%20in%20Matching%20Reconfiguration%EF%BC%9A%20Distance%2C%20Diameter%2C%20and%20Radius.pdf#page=21)
+- [Consequences and open questions](Threshold%20Bands%20in%20Matching%20Reconfiguration%EF%BC%9A%20Distance%2C%20Diameter%2C%20and%20Radius.pdf#page=24)
+- [Explicit local excursions](Threshold%20Bands%20in%20Matching%20Reconfiguration%EF%BC%9A%20Distance%2C%20Diameter%2C%20and%20Radius.pdf#page=25)
+- [Finite checks](Threshold%20Bands%20in%20Matching%20Reconfiguration%EF%BC%9A%20Distance%2C%20Diameter%2C%20and%20Radius.pdf#page=27)
+- [Index of notation](Threshold%20Bands%20in%20Matching%20Reconfiguration%EF%BC%9A%20Distance%2C%20Diameter%2C%20and%20Radius.pdf#page=27)

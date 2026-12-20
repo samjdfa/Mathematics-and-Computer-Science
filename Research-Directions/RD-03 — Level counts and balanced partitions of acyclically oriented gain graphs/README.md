@@ -27,3 +27,16 @@ Saman Farhat. “Level counts and balanced partitions of acyclically oriented ga
 ## License
 
 [CC BY 4.0 and ancillary terms](LICENSE.md)
+
+## PDF contents
+
+- [1. Introduction](Level%20counts%20and%20balanced%20partitions%20of%20acyclically%20oriented%20gain%20graphs.pdf#page=1)
+- [2. Gains and ordered level maps](Level%20counts%20and%20balanced%20partitions%20of%20acyclically%20oriented%20gain%20graphs.pdf#page=2)
+- [3. Level counts that admit an unbalanced fiber](Level%20counts%20and%20balanced%20partitions%20of%20acyclically%20oriented%20gain%20graphs.pdf#page=4)
+- [4. The balanced threshold and unbalanced intervals](Level%20counts%20and%20balanced%20partitions%20of%20acyclically%20oriented%20gain%20graphs.pdf#page=7)
+- [5. Minimizing over acyclic orientations](Level%20counts%20and%20balanced%20partitions%20of%20acyclically%20oriented%20gain%20graphs.pdf#page=9)
+- [6. The complexity of two balanced levels](Level%20counts%20and%20balanced%20partitions%20of%20acyclically%20oriented%20gain%20graphs.pdf#page=10)
+- [7. Consequences and further questions](Level%20counts%20and%20balanced%20partitions%20of%20acyclically%20oriented%20gain%20graphs.pdf#page=13)
+- [Appendix A. Computational checks](Level%20counts%20and%20balanced%20partitions%20of%20acyclically%20oriented%20gain%20graphs.pdf#page=14)
+- [Appendix B. Index of notation](Level%20counts%20and%20balanced%20partitions%20of%20acyclically%20oriented%20gain%20graphs.pdf#page=14)
+- [References](Level%20counts%20and%20balanced%20partitions%20of%20acyclically%20oriented%20gain%20graphs.pdf#page=15)

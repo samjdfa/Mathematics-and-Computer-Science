@@ -27,3 +27,12 @@ Saman Farhat. “Keeping Colours Frequent with Finite Memory.” Manuscript, ver
 ## License
 
 [CC BY 4.0 and ancillary terms](LICENSE.md)
+
+## PDF contents
+
+- [How often can two colours be chosen?](Keeping%20Colours%20Frequent%20with%20Finite%20Memory.pdf#page=1)
+- [One distribution per offer](Keeping%20Colours%20Frequent%20with%20Finite%20Memory.pdf#page=3)
+- [When is the spectral bound exact?](Keeping%20Colours%20Frequent%20with%20Finite%20Memory.pdf#page=5)
+- [Groups of arbitrary sizes](Keeping%20Colours%20Frequent%20with%20Finite%20Memory.pdf#page=8)
+- [Examples and the role of memory](Keeping%20Colours%20Frequent%20with%20Finite%20Memory.pdf#page=10)
+- [Spanning trees as colours](Keeping%20Colours%20Frequent%20with%20Finite%20Memory.pdf#page=13)

@@ -27,3 +27,22 @@ Saman Farhat. “Minimizing the Largest Flip in Perfect Matching Reconfiguration
 ## License
 
 [CC BY 4.0 and ancillary terms](LICENSE.md)
+
+## PDF contents
+
+- [Introduction](Minimizing%20the%20Largest%20Flip%20in%20Perfect%20Matching%20Reconfiguration.pdf#page=1)
+- [A chain of square flips](Minimizing%20the%20Largest%20Flip%20in%20Perfect%20Matching%20Reconfiguration.pdf#page=4)
+- [Certificates at large caps](Minimizing%20the%20Largest%20Flip%20in%20Perfect%20Matching%20Reconfiguration.pdf#page=8)
+- [Encoding the optimum with a path](Minimizing%20the%20Largest%20Flip%20in%20Perfect%20Matching%20Reconfiguration.pdf#page=10)
+- [An additive approximation scheme](Minimizing%20the%20Largest%20Flip%20in%20Perfect%20Matching%20Reconfiguration.pdf#page=16)
+- [The number of flips under a cap](Minimizing%20the%20Largest%20Flip%20in%20Perfect%20Matching%20Reconfiguration.pdf#page=24)
+- [Conclusion](Minimizing%20the%20Largest%20Flip%20in%20Perfect%20Matching%20Reconfiguration.pdf#page=26)
+- [Local matching lists](Minimizing%20the%20Largest%20Flip%20in%20Perfect%20Matching%20Reconfiguration.pdf#page=26)
+- [Recognizing a proposed square route](Minimizing%20the%20Largest%20Flip%20in%20Perfect%20Matching%20Reconfiguration.pdf#page=27)
+- [Mixed-length gaps from the earlier edge gadget](Minimizing%20the%20Largest%20Flip%20in%20Perfect%20Matching%20Reconfiguration.pdf#page=27)
+- [Further consequences of cycle splitting](Minimizing%20the%20Largest%20Flip%20in%20Perfect%20Matching%20Reconfiguration.pdf#page=28)
+- [Cycle rank and distance from the maximum cap](Minimizing%20the%20Largest%20Flip%20in%20Perfect%20Matching%20Reconfiguration.pdf#page=29)
+- [Time spent below perfect size](Minimizing%20the%20Largest%20Flip%20in%20Perfect%20Matching%20Reconfiguration.pdf#page=30)
+- [Direct tests for two linear widths](Minimizing%20the%20Largest%20Flip%20in%20Perfect%20Matching%20Reconfiguration.pdf#page=31)
+- [Finding a crossing by linear optimization](Minimizing%20the%20Largest%20Flip%20in%20Perfect%20Matching%20Reconfiguration.pdf#page=35)
+- [How a nice-path gap transfers to flips](Minimizing%20the%20Largest%20Flip%20in%20Perfect%20Matching%20Reconfiguration.pdf#page=37)

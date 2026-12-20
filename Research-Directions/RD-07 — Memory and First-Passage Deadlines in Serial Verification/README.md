@@ -28,6 +28,19 @@ Saman Farhat. “Memory and First-Passage Deadlines in Serial Verification.” M
 
 [CC BY 4.0 and ancillary terms](LICENSE.md)
 
+## PDF contents
+
+- [Introduction](Memory%20and%20First-Passage%20Deadlines%20in%20Serial%20Verification.pdf#page=1)
+- [The test, the archive and the deadline](Memory%20and%20First-Passage%20Deadlines%20in%20Serial%20Verification.pdf#page=3)
+- [Reducing recovery to the unread tests](Memory%20and%20First-Passage%20Deadlines%20in%20Serial%20Verification.pdf#page=4)
+- [Sublinear memory when the hypergraph varies](Memory%20and%20First-Passage%20Deadlines%20in%20Serial%20Verification.pdf#page=6)
+- [The one-way threshold for a fixed test](Memory%20and%20First-Passage%20Deadlines%20in%20Serial%20Verification.pdf#page=8)
+- [The fixed-test recovery deadline](Memory%20and%20First-Passage%20Deadlines%20in%20Serial%20Verification.pdf#page=10)
+- [Two memory rates on five vertices](Memory%20and%20First-Passage%20Deadlines%20in%20Serial%20Verification.pdf#page=11)
+- [What determines the deadline?](Memory%20and%20First-Passage%20Deadlines%20in%20Serial%20Verification.pdf#page=13)
+- [Hitting times at a held boundary](Memory%20and%20First-Passage%20Deadlines%20in%20Serial%20Verification.pdf#page=14)
+- [A finite code for the five-vertex test](Memory%20and%20First-Passage%20Deadlines%20in%20Serial%20Verification.pdf#page=15)
+
 ## Earlier manuscript attribution
 
 The earlier version listed Farzad Didehvar as coauthor. Saman Farhat is the sole author of this version by agreement.

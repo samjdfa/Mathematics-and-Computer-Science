@@ -27,3 +27,17 @@ Saman Farhat. “How many goals can one proof request hide?.” Manuscript, vers
 ## License
 
 [CC BY 4.0 and ancillary terms](LICENSE.md)
+
+## PDF contents
+
+- [One question, two routes](How%20many%20goals%20can%20one%20proof%20request%20hide%EF%BC%9F.pdf#page=1)
+- [What a proof request guarantees](How%20many%20goals%20can%20one%20proof%20request%20hide%EF%BC%9F.pdf#page=2)
+- [One more edge in the helper's proof](How%20many%20goals%20can%20one%20proof%20request%20hide%EF%BC%9F.pdf#page=3)
+- [Testing a request on a given graph](How%20many%20goals%20can%20one%20proof%20request%20hide%EF%BC%9F.pdf#page=7)
+- [When an inference can require two facts](How%20many%20goals%20can%20one%20proof%20request%20hide%EF%BC%9F.pdf#page=8)
+- [The observer, the prior and the cost of help](How%20many%20goals%20can%20one%20proof%20request%20hide%EF%BC%9F.pdf#page=10)
+- [Two layers determine which targets a pair guarantees](How%20many%20goals%20can%20one%20proof%20request%20hide%EF%BC%9F.pdf#page=12)
+- [Shared and separately charged paths on a torus](How%20many%20goals%20can%20one%20proof%20request%20hide%EF%BC%9F.pdf#page=13)
+- [The first cap that permits an earlier fork](How%20many%20goals%20can%20one%20proof%20request%20hide%EF%BC%9F.pdf#page=14)
+- [Larger reply budgets](How%20many%20goals%20can%20one%20proof%20request%20hide%EF%BC%9F.pdf#page=15)
+- [The fractional cover with one missing fork column](How%20many%20goals%20can%20one%20proof%20request%20hide%EF%BC%9F.pdf#page=17)

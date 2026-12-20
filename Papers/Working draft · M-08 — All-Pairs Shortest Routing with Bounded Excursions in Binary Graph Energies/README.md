@@ -27,3 +27,17 @@ Saman Farhat. “All-Pairs Shortest Routing with Bounded Excursions in Binary Gr
 ## License
 
 [CC BY 4.0 and ancillary terms](LICENSE.md)
+
+## PDF contents
+
+- [The all-pairs routing problem](All-Pairs%20Shortest%20Routing%20with%20Bounded%20Excursions%20in%20Binary%20Graph%20Energies.pdf#page=1)
+- [Short blocks and failure certificates](All-Pairs%20Shortest%20Routing%20with%20Bounded%20Excursions%20in%20Binary%20Graph%20Energies.pdf#page=4)
+- [Variable run bounds and coordinate intervals](All-Pairs%20Shortest%20Routing%20with%20Bounded%20Excursions%20in%20Binary%20Graph%20Energies.pdf#page=6)
+- [Height caps, layouts and an NP-complete slice](All-Pairs%20Shortest%20Routing%20with%20Bounded%20Excursions%20in%20Binary%20Graph%20Energies.pdf#page=11)
+- [Failure at a supplied starting state](All-Pairs%20Shortest%20Routing%20with%20Bounded%20Excursions%20in%20Binary%20Graph%20Energies.pdf#page=15)
+- [Reciprocal weights and exact excursions](All-Pairs%20Shortest%20Routing%20with%20Bounded%20Excursions%20in%20Binary%20Graph%20Energies.pdf#page=17)
+- [Connected graphs with run bound one](All-Pairs%20Shortest%20Routing%20with%20Bounded%20Excursions%20in%20Binary%20Graph%20Energies.pdf#page=21)
+- [Related work](All-Pairs%20Shortest%20Routing%20with%20Bounded%20Excursions%20in%20Binary%20Graph%20Energies.pdf#page=23)
+- [Conclusion and open questions](All-Pairs%20Shortest%20Routing%20with%20Bounded%20Excursions%20in%20Binary%20Graph%20Energies.pdf#page=25)
+- [Complete enumeration for the five-vertex example](All-Pairs%20Shortest%20Routing%20with%20Bounded%20Excursions%20in%20Binary%20Graph%20Energies.pdf#page=26)
+- [Index of notation](All-Pairs%20Shortest%20Routing%20with%20Bounded%20Excursions%20in%20Binary%20Graph%20Energies.pdf#page=26)

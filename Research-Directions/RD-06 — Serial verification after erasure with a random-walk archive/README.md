@@ -28,6 +28,21 @@ Saman Farhat. â€œSerial verification after erasure with a random-walk archive.â€
 
 [CC BY 4.0 and ancillary terms](LICENSE.md)
 
+## PDF contents
+
+- [Introduction](Serial%20verification%20after%20erasure%20with%20a%20random-walk%20archive.pdf#page=1)
+- [A serial trial with erasure and rereading](Serial%20verification%20after%20erasure%20with%20a%20random-walk%20archive.pdf#page=2)
+- [Recovering one uniformly requested bit](Serial%20verification%20after%20erasure%20with%20a%20random-walk%20archive.pdf#page=3)
+- [Passing every check in an untouched prefix](Serial%20verification%20after%20erasure%20with%20a%20random-walk%20archive.pdf#page=5)
+- [The false-acceptance curve](Serial%20verification%20after%20erasure%20with%20a%20random-walk%20archive.pdf#page=6)
+- [From a memory rate to a travel distance](Serial%20verification%20after%20erasure%20with%20a%20random-walk%20archive.pdf#page=9)
+- [A commitment tested at one random position](Serial%20verification%20after%20erasure%20with%20a%20random-walk%20archive.pdf#page=10)
+- [When an address reveals the legal set](Serial%20verification%20after%20erasure%20with%20a%20random-walk%20archive.pdf#page=12)
+- [The critical window in the binary check](Serial%20verification%20after%20erasure%20with%20a%20random-walk%20archive.pdf#page=14)
+- [An achievable rate for the language verifier](Serial%20verification%20after%20erasure%20with%20a%20random-walk%20archive.pdf#page=15)
+- [Conclusion](Serial%20verification%20after%20erasure%20with%20a%20random-walk%20archive.pdf#page=17)
+- [Verification with only the branch record](Serial%20verification%20after%20erasure%20with%20a%20random-walk%20archive.pdf#page=17)
+
 ## Earlier manuscript attribution
 
 The earlier version listed Farzad Didehvar as coauthor. Saman Farhat is the sole author of this version by agreement.

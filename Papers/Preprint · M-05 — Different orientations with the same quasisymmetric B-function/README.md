@@ -27,3 +27,16 @@ Saman Farhat. “Different orientations with the same quasisymmetric B-function.
 ## License
 
 [CC BY 4.0 and ancillary terms](LICENSE.md)
+
+## PDF contents
+
+- [1 Two reconstruction questions](Different%20orientations%20with%20the%20same%20quasisymmetric%20B-function.pdf#page=1)
+- [2 Four roots and two terminals](Different%20orientations%20with%20the%20same%20quasisymmetric%20B-function.pdf#page=3)
+- [3 Exchanging colors without exchanging vertices](Different%20orientations%20with%20the%20same%20quasisymmetric%20B-function.pdf#page=4)
+- [4 Opposite orientations of a rigid graph](Different%20orientations%20with%20the%20same%20quasisymmetric%20B-function.pdf#page=5)
+- [5 Arbitrarily high vertex connectivity](Different%20orientations%20with%20the%20same%20quasisymmetric%20B-function.pdf#page=6)
+- [6 Reversing one arc](Different%20orientations%20with%20the%20same%20quasisymmetric%20B-function.pdf#page=7)
+- [7 Independent edge reversals in a dense graph](Different%20orientations%20with%20the%20same%20quasisymmetric%20B-function.pdf#page=8)
+- [8 Rigidity and the minimum cuts](Different%20orientations%20with%20the%20same%20quasisymmetric%20B-function.pdf#page=9)
+- [9 What the examples distinguish](Different%20orientations%20with%20the%20same%20quasisymmetric%20B-function.pdf#page=10)
+- [10 Two separating tests](Different%20orientations%20with%20the%20same%20quasisymmetric%20B-function.pdf#page=11)

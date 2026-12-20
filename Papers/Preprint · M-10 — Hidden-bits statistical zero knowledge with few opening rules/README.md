@@ -27,3 +27,16 @@ Saman Farhat. â€œHidden-bits statistical zero knowledge with few opening rules.â
 ## License
 
 [CC BY 4.0 and ancillary terms](LICENSE.md)
+
+## PDF contents
+
+- [What an opening tells the verifier](Hidden-bits%20statistical%20zero%20knowledge%20with%20few%20opening%20rules.pdf#page=1)
+- [Opening rules and the entropy test](Hidden-bits%20statistical%20zero%20knowledge%20with%20few%20opening%20rules.pdf#page=2)
+- [Four privately chosen opening rules](Hidden-bits%20statistical%20zero%20knowledge%20with%20few%20opening%20rules.pdf#page=4)
+- [Many rules with shared positions](Hidden-bits%20statistical%20zero%20knowledge%20with%20few%20opening%20rules.pdf#page=6)
+- [When fair completion reverses the entropy comparison](Hidden-bits%20statistical%20zero%20knowledge%20with%20few%20opening%20rules.pdf#page=8)
+- [Reproducing the choice of positions](Hidden-bits%20statistical%20zero%20knowledge%20with%20few%20opening%20rules.pdf#page=9)
+- [The information used to choose an opening](Hidden-bits%20statistical%20zero%20knowledge%20with%20few%20opening%20rules.pdf#page=11)
+- [The cost of choosing positions in a Hamiltonian-cycle proof](Hidden-bits%20statistical%20zero%20knowledge%20with%20few%20opening%20rules.pdf#page=12)
+- [Related models and open questions](Hidden-bits%20statistical%20zero%20knowledge%20with%20few%20opening%20rules.pdf#page=15)
+- [The scalar inequality for four trees](Hidden-bits%20statistical%20zero%20knowledge%20with%20few%20opening%20rules.pdf#page=16)

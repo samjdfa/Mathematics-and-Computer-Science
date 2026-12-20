@@ -27,3 +27,16 @@ Saman Farhat. “Avoiding One Star in a Random Spanning-Tree Walk.” Manuscript
 ## License
 
 [CC BY 4.0 and ancillary terms](LICENSE.md)
+
+## PDF contents
+
+- [One forbidden tree](Avoiding%20One%20Star%20in%20a%20Random%20Spanning-Tree%20Walk.pdf#page=1)
+- [Changing the guard](Avoiding%20One%20Star%20in%20a%20Random%20Spanning-Tree%20Walk.pdf#page=4)
+- [Matching blockers in the complement of a tree](Avoiding%20One%20Star%20in%20a%20Random%20Spanning-Tree%20Walk.pdf#page=5)
+- [Two or three blockers](Avoiding%20One%20Star%20in%20a%20Random%20Spanning-Tree%20Walk.pdf#page=7)
+- [Concentrating blockers in a clique](Avoiding%20One%20Star%20in%20a%20Random%20Spanning-Tree%20Walk.pdf#page=8)
+- [Near saturation and the three excluded counts](Avoiding%20One%20Star%20in%20a%20Random%20Spanning-Tree%20Walk.pdf#page=10)
+- [Parity and capacity on wheels](Avoiding%20One%20Star%20in%20a%20Random%20Spanning-Tree%20Walk.pdf#page=12)
+- [Mixing with a fixed number of blockers](Avoiding%20One%20Star%20in%20a%20Random%20Spanning-Tree%20Walk.pdf#page=20)
+- [Further questions](Avoiding%20One%20Star%20in%20a%20Random%20Spanning-Tree%20Walk.pdf#page=23)
+- [Choosing intermediate edges for two motions](Avoiding%20One%20Star%20in%20a%20Random%20Spanning-Tree%20Walk.pdf#page=23)

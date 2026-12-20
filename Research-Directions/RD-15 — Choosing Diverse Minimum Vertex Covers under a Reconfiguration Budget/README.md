@@ -28,6 +28,21 @@ Saman Farhat. “Choosing Diverse Minimum Vertex Covers under a Reconfiguration 
 
 [CC BY 4.0 and ancillary terms](LICENSE.md)
 
+## PDF contents
+
+- [Introduction](Choosing%20Diverse%20Minimum%20Vertex%20Covers%20under%20a%20Reconfiguration%20Budget.pdf#page=1)
+- [Barriers and pair quotas](Choosing%20Diverse%20Minimum%20Vertex%20Covers%20under%20a%20Reconfiguration%20Budget.pdf#page=3)
+- [One decomposition for all minimum covers](Choosing%20Diverse%20Minimum%20Vertex%20Covers%20under%20a%20Reconfiguration%20Budget.pdf#page=5)
+- [Farthest reachable and separated pairs on bipartite graphs](Choosing%20Diverse%20Minimum%20Vertex%20Covers%20under%20a%20Reconfiguration%20Budget.pdf#page=10)
+- [Selecting a portfolio on a tree decomposition](Choosing%20Diverse%20Minimum%20Vertex%20Covers%20under%20a%20Reconfiguration%20Budget.pdf#page=11)
+- [Compatibility under independent choices](Choosing%20Diverse%20Minimum%20Vertex%20Covers%20under%20a%20Reconfiguration%20Budget.pdf#page=13)
+- [When a pair quota makes optimal diversity hard](Choosing%20Diverse%20Minimum%20Vertex%20Covers%20under%20a%20Reconfiguration%20Budget.pdf#page=18)
+- [The price of a pair quota](Choosing%20Diverse%20Minimum%20Vertex%20Covers%20under%20a%20Reconfiguration%20Budget.pdf#page=23)
+- [What the regions settle and what remains open](Choosing%20Diverse%20Minimum%20Vertex%20Covers%20under%20a%20Reconfiguration%20Budget.pdf#page=27)
+- [Two layout calculations](Choosing%20Diverse%20Minimum%20Vertex%20Covers%20under%20a%20Reconfiguration%20Budget.pdf#page=29)
+- [Recognizing the branch construction](Choosing%20Diverse%20Minimum%20Vertex%20Covers%20under%20a%20Reconfiguration%20Budget.pdf#page=29)
+- [Index of notation](Choosing%20Diverse%20Minimum%20Vertex%20Covers%20under%20a%20Reconfiguration%20Budget.pdf#page=30)
+
 ## Earlier manuscript attribution
 
 The earlier version listed Saad Mneimneh as coauthor. Saman Farhat is the sole author of this version by agreement.

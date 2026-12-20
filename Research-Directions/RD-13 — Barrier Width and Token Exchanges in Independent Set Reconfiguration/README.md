@@ -27,3 +27,18 @@ Saman Farhat. “Barrier Width and Token Exchanges in Independent Set Reconfigur
 ## License
 
 [CC BY 4.0 and ancillary terms](LICENSE.md)
+
+## PDF contents
+
+- [Introduction](Barrier%20Width%20and%20Token%20Exchanges%20in%20Independent%20Set%20Reconfiguration.pdf#page=1)
+- [Preliminaries](Barrier%20Width%20and%20Token%20Exchanges%20in%20Independent%20Set%20Reconfiguration.pdf#page=3)
+- [From barrier width to multiple token jumping](Barrier%20Width%20and%20Token%20Exchanges%20in%20Independent%20Set%20Reconfiguration.pdf#page=5)
+- [Bounds from the endpoint difference](Barrier%20Width%20and%20Token%20Exchanges%20in%20Independent%20Set%20Reconfiguration.pdf#page=7)
+- [The exact realisable region](Barrier%20Width%20and%20Token%20Exchanges%20in%20Independent%20Set%20Reconfiguration.pdf#page=8)
+- [Width three and extendable sets](Barrier%20Width%20and%20Token%20Exchanges%20in%20Independent%20Set%20Reconfiguration.pdf#page=11)
+- [Width is PSPACE-hard at depth exactly two](Barrier%20Width%20and%20Token%20Exchanges%20in%20Independent%20Set%20Reconfiguration.pdf#page=12)
+- [Regular bipartite graphs and isoperimetry](Barrier%20Width%20and%20Token%20Exchanges%20in%20Independent%20Set%20Reconfiguration.pdf#page=16)
+- [Conclusion and open questions](Barrier%20Width%20and%20Token%20Exchanges%20in%20Independent%20Set%20Reconfiguration.pdf#page=20)
+- [Deferred proofs](Barrier%20Width%20and%20Token%20Exchanges%20in%20Independent%20Set%20Reconfiguration.pdf#page=21)
+- [Finite checks](Barrier%20Width%20and%20Token%20Exchanges%20in%20Independent%20Set%20Reconfiguration.pdf#page=22)
+- [Index of notation](Barrier%20Width%20and%20Token%20Exchanges%20in%20Independent%20Set%20Reconfiguration.pdf#page=23)

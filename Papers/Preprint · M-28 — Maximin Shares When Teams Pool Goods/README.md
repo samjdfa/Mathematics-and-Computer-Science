@@ -27,3 +27,17 @@ Saman Farhat. “Maximin Shares When Teams Pool Goods.” Manuscript, version 1.
 ## License
 
 [CC BY 4.0 and ancillary terms](LICENSE.md)
+
+## PDF contents
+
+- [Introduction](Maximin%20Shares%20When%20Teams%20Pool%20Goods.pdf#page=1)
+- [Goods, placements and meetings](Maximin%20Shares%20When%20Teams%20Pool%20Goods.pdf#page=2)
+- [Why every pair suffices for additive values](Maximin%20Shares%20When%20Teams%20Pool%20Goods.pdf#page=3)
+- [When larger teams can save a copy](Maximin%20Shares%20When%20Teams%20Pool%20Goods.pdf#page=8)
+- [When agents can choose a team](Maximin%20Shares%20When%20Teams%20Pool%20Goods.pdf#page=10)
+- [The worst-case cost of a promise](Maximin%20Shares%20When%20Teams%20Pool%20Goods.pdf#page=11)
+- [Open questions](Maximin%20Shares%20When%20Teams%20Pool%20Goods.pdf#page=16)
+- [Realizing the list of pieces](Maximin%20Shares%20When%20Teams%20Pool%20Goods.pdf#page=17)
+- [How high can one target be?](Maximin%20Shares%20When%20Teams%20Pool%20Goods.pdf#page=19)
+- [Four agents and all four triples](Maximin%20Shares%20When%20Teams%20Pool%20Goods.pdf#page=21)
+- [Evaluating the tree bound](Maximin%20Shares%20When%20Teams%20Pool%20Goods.pdf#page=22)

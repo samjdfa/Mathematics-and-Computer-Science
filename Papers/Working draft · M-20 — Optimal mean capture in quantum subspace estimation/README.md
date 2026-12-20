@@ -27,3 +27,16 @@ Saman Farhat. “Optimal mean capture in quantum subspace estimation.” Manuscr
 ## License
 
 [CC BY 4.0 and ancillary terms](LICENSE.md)
+
+## PDF contents
+
+- [Estimating a subspace by what it retains](Optimal%20mean%20capture%20in%20quantum%20subspace%20estimation.pdf#page=1)
+- [The score of a report in a symmetry sector](Optimal%20mean%20capture%20in%20quantum%20subspace%20estimation.pdf#page=3)
+- [A sharp bound for a reported subspace](Optimal%20mean%20capture%20in%20quantum%20subspace%20estimation.pdf#page=4)
+- [One measurement for every report dimension](Optimal%20mean%20capture%20in%20quantum%20subspace%20estimation.pdf#page=7)
+- [A hidden plane and the cost of each omitted direction](Optimal%20mean%20capture%20in%20quantum%20subspace%20estimation.pdf#page=8)
+- [Finite-copy values and asymptotic loss](Optimal%20mean%20capture%20in%20quantum%20subspace%20estimation.pdf#page=10)
+- [Success at a prescribed threshold](Optimal%20mean%20capture%20in%20quantum%20subspace%20estimation.pdf#page=11)
+- [Conclusion](Optimal%20mean%20capture%20in%20quantum%20subspace%20estimation.pdf#page=12)
+- [Computing the directional spectrum](Optimal%20mean%20capture%20in%20quantum%20subspace%20estimation.pdf#page=12)
+- [Fluctuations of the row lengths](Optimal%20mean%20capture%20in%20quantum%20subspace%20estimation.pdf#page=13)

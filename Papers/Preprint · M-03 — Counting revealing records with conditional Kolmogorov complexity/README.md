@@ -27,3 +27,14 @@ Saman Farhat. “Counting revealing records with conditional Kolmogorov complexi
 ## License
 
 [CC BY 4.0 and ancillary terms](LICENSE.md)
+
+## PDF contents
+
+- [What the reader learns from the list](Counting%20revealing%20records%20with%20conditional%20Kolmogorov%20complexity.pdf#page=1)
+- [One string and its records](Counting%20revealing%20records%20with%20conditional%20Kolmogorov%20complexity.pdf#page=2)
+- [How many bits can a record name save?](Counting%20revealing%20records%20with%20conditional%20Kolmogorov%20complexity.pdf#page=4)
+- [Counting one record at a time](Counting%20revealing%20records%20with%20conditional%20Kolmogorov%20complexity.pdf#page=7)
+- [Decision problems expressed by a comparison](Counting%20revealing%20records%20with%20conditional%20Kolmogorov%20complexity.pdf#page=8)
+- [The width of an indispensable record](Counting%20revealing%20records%20with%20conditional%20Kolmogorov%20complexity.pdf#page=10)
+- [Questions left by the bounds](Counting%20revealing%20records%20with%20conditional%20Kolmogorov%20complexity.pdf#page=12)
+- [Bounds for a separately chosen polarization exponent](Counting%20revealing%20records%20with%20conditional%20Kolmogorov%20complexity.pdf#page=12)

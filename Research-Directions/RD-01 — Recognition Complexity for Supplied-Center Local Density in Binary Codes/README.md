@@ -27,3 +27,16 @@ Saman Farhat. “Recognition Complexity for Supplied-Center Local Density in Bin
 ## License
 
 [CC BY 4.0 and ancillary terms](LICENSE.md)
+
+## PDF contents
+
+- [Introduction](Recognition%20Complexity%20for%20Supplied-Center%20Local%20Density%20in%20Binary%20Codes.pdf#page=1)
+- [The recognition problem and its verifier](Recognition%20Complexity%20for%20Supplied-Center%20Local%20Density%20in%20Binary%20Codes.pdf#page=2)
+- [Which matrices give short words?](Recognition%20Complexity%20for%20Supplied-Center%20Local%20Density%20in%20Binary%20Codes.pdf#page=3)
+- [Restricting the code to accepting computations](Recognition%20Complexity%20for%20Supplied-Center%20Local%20Density%20in%20Binary%20Codes.pdf#page=5)
+- [The reduction and its radius](Recognition%20Complexity%20for%20Supplied-Center%20Local%20Density%20in%20Binary%20Codes.pdf#page=7)
+- [Comparison with other coverage problems](Recognition%20Complexity%20for%20Supplied-Center%20Local%20Density%20in%20Binary%20Codes.pdf#page=8)
+- [Radius limits and open questions](Recognition%20Complexity%20for%20Supplied-Center%20Local%20Density%20in%20Binary%20Codes.pdf#page=9)
+- [Explicit encodings](Recognition%20Complexity%20for%20Supplied-Center%20Local%20Density%20in%20Binary%20Codes.pdf#page=9)
+- [Construction of the binary base](Recognition%20Complexity%20for%20Supplied-Center%20Local%20Density%20in%20Binary%20Codes.pdf#page=10)
+- [Index of notation](Recognition%20Complexity%20for%20Supplied-Center%20Local%20Density%20in%20Binary%20Codes.pdf#page=11)

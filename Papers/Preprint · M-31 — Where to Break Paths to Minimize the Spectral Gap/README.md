@@ -27,3 +27,13 @@ Saman Farhat. “Where to Break Paths to Minimize the Spectral Gap.” Manuscrip
 ## License
 
 [CC BY 4.0 and ancillary terms](LICENSE.md)
+
+## PDF contents
+
+- [Where should a path be broken?](Where%20to%20Break%20Paths%20to%20Minimize%20the%20Spectral%20Gap.pdf#page=1)
+- [A bound from one weighted core](Where%20to%20Break%20Paths%20to%20Minimize%20the%20Spectral%20Gap.pdf#page=3)
+- [Finding a tree within a factor of two plus epsilon](Where%20to%20Break%20Paths%20to%20Minimize%20the%20Spectral%20Gap.pdf#page=5)
+- [Hardness of the minimum gap problem](Where%20to%20Break%20Paths%20to%20Minimize%20the%20Spectral%20Gap.pdf#page=7)
+- [Averaging with rounded transfers](Where%20to%20Break%20Paths%20to%20Minimize%20the%20Spectral%20Gap.pdf#page=13)
+- [Which errors can remain?](Where%20to%20Break%20Paths%20to%20Minimize%20the%20Spectral%20Gap.pdf#page=15)
+- [Realizing the switches with moving blockers](Where%20to%20Break%20Paths%20to%20Minimize%20the%20Spectral%20Gap.pdf#page=18)

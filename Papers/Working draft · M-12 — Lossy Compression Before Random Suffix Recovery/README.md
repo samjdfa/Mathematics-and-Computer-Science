@@ -36,6 +36,17 @@ Saman Farhat. “Lossy Compression Before Random Suffix Recovery.” Manuscript,
 
 [CC BY 4.0 and ancillary terms](LICENSE.md)
 
+## PDF contents
+
+- [Introduction](Lossy%20Compression%20Before%20Random%20Suffix%20Recovery.pdf#page=1)
+- [Model and methods](Lossy%20Compression%20Before%20Random%20Suffix%20Recovery.pdf#page=2)
+- [One reconstruction at finite length](Lossy%20Compression%20Before%20Random%20Suffix%20Recovery.pdf#page=4)
+- [A limit for growing archives](Lossy%20Compression%20Before%20Random%20Suffix%20Recovery.pdf#page=7)
+- [When does advance knowledge help?](Lossy%20Compression%20Before%20Random%20Suffix%20Recovery.pdf#page=9)
+- [An archive explored by a random walk](Lossy%20Compression%20Before%20Random%20Suffix%20Recovery.pdf#page=11)
+- [Conclusions](Lossy%20Compression%20Before%20Random%20Suffix%20Recovery.pdf#page=14)
+- [The finite walk and its Brownian limit](Lossy%20Compression%20Before%20Random%20Suffix%20Recovery.pdf#page=14)
+
 ## Earlier manuscript attribution
 
 The earlier version listed Farzad Didehvar as coauthor. Saman Farhat is the sole author of this version by agreement.

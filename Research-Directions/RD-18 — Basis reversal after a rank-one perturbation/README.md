@@ -27,3 +27,15 @@ Saman Farhat. “Basis reversal after a rank-one perturbation.” Manuscript, ve
 ## License
 
 [CC BY 4.0 and ancillary terms](LICENSE.md)
+
+## PDF contents
+
+- [The reversal problem](Basis%20reversal%20after%20a%20rank-one%20perturbation.pdf#page=1)
+- [What the exterior sees](Basis%20reversal%20after%20a%20rank-one%20perturbation.pdf#page=3)
+- [Bounding the rank of a failure](Basis%20reversal%20after%20a%20rank-one%20perturbation.pdf#page=5)
+- [Three local exchange statements](Basis%20reversal%20after%20a%20rank-one%20perturbation.pdf#page=6)
+- [Replacing and restoring a block](Basis%20reversal%20after%20a%20rank-one%20perturbation.pdf#page=7)
+- [Synchronizing two unequal blocks](Basis%20reversal%20after%20a%20rank-one%20perturbation.pdf#page=9)
+- [Finite verification](Basis%20reversal%20after%20a%20rank-one%20perturbation.pdf#page=10)
+- [Cuts with a two-dimensional intersection](Basis%20reversal%20after%20a%20rank-one%20perturbation.pdf#page=12)
+- [References](Basis%20reversal%20after%20a%20rank-one%20perturbation.pdf#page=13)

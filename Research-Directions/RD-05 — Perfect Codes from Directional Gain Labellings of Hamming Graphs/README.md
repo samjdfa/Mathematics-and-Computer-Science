@@ -27,3 +27,17 @@ Saman Farhat. “Perfect Codes from Directional Gain Labellings of Hamming Graph
 ## License
 
 [CC BY 4.0 and ancillary terms](LICENSE.md)
+
+## PDF contents
+
+- [Introduction](Perfect%20Codes%20from%20Directional%20Gain%20Labellings%20of%20Hamming%20Graphs.pdf#page=1)
+- [Directional gain Hamming graphs](Perfect%20Codes%20from%20Directional%20Gain%20Labellings%20of%20Hamming%20Graphs.pdf#page=4)
+- [q-ary directional one-change resolutions](Perfect%20Codes%20from%20Directional%20Gain%20Labellings%20of%20Hamming%20Graphs.pdf#page=6)
+- [Perfect codes and directional error frames](Perfect%20Codes%20from%20Directional%20Gain%20Labellings%20of%20Hamming%20Graphs.pdf#page=8)
+- [The all-state classification](Perfect%20Codes%20from%20Directional%20Gain%20Labellings%20of%20Hamming%20Graphs.pdf#page=11)
+- [Ternary rigidity and nonlinear states](Perfect%20Codes%20from%20Directional%20Gain%20Labellings%20of%20Hamming%20Graphs.pdf#page=16)
+- [Affine states and enumeration](Perfect%20Codes%20from%20Directional%20Gain%20Labellings%20of%20Hamming%20Graphs.pdf#page=18)
+- [Holonomy and the binary comparison](Perfect%20Codes%20from%20Directional%20Gain%20Labellings%20of%20Hamming%20Graphs.pdf#page=21)
+- [Finite checks](Perfect%20Codes%20from%20Directional%20Gain%20Labellings%20of%20Hamming%20Graphs.pdf#page=24)
+- [Conclusion and open questions](Perfect%20Codes%20from%20Directional%20Gain%20Labellings%20of%20Hamming%20Graphs.pdf#page=24)
+- [Index of notation](Perfect%20Codes%20from%20Directional%20Gain%20Labellings%20of%20Hamming%20Graphs.pdf#page=25)

@@ -27,3 +27,12 @@ Saman Farhat. “Proximity for matroid bases with several group labelings.” Ma
 ## License
 
 [CC BY 4.0 and ancillary terms](LICENSE.md)
+
+## PDF contents
+
+- [How far away is a feasible basis?](Proximity%20for%20matroid%20bases%20with%20several%20group%20labelings.pdf#page=1)
+- [Two reductions](Proximity%20for%20matroid%20bases%20with%20several%20group%20labelings.pdf#page=3)
+- [Exchanges between two disjoint bases](Proximity%20for%20matroid%20bases%20with%20several%20group%20labelings.pdf#page=4)
+- [Proof of Theorem 1.1](Proximity%20for%20matroid%20bases%20with%20several%20group%20labelings.pdf#page=5)
+- [Finding a feasible basis and testing a proposed bound](Proximity%20for%20matroid%20bases%20with%20several%20group%20labelings.pdf#page=8)
+- [References](Proximity%20for%20matroid%20bases%20with%20several%20group%20labelings.pdf#page=10)

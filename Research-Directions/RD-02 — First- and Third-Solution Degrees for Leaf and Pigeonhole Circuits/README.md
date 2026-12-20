@@ -27,3 +27,16 @@ Saman Farhat. “First- and Third-Solution Degrees for Leaf and Pigeonhole Circu
 ## License
 
 [CC BY 4.0 and ancillary terms](LICENSE.md)
+
+## PDF contents
+
+- [Introduction](First-%20and%20Third-Solution%20Degrees%20for%20Leaf%20and%20Pigeonhole%20Circuits.pdf#page=1)
+- [The model and the two canonical problems](First-%20and%20Third-Solution%20Degrees%20for%20Leaf%20and%20Pigeonhole%20Circuits.pdf#page=3)
+- [Two-way presentations](First-%20and%20Third-Solution%20Degrees%20for%20Leaf%20and%20Pigeonhole%20Circuits.pdf#page=8)
+- [Realisation inside a canonical family](First-%20and%20Third-Solution%20Degrees%20for%20Leaf%20and%20Pigeonhole%20Circuits.pdf#page=12)
+- [The attainable degree pairs](First-%20and%20Third-Solution%20Degrees%20for%20Leaf%20and%20Pigeonhole%20Circuits.pdf#page=18)
+- [A counting obstruction to bijective presentations](First-%20and%20Third-Solution%20Degrees%20for%20Leaf%20and%20Pigeonhole%20Circuits.pdf#page=21)
+- [Conclusion and an open question](First-%20and%20Third-Solution%20Degrees%20for%20Leaf%20and%20Pigeonhole%20Circuits.pdf#page=21)
+- [Circuits, widths and resources](First-%20and%20Third-Solution%20Degrees%20for%20Leaf%20and%20Pigeonhole%20Circuits.pdf#page=22)
+- [The two bridges to the published problems](First-%20and%20Third-Solution%20Degrees%20for%20Leaf%20and%20Pigeonhole%20Circuits.pdf#page=24)
+- [Index of notation](First-%20and%20Third-Solution%20Degrees%20for%20Leaf%20and%20Pigeonhole%20Circuits.pdf#page=25)

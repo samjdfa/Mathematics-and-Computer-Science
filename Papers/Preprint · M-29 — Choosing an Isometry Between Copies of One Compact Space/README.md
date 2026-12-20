@@ -27,3 +27,11 @@ Saman Farhat. “Choosing an Isometry Between Copies of One Compact Space.” Ma
 ## License
 
 [CC BY 4.0 and ancillary terms](LICENSE.md)
+
+## PDF contents
+
+- [Choosing a match](Choosing%20an%20Isometry%20Between%20Copies%20of%20One%20Compact%20Space.pdf#page=1)
+- [Encoding a path three bits at a time](Choosing%20an%20Isometry%20Between%20Copies%20of%20One%20Compact%20Space.pdf#page=4)
+- [One fixed compact space](Choosing%20an%20Isometry%20Between%20Copies%20of%20One%20Compact%20Space.pdf#page=6)
+- [One algorithm for every copy](Choosing%20an%20Isometry%20Between%20Copies%20of%20One%20Compact%20Space.pdf#page=10)
+- [An application to Boolean tests](Choosing%20an%20Isometry%20Between%20Copies%20of%20One%20Compact%20Space.pdf#page=13)

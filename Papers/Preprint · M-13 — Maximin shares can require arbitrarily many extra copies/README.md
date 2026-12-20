@@ -14,7 +14,7 @@ An agent’s maximin share (MMS) is the most they can guarantee by dividing the 
 
 ## Downloads
 
-[Manuscript PDF](Maximin%20shares%20can%20require%20arbitrarily%20many%20extra%20copies.pdf)
+[Manuscript PDF](Maximin%20shares%20can%20require%20arbitrarily%20many%20extra%20copies.pdf) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25466361)
 
 ## Lean Formalization
 
@@ -27,3 +27,22 @@ Saman Farhat. “Maximin shares can require arbitrarily many extra copies.” Ma
 ## License
 
 [CC BY 4.0 and ancillary terms](LICENSE.md)
+
+## PDF contents
+
+- [Introduction](Maximin%20shares%20can%20require%20arbitrarily%20many%20extra%20copies.pdf#page=1)
+- [Related work and examples](Maximin%20shares%20can%20require%20arbitrarily%20many%20extra%20copies.pdf#page=4)
+- [Bin packing and maximin shares](Maximin%20shares%20can%20require%20arbitrarily%20many%20extra%20copies.pdf#page=8)
+- [Two trees sharing the same quotas](Maximin%20shares%20can%20require%20arbitrarily%20many%20extra%20copies.pdf#page=10)
+- [How can one good help two triples?](Maximin%20shares%20can%20require%20arbitrarily%20many%20extra%20copies.pdf#page=12)
+- [From one missing good to thirty recipients](Maximin%20shares%20can%20require%20arbitrarily%20many%20extra%20copies.pdf#page=14)
+- [The numerical construction](Maximin%20shares%20can%20require%20arbitrarily%20many%20extra%20copies.pdf#page=17)
+- [The goods and the two valuations](Maximin%20shares%20can%20require%20arbitrarily%20many%20extra%20copies.pdf#page=19)
+- [How each group can divide all the goods](Maximin%20shares%20can%20require%20arbitrarily%20many%20extra%20copies.pdf#page=21)
+- [What survives when we allow copies?](Maximin%20shares%20can%20require%20arbitrarily%20many%20extra%20copies.pdf#page=23)
+- [How many triples need the same group?](Maximin%20shares%20can%20require%20arbitrarily%20many%20extra%20copies.pdf#page=25)
+- [How large an instance do we need?](Maximin%20shares%20can%20require%20arbitrarily%20many%20extra%20copies.pdf#page=26)
+- [From ranks back to goods, with copies](Maximin%20shares%20can%20require%20arbitrarily%20many%20extra%20copies.pdf#page=27)
+- [An upper bound when every divider can use triples](Maximin%20shares%20can%20require%20arbitrarily%20many%20extra%20copies.pdf#page=28)
+- [The cost of closing a shortfall](Maximin%20shares%20can%20require%20arbitrarily%20many%20extra%20copies.pdf#page=29)
+- [Growing the two trees](Maximin%20shares%20can%20require%20arbitrarily%20many%20extra%20copies.pdf#page=30)
