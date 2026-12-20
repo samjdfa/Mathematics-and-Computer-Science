@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite the manuscript using preferred-citation."
+title: "Choosing Diverse Minimum Vertex Covers under a Reconfiguration Budget"
+authors:
+  - family-names: "Farhat"
+    given-names: "Saman"
+    affiliation: "The Graduate Center, City University of New York; Amirkabir University of Technology"
+version: "1.0"
+url: "https://github.com/samjdfa/Mathematics-and-Computer-Science/tree/main/Research-Directions/RD-15%20%E2%80%94%20Choosing%20Diverse%20Minimum%20Vertex%20Covers%20under%20a%20Reconfiguration%20Budget"
+license: CC-BY-4.0
+repository-code: "https://github.com/samjdfa/Mathematics-and-Computer-Science"
+preferred-citation:
+  type: unpublished
+  title: "Choosing Diverse Minimum Vertex Covers under a Reconfiguration Budget"
+  authors:
+    - family-names: "Farhat"
+      given-names: "Saman"
+      affiliation: "The Graduate Center, City University of New York; Amirkabir University of Technology"
+  version: "1.0"
+  url: "https://github.com/samjdfa/Mathematics-and-Computer-Science/tree/main/Research-Directions/RD-15%20%E2%80%94%20Choosing%20Diverse%20Minimum%20Vertex%20Covers%20under%20a%20Reconfiguration%20Budget"

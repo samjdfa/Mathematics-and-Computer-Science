@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite the manuscript using preferred-citation."
+title: "Level counts and balanced partitions of acyclically oriented gain graphs"
+authors:
+  - family-names: "Farhat"
+    given-names: "Saman"
+    affiliation: "The Graduate Center, City University of New York; Amirkabir University of Technology"
+version: "1.0"
+url: "https://github.com/samjdfa/Mathematics-and-Computer-Science/tree/main/Research-Directions/RD-03%20%E2%80%94%20Level%20counts%20and%20balanced%20partitions%20of%20acyclically%20oriented%20gain%20graphs"
+license: CC-BY-4.0
+repository-code: "https://github.com/samjdfa/Mathematics-and-Computer-Science"
+preferred-citation:
+  type: unpublished
+  title: "Level counts and balanced partitions of acyclically oriented gain graphs"
+  authors:
+    - family-names: "Farhat"
+      given-names: "Saman"
+      affiliation: "The Graduate Center, City University of New York; Amirkabir University of Technology"
+  version: "1.0"
+  url: "https://github.com/samjdfa/Mathematics-and-Computer-Science/tree/main/Research-Directions/RD-03%20%E2%80%94%20Level%20counts%20and%20balanced%20partitions%20of%20acyclically%20oriented%20gain%20graphs"

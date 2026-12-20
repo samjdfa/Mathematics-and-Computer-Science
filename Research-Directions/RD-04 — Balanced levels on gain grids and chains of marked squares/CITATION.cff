@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite the manuscript using preferred-citation."
+title: "Balanced levels on gain grids and chains of marked squares"
+authors:
+  - family-names: "Farhat"
+    given-names: "Saman"
+    affiliation: "The Graduate Center, City University of New York; Amirkabir University of Technology"
+version: "1.0"
+url: "https://github.com/samjdfa/Mathematics-and-Computer-Science/tree/main/Research-Directions/RD-04%20%E2%80%94%20Balanced%20levels%20on%20gain%20grids%20and%20chains%20of%20marked%20squares"
+license: CC-BY-4.0
+repository-code: "https://github.com/samjdfa/Mathematics-and-Computer-Science"
+preferred-citation:
+  type: unpublished
+  title: "Balanced levels on gain grids and chains of marked squares"
+  authors:
+    - family-names: "Farhat"
+      given-names: "Saman"
+      affiliation: "The Graduate Center, City University of New York; Amirkabir University of Technology"
+  version: "1.0"
+  url: "https://github.com/samjdfa/Mathematics-and-Computer-Science/tree/main/Research-Directions/RD-04%20%E2%80%94%20Balanced%20levels%20on%20gain%20grids%20and%20chains%20of%20marked%20squares"

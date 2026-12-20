@@ -1,0 +1,63 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>All-Pairs Shortest Routing with Bounded Excursions in Binary Graph Energies | Saman Farhat</title><style>:root{color-scheme:light;--paper:#faf8f2;--ink:#1d2d35;--muted:#505f61;--green:#14594f;--amber:#914a35;--line:#d9d7cc;--panel:#f0eee5;--serif:Georgia,"Times New Roman",serif;background:var(--paper);color:var(--ink);font:16px/1.57 system-ui,sans-serif}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0}
+main{width:min(1100px,calc(100% - 3rem));margin:0 auto 4rem}
+header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.7rem;border-bottom:1px solid var(--ink);padding:1.35rem 0 1rem}
+header strong{font:1.15rem var(--serif)}
+.identity{color:var(--green);font-weight:bold;margin-right:.65rem}
+nav,.links{display:flex;flex-wrap:wrap;gap:.4rem 1rem}
+nav a,.links a{font-size:.91rem}
+a{color:var(--green);text-underline-offset:.2em}
+:focus-visible{outline:3px solid #885617;outline-offset:3px}
+h1,h2,h3{font-family:var(--serif);line-height:1.12;font-weight:normal}
+h1{font-size:clamp(2.45rem,6.6vw,5rem);margin:.3em 0 .25em;letter-spacing:-.045em}
+h2{font-size:clamp(1.65rem,3.4vw,2.4rem);margin:1.2em 0 .48em}
+h3{font-size:clamp(1.23rem,2.45vw,1.65rem);margin:.12em 0 .28em}
+.hero{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,1.3fr);gap:2.7rem;align-items:center;padding:1.45rem 0}
+.hero p{max-width:660px}
+.explanation{background:var(--panel);padding:.7rem 1rem;border-left:2px solid #9c865b;margin:0 0 1.1rem}
+.explanation p{margin:.55em 0}
+.total{font:2.25rem/1 var(--serif);margin:0 0 .5rem}
+.total small{font:.88rem system-ui,sans-serif;color:var(--muted)}
+.distribution{display:flex;gap:3px;height:2.4rem;margin:.8rem 0}
+.distribution button{border:0;padding:.15rem .32rem;min-width:0;color:white;background:var(--green);font-weight:650}
+.distribution button+button{background:var(--amber)}
+.legend,.meta,.results,.prose .meta{color:var(--muted);font-size:.9rem}
+.legend{display:flex;flex-wrap:wrap;gap:.45rem 1rem}
+button,input,select{font:inherit}
+button{cursor:pointer}
+.subjects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.35rem 1rem}
+.subjects button{display:grid;grid-template-columns:minmax(0,1fr) 4.5rem 1.75rem;align-items:center;gap:.35rem 0.65rem;width:100%;border:1px solid var(--line);background:transparent;color:var(--ink);padding:.42rem .65rem;text-align:left}
+.subjects meter{width:100%;height:.79rem;accent-color:var(--green)}
+.subjects button[aria-pressed=true]{border-color:var(--green);background:#e9eee6}
+.controls{border:1px solid var(--line);padding:.85rem;margin:1.4rem 0 .4rem;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.62rem}
+.controls label{display:grid;gap:.3rem;font-size:.85rem;font-weight:650;min-width:0}
+.controls input,.controls select{padding:.47rem;border:1px solid #b9bcb3;background:#fffefb;color:var(--ink);width:100%;min-width:0}
+.controls .wide{grid-column:span 2}
+.controls button{align-self:end;background:transparent;color:var(--green);text-decoration:underline;border:0;padding:.55rem}
+.results{min-height:1.4rem}
+.record{border-top:1px solid var(--line);padding:1rem 0;display:grid;gap:.8rem;grid-template-columns:4.2rem minmax(0,1fr)}
+.rank{font-size:.81rem;color:var(--muted);font-variant-numeric:tabular-nums;padding-top:.3rem}
+.record .meta{margin:.23rem 0}
+.record details{margin:.48rem 0}
+summary{color:var(--green);cursor:pointer;font-weight:600}
+.abstract p{margin:.65rem 0}
+.abstract{max-width:78ch}
+.prose{width:min(810px,calc(100% - 3rem))}
+.prose h1{font-size:clamp(2.15rem,5vw,3.5rem)}
+.prose h2{border-top:1px solid var(--line);padding-top:.65rem;font-size:1.65rem}
+.prose img{max-width:100%}
+blockquote{border-left:2px solid var(--line);margin-left:0;padding-left:1rem}
+@media(max-width:720px){main,.prose{width:calc(100% - 1.6rem)}.hero{grid-template-columns:1fr;gap:.75rem}.subjects{grid-template-columns:1fr}.controls{grid-template-columns:repeat(2,minmax(0,1fr))}.record{grid-template-columns:3.35rem minmax(0,1fr)}}
+@media(max-width:380px){.record{display:block}.controls{grid-template-columns:1fr}.controls .wide{grid-column:auto}}
+
+.field-list{display:flex;flex-wrap:wrap;gap:.45rem;margin:.5rem 0}.field,.filter-list label{border:1px solid var(--line);border-radius:.25rem;padding:.1rem .45rem;font-size:.84rem}.record{overflow-wrap:anywhere}</style></head><body><main class="prose"><header><strong><span class="identity">SF ∎</span>Saman Farhat</strong><nav aria-label="Site"><a href="../../index.html">Overview</a><a href="../index.html">Papers</a><a href="../../Research-Directions/index.html">Research Directions</a><a href="../../Corrections/index.html">Corrections</a></nav></header><h1>All-Pairs Shortest Routing with Bounded Excursions in Binary Graph Energies</h1><p class="meta">M-08 · In preparation · Saman Farhat · 28 pages · Version 1.0</p><div class="links"><a href="All-Pairs%20Shortest%20Routing%20with%20Bounded%20Excursions%20in%20Binary%20Graph%20Energies.pdf">PDF</a></div><div class="field-list"><a class="field" data-field="Algorithms and Optimization" href="../../index.html?field=Algorithms%20and%20Optimization">Algorithms and Optimization</a><a class="field" data-field="Reconfiguration" href="../../index.html?field=Reconfiguration">Reconfiguration</a><a class="field" data-field="Combinatorics" href="../../index.html?field=Combinatorics">Combinatorics</a><a class="field" data-field="Graph Theory" href="../../index.html?field=Graph%20Theory">Graph Theory</a><a class="field" data-field="Algorithms" href="../../index.html?field=Algorithms">Algorithms</a></div><p>A binary configuration on a graph pays one unit for each bit that differs from a preferred word and a common nonnegative rational weight for each edge whose ends disagree.</p><h2>Abstract</h2><p>A binary configuration on a graph pays one unit for each bit that differs from a preferred word and a common nonnegative rational weight for each edge whose ends disagree. Can every pair of configurations at or below a cutoff be joined by flipping each differing bit once, with a bound on consecutive visits above the cutoff? Recognition is coNP-complete even for connected graphs with preferred word zero, unit edge weight and run bound one. On the family used to prove hardness, one algorithm finds a shortest route to zero from every configuration at or below the cutoff, in polynomial time and without crossing the cutoff. For a run bound given in binary, a failure certificate can be checked with at most n minimum cuts on an n-vertex graph. When the run bound holds for all pairs, these cuts also construct a qualifying route in polynomial time. A height bound limits the maximum excess above the cutoff. Separate run and height guarantees for all pairs imply a joint guarantee, although the two bounds can require different routes for one pair. For n ≥ 1, with edge weight n + 1 and cutoff n, a height allowance (n + 1)k is feasible for all pairs exactly when the graph has cutwidth at most k, for every integer k ≥ 0. This gives an NP-complete height problem. General height-only and joint recognition are NP-hard and coNP-hard and belong to Πp2 .</p><h2 id="downloads">Downloads</h2>
+<p><a href="All-Pairs%20Shortest%20Routing%20with%20Bounded%20Excursions%20in%20Binary%20Graph%20Energies.pdf">Manuscript PDF</a></p>
+<h2 id="lean-formalization">Lean Formalization</h2>
+<p><strong>Partially formalized</strong>. The paper and its Lean companion are versioned independently. <a href="Lean/index.html">Lean evidence</a></p>
+<h2 id="citation">Citation</h2>
+<p>Saman Farhat. “All-Pairs Shortest Routing with Bounded Excursions in Binary Graph Energies.” Manuscript, version 1.0. <a href="CITATION.cff">CITATION.cff</a></p>
+<h2 id="license">License</h2>
+<p><a href="LICENSE.md">CC BY 4.0 and ancillary terms</a></p>
+</main></body></html>

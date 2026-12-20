@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite the manuscript using preferred-citation."
+title: "Positive checkerboard switches with arbitrarily many holes"
+authors:
+  - family-names: "Farhat"
+    given-names: "Saman"
+    affiliation: "The Graduate Center, City University of New York; Amirkabir University of Technology"
+version: "1.0"
+url: "https://github.com/samjdfa/Mathematics-and-Computer-Science/tree/main/Corrections/Cor-01%20%E2%80%94%20Positive%20checkerboard%20switches%20with%20arbitrarily%20many%20holes"
+license: CC-BY-4.0
+repository-code: "https://github.com/samjdfa/Mathematics-and-Computer-Science"
+preferred-citation:
+  type: unpublished
+  title: "Positive checkerboard switches with arbitrarily many holes"
+  authors:
+    - family-names: "Farhat"
+      given-names: "Saman"
+      affiliation: "The Graduate Center, City University of New York; Amirkabir University of Technology"
+  version: "1.0"
+  url: "https://github.com/samjdfa/Mathematics-and-Computer-Science/tree/main/Corrections/Cor-01%20%E2%80%94%20Positive%20checkerboard%20switches%20with%20arbitrarily%20many%20holes"

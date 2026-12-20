@@ -1,7 +1,0 @@
-# Matroid Theory · Papers
-
-[Research collection](../../../README.md)
-
-- **M-14** [Serial symmetric exchange of prescribed subsets](Serial%20symmetric%20exchange%20of%20prescribed%20subsets/README.md) — Combinatorics / Matroid Theory · Algorithms and Optimization / Reconfiguration · [PDF](Serial%20symmetric%20exchange%20of%20prescribed%20subsets/Serial%20symmetric%20exchange%20of%20prescribed%20subsets.pdf) · [Formalization in progress](Serial%20symmetric%20exchange%20of%20prescribed%20subsets/Lean/README.md)
-- **M-15** [Proximity for matroid bases with several group labelings](Proximity%20for%20matroid%20bases%20with%20several%20group%20labelings/README.md) — Combinatorics / Matroid Theory · Algorithms and Optimization / Discrete Optimization · [PDF](Proximity%20for%20matroid%20bases%20with%20several%20group%20labelings/Proximity%20for%20matroid%20bases%20with%20several%20group%20labelings.pdf) · [Formalization in progress](Proximity%20for%20matroid%20bases%20with%20several%20group%20labelings/Lean/README.md)
-- **M-21** [Serial symmetric exchange in random bases with a prescribed order](Serial%20symmetric%20exchange%20in%20random%20bases%20with%20a%20prescribed%20order/README.md) — Combinatorics / Matroid Theory · Probability / Random Structures · [PDF](Serial%20symmetric%20exchange%20in%20random%20bases%20with%20a%20prescribed%20order/Serial%20symmetric%20exchange%20in%20random%20bases%20with%20a%20prescribed%20order.pdf) · [Formalization in progress](Serial%20symmetric%20exchange%20in%20random%20bases%20with%20a%20prescribed%20order/Lean/README.md)

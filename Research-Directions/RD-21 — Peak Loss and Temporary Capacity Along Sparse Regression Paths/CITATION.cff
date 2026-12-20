@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite the manuscript using preferred-citation."
+title: "Peak Loss and Temporary Capacity Along Sparse Regression Paths"
+authors:
+  - family-names: "Farhat"
+    given-names: "Saman"
+    affiliation: "The Graduate Center, City University of New York; Amirkabir University of Technology"
+version: "1.0"
+url: "https://github.com/samjdfa/Mathematics-and-Computer-Science/tree/main/Research-Directions/RD-21%20%E2%80%94%20Peak%20Loss%20and%20Temporary%20Capacity%20Along%20Sparse%20Regression%20Paths"
+license: CC-BY-4.0
+repository-code: "https://github.com/samjdfa/Mathematics-and-Computer-Science"
+preferred-citation:
+  type: unpublished
+  title: "Peak Loss and Temporary Capacity Along Sparse Regression Paths"
+  authors:
+    - family-names: "Farhat"
+      given-names: "Saman"
+      affiliation: "The Graduate Center, City University of New York; Amirkabir University of Technology"
+  version: "1.0"
+  url: "https://github.com/samjdfa/Mathematics-and-Computer-Science/tree/main/Research-Directions/RD-21%20%E2%80%94%20Peak%20Loss%20and%20Temporary%20Capacity%20Along%20Sparse%20Regression%20Paths"

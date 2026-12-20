@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite the manuscript using preferred-citation."
+title: "Perfect Codes from Directional Gain Labellings of Hamming Graphs"
+authors:
+  - family-names: "Farhat"
+    given-names: "Saman"
+    affiliation: "The Graduate Center, City University of New York; Amirkabir University of Technology"
+version: "1.0"
+url: "https://github.com/samjdfa/Mathematics-and-Computer-Science/tree/main/Research-Directions/RD-05%20%E2%80%94%20Perfect%20Codes%20from%20Directional%20Gain%20Labellings%20of%20Hamming%20Graphs"
+license: CC-BY-4.0
+repository-code: "https://github.com/samjdfa/Mathematics-and-Computer-Science"
+preferred-citation:
+  type: unpublished
+  title: "Perfect Codes from Directional Gain Labellings of Hamming Graphs"
+  authors:
+    - family-names: "Farhat"
+      given-names: "Saman"
+      affiliation: "The Graduate Center, City University of New York; Amirkabir University of Technology"
+  version: "1.0"
+  url: "https://github.com/samjdfa/Mathematics-and-Computer-Science/tree/main/Research-Directions/RD-05%20%E2%80%94%20Perfect%20Codes%20from%20Directional%20Gain%20Labellings%20of%20Hamming%20Graphs"

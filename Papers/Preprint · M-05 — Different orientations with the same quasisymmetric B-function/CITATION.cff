@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite the manuscript using preferred-citation."
+title: "Different orientations with the same quasisymmetric B-function"
+authors:
+  - family-names: "Farhat"
+    given-names: "Saman"
+    affiliation: "The Graduate Center, City University of New York; Amirkabir University of Technology"
+version: "1.0"
+url: "https://github.com/samjdfa/Mathematics-and-Computer-Science/tree/main/Papers/Preprint%20%C2%B7%20M-05%20%E2%80%94%20Different%20orientations%20with%20the%20same%20quasisymmetric%20B-function"
+license: CC-BY-4.0
+repository-code: "https://github.com/samjdfa/Mathematics-and-Computer-Science"
+preferred-citation:
+  type: unpublished
+  title: "Different orientations with the same quasisymmetric B-function"
+  authors:
+    - family-names: "Farhat"
+      given-names: "Saman"
+      affiliation: "The Graduate Center, City University of New York; Amirkabir University of Technology"
+  version: "1.0"
+  url: "https://github.com/samjdfa/Mathematics-and-Computer-Science/tree/main/Papers/Preprint%20%C2%B7%20M-05%20%E2%80%94%20Different%20orientations%20with%20the%20same%20quasisymmetric%20B-function"

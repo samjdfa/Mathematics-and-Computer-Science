@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite the manuscript using preferred-citation."
+title: "Ordered spins on gain graphs: Reconstruction, positivity and chromatic roots"
+authors:
+  - family-names: "Farhat"
+    given-names: "Saman"
+    affiliation: "The Graduate Center, City University of New York; Amirkabir University of Technology"
+version: "1.0"
+url: "https://github.com/samjdfa/Mathematics-and-Computer-Science/tree/main/Papers/Preprint%20%C2%B7%20M-24%20%E2%80%94%20Ordered%20spins%20on%20gain%20graphs%EF%BC%9A%20Reconstruction%2C%20positivity%20and%20chromatic%20roots"
+license: CC-BY-4.0
+repository-code: "https://github.com/samjdfa/Mathematics-and-Computer-Science"
+preferred-citation:
+  type: unpublished
+  title: "Ordered spins on gain graphs: Reconstruction, positivity and chromatic roots"
+  authors:
+    - family-names: "Farhat"
+      given-names: "Saman"
+      affiliation: "The Graduate Center, City University of New York; Amirkabir University of Technology"
+  version: "1.0"
+  url: "https://github.com/samjdfa/Mathematics-and-Computer-Science/tree/main/Papers/Preprint%20%C2%B7%20M-24%20%E2%80%94%20Ordered%20spins%20on%20gain%20graphs%EF%BC%9A%20Reconstruction%2C%20positivity%20and%20chromatic%20roots"

@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite the manuscript using preferred-citation."
+title: "Order derivatives of powered Rényi entropy on finite alphabets"
+authors:
+  - family-names: "Farhat"
+    given-names: "Saman"
+    affiliation: "The Graduate Center, City University of New York; Amirkabir University of Technology"
+version: "1.0"
+url: "https://github.com/samjdfa/Mathematics-and-Computer-Science/tree/main/Papers/Working%20draft%20%C2%B7%20M-09%20%E2%80%94%20Order%20derivatives%20of%20powered%20R%C3%A9nyi%20entropy%20on%20finite%20alphabets"
+license: CC-BY-4.0
+repository-code: "https://github.com/samjdfa/Mathematics-and-Computer-Science"
+preferred-citation:
+  type: unpublished
+  title: "Order derivatives of powered Rényi entropy on finite alphabets"
+  authors:
+    - family-names: "Farhat"
+      given-names: "Saman"
+      affiliation: "The Graduate Center, City University of New York; Amirkabir University of Technology"
+  version: "1.0"
+  url: "https://github.com/samjdfa/Mathematics-and-Computer-Science/tree/main/Papers/Working%20draft%20%C2%B7%20M-09%20%E2%80%94%20Order%20derivatives%20of%20powered%20R%C3%A9nyi%20entropy%20on%20finite%20alphabets"
