@@ -14,7 +14,7 @@ A presenter offers a distinct colours, including the current one. A selector cho
 
 ## Downloads
 
-[Manuscript PDF](Keeping%20Colours%20Frequent%20with%20Finite%20Memory.pdf)
+[Manuscript PDF](Keeping%20Colours%20Frequent%20with%20Finite%20Memory.pdf) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25466300)
 
 ## Lean Formalization
 

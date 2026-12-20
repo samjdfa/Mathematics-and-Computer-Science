@@ -14,7 +14,7 @@ A pair of incident edges covers a spanning tree if the tree uses neither edge. S
 
 ## Downloads
 
-[Manuscript PDF](Covering%20Spanning%20Trees%20by%20Pairs%20of%20Incident%20Edges.pdf)
+[Manuscript PDF](Covering%20Spanning%20Trees%20by%20Pairs%20of%20Incident%20Edges.pdf) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25466279)
 
 ## Lean Formalization
 

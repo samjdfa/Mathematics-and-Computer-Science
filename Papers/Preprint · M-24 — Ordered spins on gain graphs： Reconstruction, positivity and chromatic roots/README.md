@@ -14,7 +14,7 @@ Assign a spin from a finite poset to each vertex of an acyclic gain digraph. An 
 
 ## Downloads
 
-[Manuscript PDF](Ordered%20spins%20on%20gain%20graphs%EF%BC%9A%20Reconstruction%2C%20positivity%20and%20chromatic%20roots.pdf)
+[Manuscript PDF](Ordered%20spins%20on%20gain%20graphs%EF%BC%9A%20Reconstruction%2C%20positivity%20and%20chromatic%20roots.pdf) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25466245)
 
 ## Lean Formalization
 

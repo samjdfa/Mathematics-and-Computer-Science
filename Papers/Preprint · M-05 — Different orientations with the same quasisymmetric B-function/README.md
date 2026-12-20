@@ -14,7 +14,7 @@ We construct a rigid bipartite graph on 42 vertices whose two alternating orient
 
 ## Downloads
 
-[Manuscript PDF](Different%20orientations%20with%20the%20same%20quasisymmetric%20B-function.pdf)
+[Manuscript PDF](Different%20orientations%20with%20the%20same%20quasisymmetric%20B-function.pdf) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25466159)
 
 ## Lean Formalization
 

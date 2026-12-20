@@ -14,7 +14,7 @@ Join pairs of vertices of a tree by new paths. On each path, keep the two end ed
 
 ## Downloads
 
-[Manuscript PDF](Where%20to%20Break%20Paths%20to%20Minimize%20the%20Spectral%20Gap.pdf)
+[Manuscript PDF](Where%20to%20Break%20Paths%20to%20Minimize%20the%20Spectral%20Gap.pdf) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25466309)
 
 ## Lean Formalization
 

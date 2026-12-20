@@ -7,6 +7,7 @@ authors:
     affiliation: "The Graduate Center, City University of New York; Amirkabir University of Technology"
 version: "1.0"
 url: "https://github.com/samjdfa/Mathematics-and-Computer-Science/tree/main/Papers/Preprint%20%C2%B7%20M-19%20%E2%80%94%20Bit%20retrieval%20on%20a%20quantum%20path%20in%20linear%20evolution%20time"
+doi: "10.5281/zenodo.25466208"
 license: CC-BY-4.0
 repository-code: "https://github.com/samjdfa/Mathematics-and-Computer-Science"
 preferred-citation:
@@ -18,3 +19,4 @@ preferred-citation:
       affiliation: "The Graduate Center, City University of New York; Amirkabir University of Technology"
   version: "1.0"
   url: "https://github.com/samjdfa/Mathematics-and-Computer-Science/tree/main/Papers/Preprint%20%C2%B7%20M-19%20%E2%80%94%20Bit%20retrieval%20on%20a%20quantum%20path%20in%20linear%20evolution%20time"
+  doi: "10.5281/zenodo.25466208"

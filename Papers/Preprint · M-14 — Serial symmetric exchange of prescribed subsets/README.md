@@ -14,7 +14,7 @@ Given two bases of a finite matroid, choose k elements of the first that do not 
 
 ## Downloads
 
-[Manuscript PDF](Serial%20symmetric%20exchange%20of%20prescribed%20subsets.pdf)
+[Manuscript PDF](Serial%20symmetric%20exchange%20of%20prescribed%20subsets.pdf) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25466174)
 
 ## Lean Formalization
 

@@ -14,7 +14,7 @@ How hard is it to match two copies of a compact space while preserving all dista
 
 ## Downloads
 
-[Manuscript PDF](Choosing%20an%20Isometry%20Between%20Copies%20of%20One%20Compact%20Space.pdf)
+[Manuscript PDF](Choosing%20an%20Isometry%20Between%20Copies%20of%20One%20Compact%20Space.pdf) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25466295)
 
 ## Lean Formalization
 

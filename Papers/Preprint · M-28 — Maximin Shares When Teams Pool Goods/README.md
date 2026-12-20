@@ -14,7 +14,7 @@ A person’s maximin share is the value she can guarantee by dividing the goods 
 
 ## Downloads
 
-[Manuscript PDF](Maximin%20Shares%20When%20Teams%20Pool%20Goods.pdf)
+[Manuscript PDF](Maximin%20Shares%20When%20Teams%20Pool%20Goods.pdf) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25466287)
 
 ## Lean Formalization
 

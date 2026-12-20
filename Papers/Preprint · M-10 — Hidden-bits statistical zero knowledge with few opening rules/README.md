@@ -14,7 +14,7 @@ In a hidden-bits proof, only the prover sees the whole random string. The positi
 
 ## Downloads
 
-[Manuscript PDF](Hidden-bits%20statistical%20zero%20knowledge%20with%20few%20opening%20rules.pdf)
+[Manuscript PDF](Hidden-bits%20statistical%20zero%20knowledge%20with%20few%20opening%20rules.pdf) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25466168)
 
 ## Lean Formalization
 

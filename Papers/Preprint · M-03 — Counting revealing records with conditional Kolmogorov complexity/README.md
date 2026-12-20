@@ -14,7 +14,7 @@ Two readers receive different sets of numbered records about the same uniformly 
 
 ## Downloads
 
-[Manuscript PDF](Counting%20revealing%20records%20with%20conditional%20Kolmogorov%20complexity.pdf)
+[Manuscript PDF](Counting%20revealing%20records%20with%20conditional%20Kolmogorov%20complexity.pdf) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25466143)
 
 ## Lean Formalization
 

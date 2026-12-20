@@ -14,7 +14,7 @@ A flip on an alternating cycle replaces several edges of a perfect matching at o
 
 ## Downloads
 
-[Manuscript PDF](Minimizing%20the%20Largest%20Flip%20in%20Perfect%20Matching%20Reconfiguration.pdf)
+[Manuscript PDF](Minimizing%20the%20Largest%20Flip%20in%20Perfect%20Matching%20Reconfiguration.pdf) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25466193)
 
 ## Lean Formalization
 

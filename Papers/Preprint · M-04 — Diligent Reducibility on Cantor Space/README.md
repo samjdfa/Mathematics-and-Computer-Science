@@ -14,7 +14,7 @@ Two tests on infinite binary sequences may be equally hard even after we specify
 
 ## Downloads
 
-[Manuscript PDF](Diligent%20Reducibility%20on%20Cantor%20Space.pdf)
+[Manuscript PDF](Diligent%20Reducibility%20on%20Cantor%20Space.pdf) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25466151)
 
 ## Lean Formalization
 

@@ -14,7 +14,7 @@ Let each element of a finite matroid carry k labels in possibly different abelia
 
 ## Downloads
 
-[Manuscript PDF](Proximity%20for%20matroid%20bases%20with%20several%20group%20labelings.pdf)
+[Manuscript PDF](Proximity%20for%20matroid%20bases%20with%20several%20group%20labelings.pdf) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25466183)
 
 ## Lean Formalization
 

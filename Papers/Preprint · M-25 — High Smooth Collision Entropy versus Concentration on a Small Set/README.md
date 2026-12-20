@@ -14,7 +14,7 @@ Given a Boolean circuit with N fair input bits, consider the promise that moving
 
 ## Downloads
 
-[Manuscript PDF](High%20Smooth%20Collision%20Entropy%20versus%20Concentration%20on%20a%20Small%20Set.pdf)
+[Manuscript PDF](High%20Smooth%20Collision%20Entropy%20versus%20Concentration%20on%20a%20Small%20Set.pdf) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25466255)
 
 ## Lean Formalization
 

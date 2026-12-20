@@ -7,6 +7,7 @@ authors:
     affiliation: "The Graduate Center, City University of New York; Amirkabir University of Technology"
 version: "1.0"
 url: "https://github.com/samjdfa/Mathematics-and-Computer-Science/tree/main/Papers/Preprint%20%C2%B7%20M-03%20%E2%80%94%20Counting%20revealing%20records%20with%20conditional%20Kolmogorov%20complexity"
+doi: "10.5281/zenodo.25466143"
 license: CC-BY-4.0
 repository-code: "https://github.com/samjdfa/Mathematics-and-Computer-Science"
 preferred-citation:
@@ -18,3 +19,4 @@ preferred-citation:
       affiliation: "The Graduate Center, City University of New York; Amirkabir University of Technology"
   version: "1.0"
   url: "https://github.com/samjdfa/Mathematics-and-Computer-Science/tree/main/Papers/Preprint%20%C2%B7%20M-03%20%E2%80%94%20Counting%20revealing%20records%20with%20conditional%20Kolmogorov%20complexity"
+  doi: "10.5281/zenodo.25466143"
