@@ -14,7 +14,7 @@ Fix an ordered basis of an n-dimensional vector space over a finite field. Choos
 
 ## Downloads
 
-[Manuscript PDF](Serial%20symmetric%20exchange%20in%20random%20bases%20with%20a%20prescribed%20order.pdf) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25466220)
+[Manuscript PDF](Serial%20symmetric%20exchange%20in%20random%20bases%20with%20a%20prescribed%20order.pdf) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25466220) · [Hexagon](https://hexagonmath.org/abs/2612.05131v1) · [LaTeX source on Hexagon](https://hexagonmath.org/src/2612.05131v1)
 
 ## Lean Formalization
 

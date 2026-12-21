@@ -14,7 +14,7 @@ A particle moves along a path whose sites store bits. Each position measurement 
 
 ## Downloads
 
-[Manuscript PDF](Bit%20retrieval%20on%20a%20quantum%20path%20in%20linear%20evolution%20time.pdf) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25466208)
+[Manuscript PDF](Bit%20retrieval%20on%20a%20quantum%20path%20in%20linear%20evolution%20time.pdf) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25466208) · [Hexagon](https://hexagonmath.org/abs/2612.05130v1) · [LaTeX source on Hexagon](https://hexagonmath.org/src/2612.05130v1)
 
 - [Preprint numerical supplement](Supplementary/ESM_1.pdf) (4 pages)
 
