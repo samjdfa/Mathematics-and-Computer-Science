@@ -14,7 +14,7 @@ An agent’s maximin share (MMS) is the most they can guarantee by dividing the 
 
 ## Downloads
 
-[Manuscript PDF](Maximin%20shares%20can%20require%20arbitrarily%20many%20extra%20copies.pdf) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25466361)
+[Manuscript PDF](Maximin%20shares%20can%20require%20arbitrarily%20many%20extra%20copies.pdf) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25466361) · [Hexagon](https://hexagonmath.org/abs/2612.05282v1) · [LaTeX source on Hexagon](https://hexagonmath.org/src/2612.05282v1)
 
 ## Lean Formalization
 
