@@ -14,7 +14,7 @@ A circuit’s output distribution has a sequence of Rényi entropies. Give each 
 
 ## Downloads
 
-[Manuscript PDF](Encoding%20Parallel%20NP%20Computations%20in%20One%20R%C3%A9nyi%20Entropy%20Profile.pdf) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25466224)
+[Manuscript PDF](Encoding%20Parallel%20NP%20Computations%20in%20One%20R%C3%A9nyi%20Entropy%20Profile.pdf) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25466224) · [Hexagon](https://hexagonmath.org/abs/2612.05142v1) · [LaTeX source on Hexagon](https://hexagonmath.org/src/2612.05142v1)
 
 ## Lean Formalization
 
