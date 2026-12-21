@@ -14,7 +14,7 @@ For a simple regular matroid M , the normalized volume of the extended root poly
 
 ## Downloads
 
-[Manuscript PDF](When%20does%20a%20root%20polytope%20attain%20the%20broken-circuit%20bound%EF%BC%9F.pdf) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25466232)
+[Manuscript PDF](When%20does%20a%20root%20polytope%20attain%20the%20broken-circuit%20bound%EF%BC%9F.pdf) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25466232) · [Hexagon](https://hexagonmath.org/abs/2612.05153v1) · [LaTeX source on Hexagon](https://hexagonmath.org/src/2612.05153v1)
 
 ## Lean Formalization
 
