@@ -14,7 +14,7 @@ A spanning tree changes by random edge exchanges. Before each update a controlle
 
 ## Downloads
 
-[Manuscript PDF](Avoiding%20One%20Star%20in%20a%20Random%20Spanning-Tree%20Walk.pdf) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25466271)
+[Manuscript PDF](Avoiding%20One%20Star%20in%20a%20Random%20Spanning-Tree%20Walk.pdf) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25466271) · [Hexagon](https://hexagonmath.org/abs/2612.05188v1) · [LaTeX source on Hexagon](https://hexagonmath.org/src/2612.05188v1)
 
 ## Lean Formalization
 
