@@ -4,7 +4,7 @@
 
 The paper and its Lean companion are versioned independently.
 
-- **Compilation:** Failed
+- **Compilation:** Blocked
 - **Axiom audit:** Pending
 - **Correspondence:** Manuscript-wide correspondence unconfirmed
 
