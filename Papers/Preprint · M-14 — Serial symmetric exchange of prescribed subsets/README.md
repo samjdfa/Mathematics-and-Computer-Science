@@ -18,7 +18,7 @@ Given two bases of a finite matroid, choose k elements of the first that do not 
 
 ## Lean Formalization
 
-**Formalization in progress**. The paper and its Lean companion are versioned independently. [Lean evidence](Lean/README.md)
+**v0.1 preliminary formalization snapshot**. Build untested on this snapshot, axiom audit untested on this snapshot, independent Lake reproduction untested on this snapshot. The scope guide lists the checked results and open parts. [Lean evidence](Lean/README.md)
 
 ## Citation
 

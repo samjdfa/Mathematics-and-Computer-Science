@@ -1,0 +1,66 @@
+{
+  "purpose": "Additive finite-good splitting and the counting lemma for disjoint teams. The source preserves value under a split, bounds awards and constructs a minimizing split.",
+  "assumptions": "The value function is additive over finite sets. The split uses the stated partition conditions, and the team result assumes the disjointness given by its interface.",
+  "links": [
+    {
+      "label": "thm:pairs",
+      "manuscript_file": "main.tex",
+      "manuscript_lines": [
+        128,
+        130
+      ],
+      "declarations": [
+        {
+          "declaration": "combine_disjoint_teams",
+          "path": "SFM28.lean",
+          "line": 72,
+          "listed_in_exact_audit": true
+        }
+      ],
+      "scope": "Support only",
+      "exact_manuscript_closure": false
+    },
+    {
+      "label": "cor:split",
+      "manuscript_file": "main.tex",
+      "manuscript_lines": [
+        176,
+        190
+      ],
+      "declarations": [
+        {
+          "declaration": "split_preserves_value",
+          "path": "SFM28.lean",
+          "line": 19,
+          "listed_in_exact_audit": true
+        },
+        {
+          "declaration": "minimizing_split_bounds",
+          "path": "SFM28.lean",
+          "line": 37,
+          "listed_in_exact_audit": true
+        },
+        {
+          "declaration": "minimizing_split_exists",
+          "path": "SFM28.lean",
+          "line": 49,
+          "listed_in_exact_audit": true
+        }
+      ],
+      "scope": "Support only",
+      "exact_manuscript_closure": false
+    },
+    {
+      "label": "lem:spare",
+      "manuscript_file": "main.tex",
+      "manuscript_lines": [
+        149,
+        154
+      ],
+      "declarations": [],
+      "scope": "Open here",
+      "exact_manuscript_closure": false
+    }
+  ],
+  "principal_claims_closed": 0
+}

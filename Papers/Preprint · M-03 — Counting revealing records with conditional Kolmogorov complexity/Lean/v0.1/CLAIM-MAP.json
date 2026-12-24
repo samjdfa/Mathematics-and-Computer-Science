@@ -1,0 +1,31 @@
+{
+  "purpose": "Finite observed views of independent blocks, their likelihoods, and decoding the description of a posterior.",
+  "assumptions": "The finite observation alphabet and the bit law are the ones in the Lean interfaces. The factorization uses the product experiment and the given visibility map.",
+  "links": [
+    {
+      "label": "lem:tier",
+      "manuscript_file": "kolmogorov-text/thresholds.tex",
+      "manuscript_lines": [
+        21,
+        37
+      ],
+      "declarations": [
+        {
+          "declaration": "viewedPosterior_factor",
+          "path": "ConditionalKolmogorov/ProductExperiment.lean",
+          "line": 33,
+          "listed_in_exact_audit": false
+        },
+        {
+          "declaration": "decodeEncodedPosterior_correct",
+          "path": "ConditionalKolmogorov/RecordEncoding.lean",
+          "line": 89,
+          "listed_in_exact_audit": false
+        }
+      ],
+      "scope": "Support only",
+      "exact_manuscript_closure": false
+    }
+  ],
+  "principal_claims_closed": 0
+}

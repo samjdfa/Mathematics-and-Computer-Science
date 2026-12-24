@@ -1,0 +1,36 @@
+{
+  "purpose": "Rank and cochain infrastructure for gluing the actual fan links in the broken-circuit comparison.",
+  "assumptions": "The gluing theorem has explicit hypotheses on the two subcomplexes and their link data. The geometric instance and the recursive carrier certificate require separate justification.",
+  "links": [
+    {
+      "label": "l:cm",
+      "manuscript_file": "main.tex",
+      "manuscript_lines": [
+        247,
+        281
+      ],
+      "declarations": [
+        {
+          "declaration": "links_exact_union",
+          "path": "OrientationPapers/BoundaryLinkGluing.lean",
+          "line": 167,
+          "listed_in_exact_audit": false
+        }
+      ],
+      "scope": "Support only",
+      "exact_manuscript_closure": false
+    },
+    {
+      "label": "ma:fan",
+      "manuscript_file": "main.tex",
+      "manuscript_lines": [
+        215,
+        229
+      ],
+      "declarations": [],
+      "scope": "Open here",
+      "exact_manuscript_closure": false
+    }
+  ],
+  "principal_claims_closed": 0
+}

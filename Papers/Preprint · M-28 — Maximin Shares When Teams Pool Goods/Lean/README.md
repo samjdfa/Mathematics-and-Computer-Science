@@ -1,11 +1,11 @@
 # Lean Formalization
 
-**Formalization in progress**
+**v0.1 preliminary formalization snapshot**
 
-The paper and its Lean companion are versioned independently.
+Build passed, axiom audit passed, independent Lake reproduction failed. The scope guide lists the checked results and open parts.
 
-- **Compilation:** Passed
-- **Axiom audit:** Passed
-- **Correspondence:** Manuscript-wide correspondence unconfirmed
+The verification status is for the source files listed in [v0.1/SHA256.json](v0.1/SHA256.json). The scope guide identifies any earlier checks separately.
 
-No public Lean source snapshot is currently available.
+- [Companion and reproduction instructions](v0.1/README.md)
+- [Claim map and scope](v0.1/STATUS.md)
+- [Apache-2.0](v0.1/LICENSE)

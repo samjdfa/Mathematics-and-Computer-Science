@@ -1,0 +1,31 @@
+{
+  "purpose": "Propagation along a finite cycle of cells. Given a return equation and the supplied pairwise relation, an XOR label is determined throughout the cycle. A separate result puts eventual evidence for all cells on the cycle at one common stage.",
+  "assumptions": "The statements take an abstract cell type and successor map. The propagation law and return condition are explicit hypotheses. The common-stage theorem uses a finite list and the supplied monotonicity and eventual witnesses.",
+  "links": [
+    {
+      "label": "lem:cycle",
+      "manuscript_file": "main.tex",
+      "manuscript_lines": [
+        423,
+        453
+      ],
+      "declarations": [
+        {
+          "declaration": "cycle_xor_determined",
+          "path": "SFM04.lean",
+          "line": 22,
+          "listed_in_exact_audit": true
+        },
+        {
+          "declaration": "cycle_common_stage",
+          "path": "SFM04.lean",
+          "line": 65,
+          "listed_in_exact_audit": true
+        }
+      ],
+      "scope": "Support only",
+      "exact_manuscript_closure": false
+    }
+  ],
+  "principal_claims_closed": 0
+}

@@ -1,0 +1,31 @@
+{
+  "purpose": "A finite goods-and-valuations construction with formal statements for the extra-copy bound.",
+  "assumptions": "The literal interface includes positive ε and the manuscript’s iterated-log lower bound on the number of agents. Additivity and the two exact triple partitions are part of the target.",
+  "links": [
+    {
+      "label": "thm:main",
+      "manuscript_file": "main.tex",
+      "manuscript_lines": [
+        212,
+        226
+      ],
+      "declarations": [
+        {
+          "declaration": "main_literal",
+          "path": "MMS/LiteralMain.lean",
+          "line": 115,
+          "listed_in_exact_audit": false
+        },
+        {
+          "declaration": "theorem_one",
+          "path": "MMS/Paper.lean",
+          "line": 100,
+          "listed_in_exact_audit": false
+        }
+      ],
+      "scope": "Support only",
+      "exact_manuscript_closure": false
+    }
+  ],
+  "principal_claims_closed": 0
+}

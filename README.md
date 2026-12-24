@@ -1,12 +1,36 @@
 # Mathematics and Computer Science
 
-[ interactive overview ](index.html)
+[Search the collection](index.html)
 
 Author assessment does not imply peer review or complete proof verification.
 
 Research Directions collect preliminary investigations, emerging ideas, partial results and open questions. These works are shared to encourage further exploration, discussion and collaboration. Their arguments and conclusions may evolve as the research progresses.
 
 Corrections document specific issues in earlier books or papers.
+
+## Browse the collection
+
+[Papers](Papers/README.md) · [Research Directions](Research-Directions/README.md) · [Corrections](Corrections/README.md) · [Lean companions and evidence](index.html#lean-coverage) · [LaTeX sources](index.html#latex-sources)
+
+<details><summary>Browse by subject</summary>
+
+[Algebra and Geometry](index.html?field=Algebra%20and%20Geometry#results) · [Algebraic Combinatorics](index.html?field=Algebraic%20Combinatorics#results) · [Algebraic Geometry](index.html?field=Algebraic%20Geometry#results) · [Algorithmic Information](index.html?field=Algorithmic%20Information#results) · [Algorithms](index.html?field=Algorithms#results) · [Algorithms and Optimization](index.html?field=Algorithms%20and%20Optimization#results) · [Coding Theory](index.html?field=Coding%20Theory#results) · [Combinatorics](index.html?field=Combinatorics#results) · [Complexity Classes](index.html?field=Complexity%20Classes#results) · [Computability Theory](index.html?field=Computability%20Theory#results) · [Computable Analysis](index.html?field=Computable%20Analysis#results) · [Computational Complexity](index.html?field=Computational%20Complexity#results) · [Discrete Geometry](index.html?field=Discrete%20Geometry#results) · [Discrete Optimization](index.html?field=Discrete%20Optimization#results) · [Entropy](index.html?field=Entropy#results) · [Fair Division](index.html?field=Fair%20Division#results) · [First-Passage Processes](index.html?field=First-Passage%20Processes#results) · [Game Theory](index.html?field=Game%20Theory#results) · [General Combinatorics](index.html?field=General%20Combinatorics#results) · [Graph Theory](index.html?field=Graph%20Theory#results) · [Group Theory](index.html?field=Group%20Theory#results) · [Infinite Games](index.html?field=Infinite%20Games#results) · [Information Leakage](index.html?field=Information%20Leakage#results) · [Information Theory](index.html?field=Information%20Theory#results) · [Learning Theory](index.html?field=Learning%20Theory#results) · [Logic and Computability](index.html?field=Logic%20and%20Computability#results) · [Matroid Theory](index.html?field=Matroid%20Theory#results) · [Probability](index.html?field=Probability#results) · [Proof Systems](index.html?field=Proof%20Systems#results) · [Proof Theory](index.html?field=Proof%20Theory#results) · [Quantum Algorithms](index.html?field=Quantum%20Algorithms#results) · [Quantum Algorithms and Information](index.html?field=Quantum%20Algorithms%20and%20Information#results) · [Quantum Dynamics](index.html?field=Quantum%20Dynamics#results) · [Quantum Estimation](index.html?field=Quantum%20Estimation#results) · [Quantum Information](index.html?field=Quantum%20Information#results) · [Random Structures](index.html?field=Random%20Structures#results) · [Random Walks](index.html?field=Random%20Walks#results) · [Reconfiguration](index.html?field=Reconfiguration#results) · [Search Complexity](index.html?field=Search%20Complexity#results) · [Sequential Learning](index.html?field=Sequential%20Learning#results) · [Source Coding](index.html?field=Source%20Coding#results) · [Sparse Optimization](index.html?field=Sparse%20Optimization#results) · [Spectral Optimization](index.html?field=Spectral%20Optimization#results)
+
+</details>
+
+### Research programmes
+
+- **Fair division** · [M-13](index.html#M-13) · [M-28](index.html#M-28)
+
+- **Spanning trees** · [M-26](index.html#M-26) · [M-27](index.html#M-27) · [RD-22](index.html#RD-22)
+
+- **Matroid exchange** · [M-14](index.html#M-14) · [M-15](index.html#M-15) · [M-21](index.html#M-21) · [M-32](index.html#M-32) · [RD-14](index.html#RD-14) · [RD-18](index.html#RD-18)
+
+[Open the searchable Lean evidence index](index.html#lean-coverage) for the recorded status, scope and limitations of each work.
+
+### Changelog
+
+Added subject and programme navigation, preliminary Lean snapshots with revision-specific check results, and a directory of existing LaTeX sources.
 
 ## [Papers](Papers/README.md)
 

@@ -1,22 +1,11 @@
 # Lean Formalization
 
-**Partially formalized**
+**v0.1 preliminary formalization snapshot**
 
-Saved checks cover selected finite-word and binary-stream results. Effective correspondence for arbitrary closed spaces remains open.
+Build passed, axiom audit passed, independent Lake reproduction passed. The scope guide lists the checked results and open parts.
 
-- **Compilation:** Passed
-- **Axiom audit:** Passed
-- **Correspondence:** Selected results
+The verification status is for the source files listed in [v0.1/SHA256.json](v0.1/SHA256.json). The scope guide identifies any earlier checks separately.
 
-No public Lean source snapshot is currently available.
-
-
-## Scope and reproducibility
-
-The recorded build compiled one ordinary module. Its audit checked eight declarations. Three recorded claim rows match the manuscript edition. Run `lake build` and `lake env lean Audit.lean` with the pinned companion when it is released.
-
-| Verified component | Audited declarations |
-|---|---|
-| Finite-word flip table | `unmap_map`, `map_unmap`, `prefix_agreement` |
-| Prefix preservation | `map_stream_prefix`, `stream_prefix_agreement` |
-| Stream bijection and first difference | `unmap_map_stream`, `map_unmap_stream`, `first_difference_preserved` |
+- [Companion and reproduction instructions](v0.1/README.md)
+- [Claim map and scope](v0.1/STATUS.md)
+- [Apache-2.0](v0.1/LICENSE)

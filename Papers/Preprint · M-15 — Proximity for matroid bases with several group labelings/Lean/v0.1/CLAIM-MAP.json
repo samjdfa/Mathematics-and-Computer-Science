@@ -1,0 +1,36 @@
+{
+  "purpose": "Presented matroid bases and the group-label proximity reduction.",
+  "assumptions": "The main declaration is parameterized by decidable label equality and the configured finite matroid and label data. The presented independence predicate needs its own base argument.",
+  "links": [
+    {
+      "label": "th:main",
+      "manuscript_file": "sections/problem.tex",
+      "manuscript_lines": [
+        61,
+        70
+      ],
+      "declarations": [
+        {
+          "declaration": "group_label_proximity",
+          "path": "P2_GroupLabelProximity/Proofs/Main.lean",
+          "line": 80,
+          "listed_in_exact_audit": false
+        }
+      ],
+      "scope": "Support only",
+      "exact_manuscript_closure": false
+    },
+    {
+      "label": "lem:unique",
+      "manuscript_file": "sections/reductions.tex",
+      "manuscript_lines": [
+        85,
+        111
+      ],
+      "declarations": [],
+      "scope": "Open here",
+      "exact_manuscript_closure": false
+    }
+  ],
+  "principal_claims_closed": 0
+}

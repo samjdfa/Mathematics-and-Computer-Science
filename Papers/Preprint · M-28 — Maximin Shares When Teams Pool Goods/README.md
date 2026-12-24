@@ -18,7 +18,7 @@ A person’s maximin share is the value she can guarantee by dividing the goods 
 
 ## Lean Formalization
 
-**Formalization in progress**. The paper and its Lean companion are versioned independently. [Lean evidence](Lean/README.md)
+**v0.1 preliminary formalization snapshot**. Build passed, axiom audit passed, independent Lake reproduction failed. The scope guide lists the checked results and open parts. [Lean evidence](Lean/README.md)
 
 ## Citation
 

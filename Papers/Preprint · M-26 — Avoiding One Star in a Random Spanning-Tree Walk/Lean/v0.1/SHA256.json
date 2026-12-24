@@ -1,0 +1,7 @@
+{
+  "Audit.lean": "1c2255f25dd3c7a96d3b25bba030b9a68110a67222a3ebfa5bde94555145e37a",
+  "SFM26.lean": "836021dc97d82dbf3ee660e85a106931d9be1fb6bd7a2a00a235299331725bd6",
+  "lake-manifest.json": "b99ca086e9ada89a0caaf85e140beabe935a387ee7dd4a8c566fccac0cbce221",
+  "lakefile.toml": "dfe6549b6e159b999e6174228fa7622c31c23dffc875904ef6d88c6e8687f54b",
+  "lean-toolchain": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea"
+}

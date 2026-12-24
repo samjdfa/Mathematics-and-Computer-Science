@@ -1,0 +1,48 @@
+{
+  "purpose": "Reserve construction over a finite field and the interfaces for paired random bases.",
+  "assumptions": "The reserve bound uses a finite field and nonempty dimension. The candidate row-evaluation argument needs a pair of nonzero rows with disjoint supports.",
+  "links": [
+    {
+      "label": "lem:code",
+      "manuscript_file": "reserve.tex",
+      "manuscript_lines": [
+        29,
+        58
+      ],
+      "declarations": [
+        {
+          "declaration": "cell_card_le",
+          "path": "RB_RandomBases/Proofs/ReserveCode.lean",
+          "line": 79,
+          "listed_in_exact_audit": false
+        },
+        {
+          "declaration": "pairEval_surjective",
+          "path": "RB_RandomBases/Proofs/ReserveCode.lean",
+          "line": 24,
+          "listed_in_exact_audit": false
+        },
+        {
+          "declaration": "reserve_cover_of_bound",
+          "path": "RB_RandomBases/Proofs/ReserveCode.lean",
+          "line": 160,
+          "listed_in_exact_audit": false
+        }
+      ],
+      "scope": "Support only",
+      "exact_manuscript_closure": false
+    },
+    {
+      "label": "th:main",
+      "manuscript_file": "main.tex",
+      "manuscript_lines": [
+        76,
+        86
+      ],
+      "declarations": [],
+      "scope": "Open here",
+      "exact_manuscript_closure": false
+    }
+  ],
+  "principal_claims_closed": 0
+}

@@ -1,0 +1,60 @@
+{
+  "purpose": "Finite averaging and rounding primitives, including error bounds and a conditional descent-to-termination argument.",
+  "assumptions": "The statements use finite vertices or edges, nonnegative error parameters and the specified positive grid or gain. Termination relies on the stated strict descent conditions.",
+  "links": [
+    {
+      "label": "th:round",
+      "manuscript_file": "averaging.tex",
+      "manuscript_lines": [
+        39,
+        86
+      ],
+      "declarations": [
+        {
+          "declaration": "update_total",
+          "path": "SFM31.lean",
+          "line": 18,
+          "listed_in_exact_audit": true
+        },
+        {
+          "declaration": "iterate_error",
+          "path": "SFM31.lean",
+          "line": 36,
+          "listed_in_exact_audit": true
+        },
+        {
+          "declaration": "eventually_no_transfer",
+          "path": "SFM31.lean",
+          "line": 51,
+          "listed_in_exact_audit": true
+        },
+        {
+          "declaration": "rounded_transfer_ratio",
+          "path": "SFM31.lean",
+          "line": 117,
+          "listed_in_exact_audit": true
+        },
+        {
+          "declaration": "roundTowardZero_error",
+          "path": "SFM31.lean",
+          "line": 169,
+          "listed_in_exact_audit": true
+        }
+      ],
+      "scope": "Support only",
+      "exact_manuscript_closure": false
+    },
+    {
+      "label": "th:approx",
+      "manuscript_file": "approximation.tex",
+      "manuscript_lines": [
+        15,
+        24
+      ],
+      "declarations": [],
+      "scope": "Open here",
+      "exact_manuscript_closure": false
+    }
+  ],
+  "principal_claims_closed": 0
+}

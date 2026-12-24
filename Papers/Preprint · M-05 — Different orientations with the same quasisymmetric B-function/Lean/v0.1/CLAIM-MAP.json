@@ -1,0 +1,25 @@
+{
+  "purpose": "Finite frames, boundary-colouring constraints, and the counting machinery for comparing the completions of an orientation.",
+  "assumptions": "The frame map uses four low-colour flags and the concrete frame-source type. The intended terminal comparison must preserve both boundary constraints.",
+  "links": [
+    {
+      "label": "lem:swap",
+      "manuscript_file": "Equal-B-orientations.tex",
+      "manuscript_lines": [
+        203,
+        255
+      ],
+      "declarations": [
+        {
+          "declaration": "frameSource_inverse",
+          "path": "EqualBOrientations/Frame.lean",
+          "line": 46,
+          "listed_in_exact_audit": false
+        }
+      ],
+      "scope": "Support only",
+      "exact_manuscript_closure": false
+    }
+  ],
+  "principal_claims_closed": 0
+}

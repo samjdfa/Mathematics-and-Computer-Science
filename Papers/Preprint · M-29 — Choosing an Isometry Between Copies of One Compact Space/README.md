@@ -18,7 +18,7 @@ How hard is it to match two copies of a compact space while preserving all dista
 
 ## Lean Formalization
 
-**Partially formalized**. Saved checks cover selected finite-word and binary-stream results. Effective correspondence for arbitrary closed spaces remains open. [Lean evidence](Lean/README.md)
+**v0.1 preliminary formalization snapshot**. Build passed, axiom audit passed, independent Lake reproduction passed. The scope guide lists the checked results and open parts. [Lean evidence](Lean/README.md)
 
 ## Citation
 

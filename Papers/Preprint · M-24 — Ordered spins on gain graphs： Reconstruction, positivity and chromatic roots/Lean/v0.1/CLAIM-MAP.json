@@ -1,0 +1,43 @@
+{
+  "purpose": "Finite profile tables and reconstruction interfaces for ordered spins on gain graphs.",
+  "assumptions": "The table calculation quantifies over finite vertex, edge, spin and gain types. The reconstruction needs the manuscript’s graph equivalence and retains isolated vertices.",
+  "links": [
+    {
+      "label": "prop:rec",
+      "manuscript_file": "SAF-unified-v4.tex",
+      "manuscript_lines": [
+        445,
+        470
+      ],
+      "declarations": [
+        {
+          "declaration": "SameReducedTable.vertex_count",
+          "path": "Saf/TableInformation.lean",
+          "line": 29,
+          "listed_in_exact_audit": false
+        }
+      ],
+      "scope": "Support only",
+      "exact_manuscript_closure": false
+    },
+    {
+      "label": "thm:table",
+      "manuscript_file": "SAF-unified-v4.tex",
+      "manuscript_lines": [
+        596,
+        633
+      ],
+      "declarations": [
+        {
+          "declaration": "table_profile_formula",
+          "path": "Saf/Table.lean",
+          "line": 53,
+          "listed_in_exact_audit": false
+        }
+      ],
+      "scope": "Support only",
+      "exact_manuscript_closure": false
+    }
+  ],
+  "principal_claims_closed": 0
+}

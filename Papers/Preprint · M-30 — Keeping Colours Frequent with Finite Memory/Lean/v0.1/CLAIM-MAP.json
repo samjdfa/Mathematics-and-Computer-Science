@@ -1,0 +1,43 @@
+{
+  "purpose": "Mixture stability, a mass bound after deleting colours, and finite counting for periodic replies across offers.",
+  "assumptions": "The statements use finite offer and colour sets with the weights and normalizations given in their hypotheses. The periodic-count result depends on the specified cycles.",
+  "links": [
+    {
+      "label": "character",
+      "manuscript_file": "mixtures.tex",
+      "manuscript_lines": [
+        17,
+        26
+      ],
+      "declarations": [
+        {
+          "declaration": "mixture_lipschitz",
+          "path": "SFM30.lean",
+          "line": 16,
+          "listed_in_exact_audit": true
+        },
+        {
+          "declaration": "mass_after_deleting",
+          "path": "SFM30.lean",
+          "line": 36,
+          "listed_in_exact_audit": true
+        },
+        {
+          "declaration": "cyclic_count_discrepancy",
+          "path": "SFM30.lean",
+          "line": 66,
+          "listed_in_exact_audit": true
+        },
+        {
+          "declaration": "all_offers_count_discrepancy",
+          "path": "SFM30.lean",
+          "line": 103,
+          "listed_in_exact_audit": true
+        }
+      ],
+      "scope": "Support only",
+      "exact_manuscript_closure": false
+    }
+  ],
+  "principal_claims_closed": 0
+}

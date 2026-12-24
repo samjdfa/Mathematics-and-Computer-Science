@@ -18,7 +18,7 @@ An agent’s maximin share (MMS) is the most they can guarantee by dividing the 
 
 ## Lean Formalization
 
-**Partially formalized**. A partial formalization exists. Its recorded build failed. Axiom audit and manuscript correspondence remain pending. [Lean evidence](Lean/README.md)
+**v0.1 preliminary formalization snapshot**. Build failed, axiom audit pending, independent Lake reproduction no independent pass recorded. The scope guide lists the checked results and open parts. [Lean evidence](Lean/README.md)
 
 ## Citation
 

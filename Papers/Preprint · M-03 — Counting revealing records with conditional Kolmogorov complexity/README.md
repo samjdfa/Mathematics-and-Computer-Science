@@ -18,7 +18,7 @@ Two readers receive different sets of numbered records about the same uniformly 
 
 ## Lean Formalization
 
-**Partially formalized**. The paper and its Lean companion are versioned independently. [Lean evidence](Lean/README.md)
+**v0.1 preliminary formalization snapshot**. Build untested on this snapshot, axiom audit untested on this snapshot, independent Lake reproduction untested on this snapshot. The scope guide lists the checked results and open parts. [Lean evidence](Lean/README.md)
 
 ## Citation
 

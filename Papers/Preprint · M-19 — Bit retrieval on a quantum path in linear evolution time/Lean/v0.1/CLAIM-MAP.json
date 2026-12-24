@@ -1,0 +1,36 @@
+{
+  "purpose": "One-wait and finite feedback control on a finite quantum path.",
+  "assumptions": "The feedback declaration quantifies over a finite path size and distinct starting and target sites. The manuscript’s path endpoint and distance conditions still matter for its quantitative bound.",
+  "links": [
+    {
+      "label": "thm:contraction",
+      "manuscript_file": "shared/body.tex",
+      "manuscript_lines": [
+        72,
+        78
+      ],
+      "declarations": [
+        {
+          "declaration": "finite_feedback_contraction",
+          "path": "QuantumPath/ShortContraction.lean",
+          "line": 354,
+          "listed_in_exact_audit": false
+        }
+      ],
+      "scope": "Support only",
+      "exact_manuscript_closure": false
+    },
+    {
+      "label": "thm:main",
+      "manuscript_file": "shared/body.tex",
+      "manuscript_lines": [
+        84,
+        102
+      ],
+      "declarations": [],
+      "scope": "Open here",
+      "exact_manuscript_closure": false
+    }
+  ],
+  "principal_claims_closed": 0
+}

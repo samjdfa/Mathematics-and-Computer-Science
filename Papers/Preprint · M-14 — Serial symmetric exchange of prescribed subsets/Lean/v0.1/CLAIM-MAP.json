@@ -1,0 +1,36 @@
+{
+  "purpose": "Matroid exchange infrastructure for the positive threshold and the prescribed-subset decomposition.",
+  "assumptions": "The threshold declaration quantifies over a matroid and specific subsets. Its hypotheses on the subsets and the finiteness of the ground data remain part of the interface.",
+  "links": [
+    {
+      "label": "th:threshold",
+      "manuscript_file": "sections/introduction.tex",
+      "manuscript_lines": [
+        59,
+        64
+      ],
+      "declarations": [
+        {
+          "declaration": "threshold_positive",
+          "path": "P1_PrescribedSubsets/Proofs/Ordered.lean",
+          "line": 99,
+          "listed_in_exact_audit": false
+        }
+      ],
+      "scope": "Support only",
+      "exact_manuscript_closure": false
+    },
+    {
+      "label": "lem:partition",
+      "manuscript_file": "sections/partners.tex",
+      "manuscript_lines": [
+        74,
+        102
+      ],
+      "declarations": [],
+      "scope": "Open here",
+      "exact_manuscript_closure": false
+    }
+  ],
+  "principal_claims_closed": 0
+}

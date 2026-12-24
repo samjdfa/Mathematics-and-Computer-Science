@@ -1,0 +1,25 @@
+{
+  "purpose": "The finite affine reduction and the cap of the constructed reconfiguration graph.",
+  "assumptions": "The affine statement takes an incidence structure and a positive scale. The full reduction must retain the graph’s degree, rank and connectivity conditions.",
+  "links": [
+    {
+      "label": "thm:gap",
+      "manuscript_file": "introduction.tex",
+      "manuscript_lines": [
+        61,
+        66
+      ],
+      "declarations": [
+        {
+          "declaration": "affine_reduction_exact",
+          "path": "PmrLogGap/AffineShortEdgeCount.lean",
+          "line": 242,
+          "listed_in_exact_audit": false
+        }
+      ],
+      "scope": "Support only",
+      "exact_manuscript_closure": false
+    }
+  ],
+  "principal_claims_closed": 0
+}

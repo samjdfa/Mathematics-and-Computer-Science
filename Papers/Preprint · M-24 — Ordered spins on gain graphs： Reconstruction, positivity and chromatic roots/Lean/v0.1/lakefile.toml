@@ -1,0 +1,11 @@
+name = "saf"
+version = "0.1.0"
+defaultTargets = ["Saf"]
+
+[[lean_lib]]
+name = "Saf"
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.37.0"

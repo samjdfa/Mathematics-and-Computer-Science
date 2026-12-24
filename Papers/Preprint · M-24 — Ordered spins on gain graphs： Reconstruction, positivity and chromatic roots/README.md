@@ -18,7 +18,7 @@ Assign a spin from a finite poset to each vertex of an acyclic gain digraph. An 
 
 ## Lean Formalization
 
-**Partially formalized**. The paper and its Lean companion are versioned independently. [Lean evidence](Lean/README.md)
+**v0.1 preliminary formalization snapshot**. Build failed, axiom audit pending, independent Lake reproduction no independent pass recorded. The scope guide lists the checked results and open parts. [Lean evidence](Lean/README.md)
 
 ## Citation
 

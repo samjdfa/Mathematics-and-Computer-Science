@@ -1,0 +1,88 @@
+{
+  "purpose": "Node-dependent flips on finite Boolean words and binary streams. The declarations check inverse word maps, their prefix behaviour, inverse stream maps and first-difference preservation.",
+  "assumptions": "The flip is an arbitrary function on source prefixes. These assertions are about the ambient word or stream operation. Applying them to particular occupied cylinders and effective names needs the manuscript’s representation arguments.",
+  "links": [
+    {
+      "label": "lem:tables",
+      "manuscript_file": "main.tex",
+      "manuscript_lines": [
+        338,
+        363
+      ],
+      "declarations": [
+        {
+          "declaration": "unmap_map",
+          "path": "SFM29.lean",
+          "line": 20,
+          "listed_in_exact_audit": true
+        },
+        {
+          "declaration": "map_unmap",
+          "path": "SFM29.lean",
+          "line": 30,
+          "listed_in_exact_audit": true
+        },
+        {
+          "declaration": "prefix_agreement",
+          "path": "SFM29.lean",
+          "line": 50,
+          "listed_in_exact_audit": true
+        },
+        {
+          "declaration": "map_stream_prefix",
+          "path": "SFM29.lean",
+          "line": 77,
+          "listed_in_exact_audit": true
+        },
+        {
+          "declaration": "unmap_map_stream",
+          "path": "SFM29.lean",
+          "line": 115,
+          "listed_in_exact_audit": true
+        },
+        {
+          "declaration": "first_difference_preserved",
+          "path": "SFM29.lean",
+          "line": 134,
+          "listed_in_exact_audit": true
+        }
+      ],
+      "scope": "Support only",
+      "exact_manuscript_closure": false
+    },
+    {
+      "label": "lem:encode",
+      "manuscript_file": "main.tex",
+      "manuscript_lines": [
+        511,
+        531
+      ],
+      "declarations": [],
+      "scope": "Open here",
+      "exact_manuscript_closure": false
+    },
+    {
+      "label": "lem:list",
+      "manuscript_file": "main.tex",
+      "manuscript_lines": [
+        566,
+        590
+      ],
+      "declarations": [],
+      "scope": "Open here",
+      "exact_manuscript_closure": false
+    },
+    {
+      "label": "thm:main",
+      "manuscript_file": "main.tex",
+      "manuscript_lines": [
+        252,
+        264
+      ],
+      "declarations": [],
+      "scope": "Open here",
+      "exact_manuscript_closure": false
+    }
+  ],
+  "principal_claims_closed": 0
+}

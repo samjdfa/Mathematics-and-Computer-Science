@@ -18,7 +18,7 @@ Fix an ordered basis of an n-dimensional vector space over a finite field. Choos
 
 ## Lean Formalization
 
-**Formalization in progress**. The paper and its Lean companion are versioned independently. [Lean evidence](Lean/README.md)
+**v0.1 preliminary formalization snapshot**. Build failed, axiom audit pending, independent Lake reproduction no independent pass recorded. The scope guide lists the checked results and open parts. [Lean evidence](Lean/README.md)
 
 ## Citation
 

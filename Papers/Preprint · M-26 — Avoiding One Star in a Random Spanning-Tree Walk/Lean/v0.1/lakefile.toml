@@ -1,0 +1,6 @@
+name = "sfm26"
+version = "0.1.0"
+defaultTargets = ["SFM26"]
+
+[[lean_lib]]
+name = "SFM26"

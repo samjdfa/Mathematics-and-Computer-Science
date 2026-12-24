@@ -1,0 +1,42 @@
+{
+  "purpose": "Finite-law clipping under a total-variation constraint and the resulting collision bound.",
+  "assumptions": "The statements use nonnegative finite laws, their total mass, and an admissible variation radius. The concentration target has additional support and threshold conditions.",
+  "links": [
+    {
+      "label": "lem:clip",
+      "manuscript_file": "sections/clipping.tex",
+      "manuscript_lines": [
+        10,
+        23
+      ],
+      "declarations": [
+        {
+          "declaration": "smoothing_clipping",
+          "path": "SmoothEntropyRelease/Clipping.lean",
+          "line": 330,
+          "listed_in_exact_audit": false
+        },
+        {
+          "declaration": "clipped_collision_le",
+          "path": "SmoothEntropyRelease/Clipping.lean",
+          "line": 133,
+          "listed_in_exact_audit": false
+        }
+      ],
+      "scope": "Support only",
+      "exact_manuscript_closure": false
+    },
+    {
+      "label": "thm:near-complete",
+      "manuscript_file": "sections/concentration.tex",
+      "manuscript_lines": [
+        5,
+        13
+      ],
+      "declarations": [],
+      "scope": "Open here",
+      "exact_manuscript_closure": false
+    }
+  ],
+  "principal_claims_closed": 0
+}

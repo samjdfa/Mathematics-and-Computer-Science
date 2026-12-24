@@ -1,0 +1,60 @@
+{
+  "purpose": "A conditional lifting of guard-link routes to compatible state routes, with explicit reachability and motion primitives.",
+  "assumptions": "The abstract route result assumes the fixed-fibre moves, the supplied witnesses shared by adjacent fibres, and the corresponding holds. These inputs are required to apply it to the graph walk.",
+  "links": [
+    {
+      "label": "lem:fibers",
+      "manuscript_file": "main.tex",
+      "manuscript_lines": [
+        290,
+        322
+      ],
+      "declarations": [
+        {
+          "declaration": "Reach.trans",
+          "path": "SFM26.lean",
+          "line": 10,
+          "listed_in_exact_audit": true
+        },
+        {
+          "declaration": "lift_link_route",
+          "path": "SFM26.lean",
+          "line": 19,
+          "listed_in_exact_audit": true
+        }
+      ],
+      "scope": "Support only",
+      "exact_manuscript_closure": false
+    },
+    {
+      "label": "route",
+      "manuscript_file": "complete.tex",
+      "manuscript_lines": [
+        71,
+        76
+      ],
+      "declarations": [
+        {
+          "declaration": "lift_link_route",
+          "path": "SFM26.lean",
+          "line": 19,
+          "listed_in_exact_audit": true
+        }
+      ],
+      "scope": "Support only",
+      "exact_manuscript_closure": false
+    },
+    {
+      "label": "thm:mixing",
+      "manuscript_file": "mixing.tex",
+      "manuscript_lines": [
+        24,
+        34
+      ],
+      "declarations": [],
+      "scope": "Open here",
+      "exact_manuscript_closure": false
+    }
+  ],
+  "principal_claims_closed": 0
+}
