@@ -1,36 +1,67 @@
 # Mathematics and Computer Science
 
-[Search the collection](index.html)
+This collection reflects my research interests in mathematics and computer science. It brings together interconnected programmes on how to divide goods fairly, how spanning trees change under local moves, and how matroid bases transform through exchange.
+
+[Search the collection](https://samjdfa.github.io/Mathematics-and-Computer-Science/)
+
+## Research Areas
+
+| Area | Author-assessed preprints | Manuscripts in preparation | Research Directions |
+| :--- | ---: | ---: | ---: |
+| [Algebra and Geometry](https://samjdfa.github.io/Mathematics-and-Computer-Science/?area=Algebra%20and%20Geometry#results) | 1 | 1 | 1 |
+| [Algorithms and Optimization](https://samjdfa.github.io/Mathematics-and-Computer-Science/?area=Algorithms%20and%20Optimization#results) | 6 | 3 | 7 |
+| [Combinatorics](https://samjdfa.github.io/Mathematics-and-Computer-Science/?area=Combinatorics#results) | 9 | 3 | 8 |
+| [Computational Complexity](https://samjdfa.github.io/Mathematics-and-Computer-Science/?area=Computational%20Complexity#results) | 5 | 2 | 10 |
+| [Game Theory](https://samjdfa.github.io/Mathematics-and-Computer-Science/?area=Game%20Theory#results) | 5 | 0 | 0 |
+| [Information Theory](https://samjdfa.github.io/Mathematics-and-Computer-Science/?area=Information%20Theory#results) | 4 | 4 | 5 |
+| [Learning Theory](https://samjdfa.github.io/Mathematics-and-Computer-Science/?area=Learning%20Theory#results) | 0 | 1 | 0 |
+| [Logic and Computability](https://samjdfa.github.io/Mathematics-and-Computer-Science/?area=Logic%20and%20Computability#results) | 2 | 2 | 1 |
+| [Probability](https://samjdfa.github.io/Mathematics-and-Computer-Science/?area=Probability#results) | 2 | 0 | 3 |
+| [Quantum Algorithms and Information](https://samjdfa.github.io/Mathematics-and-Computer-Science/?area=Quantum%20Algorithms%20and%20Information#results) | 1 | 2 | 0 |
+
+Works can belong to multiple areas, so the counts can overlap.
+
+**[1 Correction](Corrections/README.md)** · Corrections document specific issues in earlier books or papers.
+
+## Research Programmes
+
+### Fair division
+
+Maximin-share guarantees when extra copies are available or teams pool their goods. **2 manuscripts.**
+
+- [M-13 · Maximin shares can require arbitrarily many extra copies](Papers/Preprint%20%C2%B7%20M-13%20%E2%80%94%20Maximin%20shares%20can%20require%20arbitrarily%20many%20extra%20copies/README.md)
+- [M-28 · Maximin Shares When Teams Pool Goods](Papers/Preprint%20%C2%B7%20M-28%20%E2%80%94%20Maximin%20Shares%20When%20Teams%20Pool%20Goods/README.md)
+
+### Spanning trees
+
+Random spanning-tree walks, coverings by pairs of incident edges, and what tree observations reveal about blocker moves. **3 manuscripts.**
+
+- [M-26 · Avoiding One Star in a Random Spanning-Tree Walk](Papers/Preprint%20%C2%B7%20M-26%20%E2%80%94%20Avoiding%20One%20Star%20in%20a%20Random%20Spanning-Tree%20Walk/README.md)
+- [M-27 · Covering Spanning Trees by Pairs of Incident Edges](Papers/Preprint%20%C2%B7%20M-27%20%E2%80%94%20Covering%20Spanning%20Trees%20by%20Pairs%20of%20Incident%20Edges/README.md)
+- [RD-22 · Certifying Blocker Moves from Spanning-Tree Readings](Research-Directions/RD-22%20%E2%80%94%20Certifying%20Blocker%20Moves%20from%20Spanning-Tree%20Readings/README.md)
+
+### Matroid exchange
+
+Symmetric exchanges and basis transformations with prescribed orders, random bases, rank perturbations, or group labels. **6 manuscripts.**
+
+- [M-14 · Serial symmetric exchange of prescribed subsets](Papers/Preprint%20%C2%B7%20M-14%20%E2%80%94%20Serial%20symmetric%20exchange%20of%20prescribed%20subsets/README.md)
+- [M-15 · Proximity for matroid bases with several group labelings](Papers/Preprint%20%C2%B7%20M-15%20%E2%80%94%20Proximity%20for%20matroid%20bases%20with%20several%20group%20labelings/README.md)
+- [M-21 · Serial symmetric exchange in random bases with a prescribed order](Papers/Preprint%20%C2%B7%20M-21%20%E2%80%94%20Serial%20symmetric%20exchange%20in%20random%20bases%20with%20a%20prescribed%20order/README.md)
+- [M-32 · Symmetric basis exchange with one order prescribed](Papers/Working%20draft%20%C2%B7%20M-32%20%E2%80%94%20Symmetric%20basis%20exchange%20with%20one%20order%20prescribed/README.md)
+- [RD-14 · Serial symmetric exchange in matroids of bounded girth deficit](Research-Directions/RD-14%20%E2%80%94%20Serial%20symmetric%20exchange%20in%20matroids%20of%20bounded%20girth%20deficit/README.md)
+- [RD-18 · Basis reversal after a rank-one perturbation](Research-Directions/RD-18%20%E2%80%94%20Basis%20reversal%20after%20a%20rank-one%20perturbation/README.md)
+
+## Browse the collection
+
+[Papers](Papers/README.md) · [Research Directions](Research-Directions/README.md) · [Corrections](Corrections/README.md) · [Lean companions and evidence](https://samjdfa.github.io/Mathematics-and-Computer-Science/#lean-coverage) · [LaTeX sources](https://samjdfa.github.io/Mathematics-and-Computer-Science/#latex-sources)
 
 Author assessment does not imply peer review or complete proof verification.
 
 Research Directions collect preliminary investigations, emerging ideas, partial results and open questions. These works are shared to encourage further exploration, discussion and collaboration. Their arguments and conclusions may evolve as the research progresses.
 
-Corrections document specific issues in earlier books or papers.
-
-## Browse the collection
-
-[Papers](Papers/README.md) · [Research Directions](Research-Directions/README.md) · [Corrections](Corrections/README.md) · [Lean companions and evidence](index.html#lean-coverage) · [LaTeX sources](index.html#latex-sources)
-
-<details><summary>Browse by subject</summary>
-
-[Algebra and Geometry](index.html?field=Algebra%20and%20Geometry#results) · [Algebraic Combinatorics](index.html?field=Algebraic%20Combinatorics#results) · [Algebraic Geometry](index.html?field=Algebraic%20Geometry#results) · [Algorithmic Information](index.html?field=Algorithmic%20Information#results) · [Algorithms](index.html?field=Algorithms#results) · [Algorithms and Optimization](index.html?field=Algorithms%20and%20Optimization#results) · [Coding Theory](index.html?field=Coding%20Theory#results) · [Combinatorics](index.html?field=Combinatorics#results) · [Complexity Classes](index.html?field=Complexity%20Classes#results) · [Computability Theory](index.html?field=Computability%20Theory#results) · [Computable Analysis](index.html?field=Computable%20Analysis#results) · [Computational Complexity](index.html?field=Computational%20Complexity#results) · [Discrete Geometry](index.html?field=Discrete%20Geometry#results) · [Discrete Optimization](index.html?field=Discrete%20Optimization#results) · [Entropy](index.html?field=Entropy#results) · [Fair Division](index.html?field=Fair%20Division#results) · [First-Passage Processes](index.html?field=First-Passage%20Processes#results) · [Game Theory](index.html?field=Game%20Theory#results) · [General Combinatorics](index.html?field=General%20Combinatorics#results) · [Graph Theory](index.html?field=Graph%20Theory#results) · [Group Theory](index.html?field=Group%20Theory#results) · [Infinite Games](index.html?field=Infinite%20Games#results) · [Information Leakage](index.html?field=Information%20Leakage#results) · [Information Theory](index.html?field=Information%20Theory#results) · [Learning Theory](index.html?field=Learning%20Theory#results) · [Logic and Computability](index.html?field=Logic%20and%20Computability#results) · [Matroid Theory](index.html?field=Matroid%20Theory#results) · [Probability](index.html?field=Probability#results) · [Proof Systems](index.html?field=Proof%20Systems#results) · [Proof Theory](index.html?field=Proof%20Theory#results) · [Quantum Algorithms](index.html?field=Quantum%20Algorithms#results) · [Quantum Algorithms and Information](index.html?field=Quantum%20Algorithms%20and%20Information#results) · [Quantum Dynamics](index.html?field=Quantum%20Dynamics#results) · [Quantum Estimation](index.html?field=Quantum%20Estimation#results) · [Quantum Information](index.html?field=Quantum%20Information#results) · [Random Structures](index.html?field=Random%20Structures#results) · [Random Walks](index.html?field=Random%20Walks#results) · [Reconfiguration](index.html?field=Reconfiguration#results) · [Search Complexity](index.html?field=Search%20Complexity#results) · [Sequential Learning](index.html?field=Sequential%20Learning#results) · [Source Coding](index.html?field=Source%20Coding#results) · [Sparse Optimization](index.html?field=Sparse%20Optimization#results) · [Spectral Optimization](index.html?field=Spectral%20Optimization#results)
-
-</details>
-
-### Research programmes
-
-- **Fair division** · [M-13](index.html#M-13) · [M-28](index.html#M-28)
-
-- **Spanning trees** · [M-26](index.html#M-26) · [M-27](index.html#M-27) · [RD-22](index.html#RD-22)
-
-- **Matroid exchange** · [M-14](index.html#M-14) · [M-15](index.html#M-15) · [M-21](index.html#M-21) · [M-32](index.html#M-32) · [RD-14](index.html#RD-14) · [RD-18](index.html#RD-18)
-
-[Open the searchable Lean evidence index](index.html#lean-coverage) for the recorded status, scope and limitations of each work.
-
 ### Changelog
 
-Added subject and programme navigation, preliminary Lean snapshots with revision-specific check results, and a directory of existing LaTeX sources.
+Added an automatically counted Research Areas table and expanded the descriptions and links for the research programmes.
 
 ## [Papers](Papers/README.md)
 
